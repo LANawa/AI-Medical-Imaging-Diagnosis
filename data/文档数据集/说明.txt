@@ -1,0 +1,10 @@
+文档类数据集说明
+================
+
+存放清单、日志、文本标注等（非训练图片）：
+  external_manifest\datasets.json   补齐/下载后的数据集统计清单
+  download_log\download_log.json    下载任务日志
+  multicare_captions\               MultiCaRe 文本标注 CSV
+  medmnist\export_log.json          MedMNIST 导出记录
+
+训练图片统一在：data\数据集\{检查类型}\{病种}\

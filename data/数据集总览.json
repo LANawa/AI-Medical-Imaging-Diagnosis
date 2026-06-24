@@ -1,0 +1,25 @@
+{
+  "dataset_root": "data/数据集",
+  "index_file": "data/image_train_index.json",
+  "structure": "data/数据集/{检查类型}/{病种}/{图片文件}",
+  "archive_dir": "data/归档备份",
+  "download_staging": "data/下载暂存/raw",
+  "knowledge_dir": "data/医学知识库",
+  "case_library_dir": "data/典型案例库",
+  "doc_metadata_dir": "data/文档数据集",
+  "data_flow": [
+    "文档数据集(multicare标注) -> 医学知识库/典型案例库 -> AI分析检索",
+    "数据集(训练图片) -> image_train_index.json -> ResNet训练/推理",
+    "数据集(训练图片) -> dataset_reference_cases -> 典型案例库 -> AI相似案例",
+    "医生纠正 -> feedback_corrections -> 迭代学习 -> 知识库/案例库/TextCNN样本"
+  ],
+  "xray_bone_injury_labels": [
+    "手臂骨折",
+    "手掌骨折",
+    "脊椎骨折",
+    "腿部骨折",
+    "脚部骨折",
+    "关节脱位"
+  ],
+  "note": "归档备份与下载暂存不参与训练；训练仅扫描 数据集 下各检查类型目录"
+}

@@ -1,0 +1,25 @@
+{
+  "exam_types": [
+    "X光片",
+    "胸部CT"
+  ],
+  "features": "斑片状、片状高密度影，边缘模糊；Radiologic findings in 2 patients. chest CT scan revealing a ribbon-like area of parenchymal consolidation with air bronchogram. This formation is surrounded by several areas of slightly increased density of the pulmonary parenchyma, with ground-glass appearance, with multiple centrilobular micronodules some of which had a tree-in-bud aspect. In the right superior lobe, some calcified nodular formations are described, associated with calcified lymph nodes, compatible with the primary complex. Furthermore, there are several mediastinal lymphadenopathies；Radiologic findings in 2 patients. chest CT scan revealing a ribbon-like area of parenchymal consolidation with air bronchogram. This formation is surrounded by several areas of slightly increased density of the pulmonary parenchyma, with ground-glass appearance, with multiple centrilobular micronodules some of which had a tree-in-bud aspect. In the right superior lobe, some calcified nodular formations are described, associated with calcified lymph nodes, compatible with the primary complex. Furthermore, there are several mediastinal lymphadenopathies；Radiologic findings in 2 patients. chest CT scan revealing a ribbon-like area of parenchymal consolidation with air bronchogram. This formation is surrounded by several areas of slightly increased density of the pulmonary parenchyma, with ground-glass appearance, with multiple centrilobular micronodules some of which had a tree-in-bud aspect. In the right superior lobe, some calcified nodular formations are described, associated with calcified lymph nodes, compatible with the primary complex. Furthermore, there are several mediastinal lymphadenopathies；斑片状、片状高密度影，边缘模糊（本地数据集共 2200 张参考图）（本地数据集共 2200 张参考图）（本地数据集共 2200 张训练图）（本地数据集共 2200 张训练图）",
+  "differential": [
+    "肺结核",
+    "肺部肿瘤"
+  ],
+  "treatment": "抗感染治疗，治疗后复查影像",
+  "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+  "example_descriptions": [
+    "The patient's chest x-ray indicated no pathology or localized consolidation.",
+    "Chest X-ray (A-P portable film), significant for bilateral lower lobe patchy infiltrates.",
+    "CXR with A-P portable film, significant for bilateral infiltrates.",
+    "CXR portable film, significant for a right lower lobe infiltrate.",
+    "Chest radiograph (A-C): Diffused, patchy opacities and consolidations, bilaterally (more in right lung). . Rounded mass in the left lung at the level of the lower pole of the hilum (A)."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 226
+}

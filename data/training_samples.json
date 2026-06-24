@@ -1,0 +1,14 @@
+{
+  "X光片": [
+    {
+      "text": "手掌内部明显骨折",
+      "label": "手掌骨折",
+      "source": "doctor_feedback_33"
+    },
+    {
+      "text": "肺部明显积液",
+      "label": "胸腔积液",
+      "source": "doctor_feedback_35"
+    }
+  ]
+}

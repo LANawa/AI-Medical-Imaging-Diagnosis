@@ -1,0 +1,24 @@
+{
+  "exam_types": [
+    "头颅MRI"
+  ],
+  "features": "脑沟增宽、脑室扩大，皮层变薄；On the left (1a, 2a, 3a), we show T2-hyperintense symmetric periventricular lesions (red-filled arrows) in both mother and daughter. In (2a), we can see T2-hyperintensities in the basal ganglia (empty arrow) of the daughter, less evident in her MRI follow-up in 2023 (3a). On the central column (1b, 2b, 3b), widespread atrophy of the cerebellar vermis is evident in both mother and daughter (1b, 2b), without evident worsening in the follow-up MRI (3b) in the daughter. T2-hyperintensities around the IV ventricle (thin black arrows) are more pronounced in the daughter than the mother, maybe due to a higher cerebellar vermis atrophy. On the right (1c, 2c, 3c), in the sagittal images, we can see prominent atrophy of the cerebellum, brainstem (with spare of pons) and cervical spinal cord. All MRI sequences are FLAIR, apart from (1c) (T1)；On the left (1a, 2a, 3a), we show T2-hyperintense symmetric periventricular lesions (red-filled arrows) in both mother and daughter. In (2a), we can see T2-hyperintensities in the basal ganglia (empty arrow) of the daughter, less evident in her MRI follow-up in 2023 (3a). On the central column (1b, 2b, 3b), widespread atrophy of the cerebellar vermis is evident in both mother and daughter (1b, 2b), without evident worsening in the follow-up MRI (3b) in the daughter. T2-hyperintensities around the IV ventricle (thin black arrows) are more pronounced in the daughter than the mother, maybe due to a higher cerebellar vermis atrophy. On the right (1c, 2c, 3c), in the sagittal images, we can see prominent atrophy of the cerebellum, brainstem (with spare of pons) and cervical spinal cord. All MRI sequences are FLAIR, apart from (1c) (T1)；On the left (1a, 2a, 3a), we show T2-hyperintense symmetric periventricular lesions (red-filled arrows) in both mother and daughter. In (2a), we can see T2-hyperintensities in the basal ganglia (empty arrow) of the daughter, less evident in her MRI follow-up in 2023 (3a). On the central column (1b, 2b, 3b), widespread atrophy of the cerebellar vermis is evident in both mother and daughter (1b, 2b), without evident worsening in the follow-up MRI (3b) in the daughter. T2-hyperintensities around the IV ventricle (thin black arrows) are more pronounced in the daughter than the mother, maybe due to a higher cerebellar vermis atrophy. On the right (1c, 2c, 3c), in the sagittal images, we can see prominent atrophy of the cerebellum, brainstem (with spare of pons) and cervical spinal cord. All MRI sequences are FLAIR, apart from (1c) (T1)；脑沟增宽、脑室扩大，皮层变薄（本地数据集共 1001 张参考图）（本地数据集共 1001 张参考图）（本地数据集共 1001 张训练图）（本地数据集共 1001 张训练图）",
+  "differential": [
+    "正常老化",
+    "痴呆"
+  ],
+  "treatment": "认知评估，对症支持治疗",
+  "diagnostic_criteria": "结合头颅MRI影像所见，参考典型征象",
+  "example_descriptions": [
+    "Findings of brain MRI in patients. (B, F) The MRI finding presented as an abnormally small neurohypophysis without encephalatrophy in patient 2.",
+    "Findings of brain MRI in patients. (D, H) No signs of brain atrophy and a normal high signal of neurohypophysis (arrowhead in H) were displayed in patient 6.",
+    "Findings of brain MRI in patients. (B, F) The MRI finding presented as an abnormally small neurohypophysis without encephalatrophy in patient 2.",
+    "Findings of brain MRI in patients. (D, H) No signs of brain atrophy and a normal high signal of neurohypophysis (arrowhead in H) were displayed in patient 6.",
+    "MRI images of the proband at evaluation. Portrayed are representative images from a T1-weighted sequence indicating severe global atrophy, slightly right > left, most pronounced in frontal, temporal, and parietal regions, and deemed consistent with behavioral variant frontotemporal dementia."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 227
+}

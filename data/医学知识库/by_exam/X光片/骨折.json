@@ -1,0 +1,24 @@
+{
+  "exam_types": [
+    "X光片"
+  ],
+  "features": "骨皮质连续性中断，可伴移位、成角；Radiographs after the removal of the hip spicacast at 8 weeks following reduction. Standard, b. Frogleg) after the removal of the hip spicacast at 8 weeks after the reduction of the slipped capital femoral epiphysis. The fracture has healed and the affected left epiphysis has the same size and shape as the contralateral. No signs of avascular necrosis or any other pathology can be identified；Radiographs after the removal of the hip spicacast at 8 weeks following reduction. Standard, b. Frogleg) after the removal of the hip spicacast at 8 weeks after the reduction of the slipped capital femoral epiphysis. The fracture has healed and the affected left epiphysis has the same size and shape as the contralateral. No signs of avascular necrosis or any other pathology can be identified；Radiographs after the removal of the hip spicacast at 8 weeks following reduction. Standard, b. Frogleg) after the removal of the hip spicacast at 8 weeks after the reduction of the slipped capital femoral epiphysis. The fracture has healed and the affected left epiphysis has the same size and shape as the contralateral. No signs of avascular necrosis or any other pathology can be identified；骨皮质连续性中断，可伴移位、成角（本地数据集共 1000 张参考图）（本地数据集共 1000 张参考图）（本地数据集共 1000 张训练图）（本地数据集共 1000 张训练图）",
+  "differential": [
+    "骨肿瘤",
+    "应力性改变"
+  ],
+  "treatment": "复位固定，必要时手术内固定",
+  "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+  "example_descriptions": [
+    "Chest X-ray showing new implantable central venous catheter inserted into the left subclavian vein (arrow in upper right corner) and fracture catheter fragment embolized to the middle lobe branch of the right segmentary pulmonary artery (arrow in lower left corner).",
+    "(a and b) The plain radiographs with Hoffa fracture of lateral condyle indicated by white arrow.",
+    "(a and b) The plain radiographs with Hoffa fracture of lateral condyle indicated by white arrow.",
+    "Oblique view. Showing the coronal fracture line involving both femoral condyles.",
+    "Lateral view. Following immediate fixation of bicondylar Hoffa fracture, Tibial spine Avulsion, and Patellar tendon repair."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 240
+}

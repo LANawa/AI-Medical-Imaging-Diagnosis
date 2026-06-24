@@ -1,0 +1,24 @@
+{
+  "exam_types": [
+    "胸部CT"
+  ],
+  "features": "类圆形结节或肿块，可有分叶、毛刺；CT angiogram of 70 year old male with metastatic renal cell carcinoma and obstruction of superior vena cava. . A. Transverse image through thorax at level of upper limit of pericardium shows occlusion of superior vena cava by metastatic adenopathy (*) and extensive network of venous collaterals (long white arrows) in mediastinum. Note early opacification of pulmonary vein (curved white arrow) in left lung through systemic-to-pulmonary venous anastomoses (not shown) across pleural thickening (short white arrow) and probable adhesions from remote left lower lobectomy. A, B. Pericardial veins (arrowheads in A) at anterior aspect of ascending aorta and pulmonary trunk are continuous with small vessels (arrows in B) along intrapericardial portions of great arteries；CT angiogram of 70 year old male with metastatic renal cell carcinoma and obstruction of superior vena cava. . A. Transverse image through thorax at level of upper limit of pericardium shows occlusion of superior vena cava by metastatic adenopathy (*) and extensive network of venous collaterals (long white arrows) in mediastinum. Note early opacification of pulmonary vein (curved white arrow) in left lung through systemic-to-pulmonary venous anastomoses (not shown) across pleural thickening (short white arrow) and probable adhesions from remote left lower lobectomy. A, B. Pericardial veins (arrowheads in A) at anterior aspect of ascending aorta and pulmonary trunk are continuous with small vessels (arrows in B) along intrapericardial portions of great arteries；CT angiogram of 70 year old male with metastatic renal cell carcinoma and obstruction of superior vena cava. . A. Transverse image through thorax at level of upper limit of pericardium shows occlusion of superior vena cava by metastatic adenopathy (*) and extensive network of venous collaterals (long white arrows) in mediastinum. Note early opacification of pulmonary vein (curved white arrow) in left lung through systemic-to-pulmonary venous anastomoses (not shown) across pleural thickening (short white arrow) and probable adhesions from remote left lower lobectomy. A, B. Pericardial veins (arrowheads in A) at anterior aspect of ascending aorta and pulmonary trunk are continuous with small vessels (arrows in B) along intrapericardial portions of great arteries；类圆形结节或肿块，可有分叶、毛刺（本地数据集共 1100 张参考图）（本地数据集共 1100 张参考图）（本地数据集共 1100 张训练图）（本地数据集共 1100 张训练图）",
+  "differential": [
+    "肺结核球",
+    "炎性假瘤"
+  ],
+  "treatment": "建议增强CT及病理活检",
+  "diagnostic_criteria": "结合胸部CT影像所见，参考典型征象",
+  "example_descriptions": [
+    "(A,B) After adjuvant therapy, a CT scan showed a persistency of the metastasis, which presented an unusual cavitating aspect.",
+    "(A,B) After adjuvant therapy, a CT scan showed a persistency of the metastasis, which presented an unusual cavitating aspect.",
+    "Thoracic computerized tomography (CT) scans for adenoid cystic carcinoma (ACC) in central airway. (A-G) Thoracic CT scans before placing the stent with 125I seeds.",
+    "Thoracic computerized tomography (CT) scans for adenoid cystic carcinoma (ACC) in central airway. (A-G) Thoracic CT scans before placing the stent with 125I seeds.",
+    "Thoracic computerized tomography (CT) scans for adenoid cystic carcinoma (ACC) in central airway. (A-G) Thoracic CT scans before placing the stent with 125I seeds."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 240
+}

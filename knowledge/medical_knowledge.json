@@ -1,0 +1,217 @@
+{
+  "关节脱位": {
+    "features": "关节面对位失常，骨端分离或半脱位",
+    "differential": [
+      "骨折合并脱位",
+      "韧带撕裂"
+    ],
+    "treatment": "尽早复位制动，评估韧带损伤，必要时手术",
+    "diagnostic_criteria": "结合X光片影像所见，参考典型征象"
+  },
+  "压缩性骨折": {
+    "features": "椎体高度减低呈楔形变，骨质密度减低，椎间隙多保留",
+    "differential": [
+      "椎体溶骨性转移瘤",
+      "脊柱结核"
+    ],
+    "treatment": "制动止痛，抗骨质疏松治疗，必要时椎体成形术",
+    "diagnostic_criteria": "结合X光片影像所见，参考典型征象"
+  },
+  "手掌骨折": {
+    "features": "手/腕部骨皮质中断，可累及掌骨、指骨或腕骨",
+    "differential": [
+      "关节脱位",
+      "软组织挫伤"
+    ],
+    "treatment": "手法复位固定，必要时手术内固定",
+    "diagnostic_criteria": "结合X光片影像所见，参考典型征象"
+  },
+  "手臂骨折": {
+    "features": "上肢骨皮质中断，可累及肱骨、尺桡骨或肘肩关节",
+    "differential": [
+      "关节脱位",
+      "骨肿瘤",
+      "病理性骨折"
+    ],
+    "treatment": "制动复位，必要时石膏或手术内固定",
+    "diagnostic_criteria": "结合X光片影像所见，参考典型征象"
+  },
+  "椎体溶骨性转移瘤": {
+    "features": "椎体骨质破坏伴楔形变，溶骨性病变，椎间隙常无明显狭窄",
+    "differential": [
+      "压缩性骨折",
+      "脊柱结核",
+      "多发性骨髓瘤"
+    ],
+    "treatment": "肿瘤专科评估，原发病治疗，必要时放疗/手术及椎体强化",
+    "diagnostic_criteria": "结合X光片影像所见，参考典型征象"
+  },
+  "正常": {
+    "features": "未见明确异常影像表现",
+    "treatment": "定期体检随访",
+    "diagnostic_criteria": "结合X光片影像所见，参考典型征象"
+  },
+  "肝囊肿": {
+    "features": "肝内无回声区，边界清晰，后方回声增强",
+    "differential": [
+      "肝脓肿",
+      "肝肿瘤囊变"
+    ],
+    "treatment": "小囊肿随访，较大或有症状者外科处理",
+    "diagnostic_criteria": "结合腹部B超影像所见，参考典型征象"
+  },
+  "肺气肿": {
+    "features": "肺野透亮度增高，肋间隙变宽，膈肌低平",
+    "differential": [
+      "慢性支气管炎",
+      "哮喘"
+    ],
+    "treatment": "戒烟，支气管扩张剂，呼吸康复",
+    "diagnostic_criteria": "结合X光片影像所见，参考典型征象"
+  },
+  "肺炎": {
+    "features": "斑片状、片状高密度影，边缘模糊",
+    "differential": [
+      "肺结核",
+      "肺部肿瘤"
+    ],
+    "treatment": "抗感染治疗，治疗后复查影像",
+    "diagnostic_criteria": "结合X光片影像所见，参考典型征象"
+  },
+  "肺结核": {
+    "features": "多发斑片、结节，好发于上叶尖后段",
+    "differential": [
+      "肺炎",
+      "肺癌"
+    ],
+    "treatment": "规范抗结核治疗",
+    "diagnostic_criteria": "结合胸部CT影像所见，参考典型征象"
+  },
+  "肺部肿瘤": {
+    "features": "类圆形结节或肿块，可有分叶、毛刺",
+    "differential": [
+      "肺结核球",
+      "炎性假瘤"
+    ],
+    "treatment": "建议增强CT及病理活检",
+    "diagnostic_criteria": "结合胸部CT影像所见，参考典型征象"
+  },
+  "肾结石": {
+    "features": "肾盂肾盏内强回声伴声影，可伴肾积水",
+    "differential": [
+      "输尿管结石",
+      "肾肿瘤"
+    ],
+    "treatment": "多饮水，必要时碎石或手术取石",
+    "diagnostic_criteria": "结合腹部B超影像所见，参考典型征象"
+  },
+  "胆囊炎": {
+    "features": "胆囊壁增厚、粗糙，可伴结石强回声及声影",
+    "differential": [
+      "胆总管结石",
+      "胰腺炎"
+    ],
+    "treatment": "抗感染治疗，必要时胆囊切除",
+    "diagnostic_criteria": "结合腹部B超影像所见，参考典型征象"
+  },
+  "胸腔积液": {
+    "features": "肋膈角变钝或消失，弧形液平面",
+    "differential": [
+      "胸膜增厚",
+      "肺炎"
+    ],
+    "treatment": "查明病因，必要时胸腔穿刺引流",
+    "diagnostic_criteria": "结合X光片影像所见，参考典型征象"
+  },
+  "脂肪肝": {
+    "features": "肝脏回声增强、远场衰减，肝内管道结构显示不清",
+    "differential": [
+      "肝炎",
+      "肝纤维化"
+    ],
+    "treatment": "控制饮食、减重，必要时保肝治疗",
+    "diagnostic_criteria": "结合腹部B超影像所见，参考典型征象"
+  },
+  "脊椎骨折": {
+    "features": "椎体高度减低或骨皮质中断，可呈楔形变",
+    "differential": [
+      "压缩性骨折",
+      "椎体溶骨性转移瘤",
+      "脊柱结核"
+    ],
+    "treatment": "制动止痛，评估稳定性，必要时椎体成形或内固定",
+    "diagnostic_criteria": "结合X光片影像所见，参考典型征象"
+  },
+  "脑出血": {
+    "features": "T1 高信号、T2 低-高信号，伴占位效应",
+    "differential": [
+      "脑梗死",
+      "脑肿瘤出血"
+    ],
+    "treatment": "控制血压，必要时外科血肿清除",
+    "diagnostic_criteria": "结合头颅MRI影像所见，参考典型征象"
+  },
+  "脑梗死": {
+    "features": "T2/FLAIR 高信号，DWI 弥散受限，可伴脑萎缩",
+    "differential": [
+      "脑出血",
+      "脑肿瘤"
+    ],
+    "treatment": "溶栓/抗血小板，康复训练，控制危险因素",
+    "diagnostic_criteria": "结合头颅MRI影像所见，参考典型征象"
+  },
+  "脑肿瘤": {
+    "features": "占位性病变，可伴水肿、强化不均",
+    "differential": [
+      "脑脓肿",
+      "转移瘤"
+    ],
+    "treatment": "神经外科评估，手术/放疗/化疗",
+    "diagnostic_criteria": "结合头颅MRI影像所见，参考典型征象"
+  },
+  "脑萎缩": {
+    "features": "脑沟增宽、脑室扩大，皮层变薄",
+    "differential": [
+      "正常老化",
+      "痴呆"
+    ],
+    "treatment": "认知评估，对症支持治疗",
+    "diagnostic_criteria": "结合头颅MRI影像所见，参考典型征象"
+  },
+  "脚部骨折": {
+    "features": "踝足部骨皮质中断，可累及踝、跟骨、跖骨等",
+    "differential": [
+      "关节脱位",
+      "韧带损伤"
+    ],
+    "treatment": "制动固定，必要时手术复位内固定",
+    "diagnostic_criteria": "结合X光片影像所见，参考典型征象"
+  },
+  "腿部骨折": {
+    "features": "下肢骨皮质中断，可累及股骨、胫腓骨或髋膝关节",
+    "differential": [
+      "关节脱位",
+      "骨肿瘤"
+    ],
+    "treatment": "牵引复位或手术内固定，早期康复锻炼",
+    "diagnostic_criteria": "结合X光片影像所见，参考典型征象"
+  },
+  "间质性肺病": {
+    "features": "网格状、蜂窝状改变",
+    "differential": [
+      "肺水肿",
+      "肺泡蛋白沉积症"
+    ],
+    "treatment": "肺功能检查，专科随访",
+    "diagnostic_criteria": "结合胸部CT影像所见，参考典型征象"
+  },
+  "骨折": {
+    "features": "骨皮质连续性中断，可伴移位、成角",
+    "differential": [
+      "骨肿瘤",
+      "应力性改变"
+    ],
+    "treatment": "复位固定，必要时手术内固定",
+    "diagnostic_criteria": "结合X光片影像所见，参考典型征象"
+  }
+}

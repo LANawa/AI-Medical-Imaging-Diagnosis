@@ -1,0 +1,578 @@
+{
+  "updated_at": "2026-06-13 16:48:32",
+  "disease_count": 24,
+  "diseases": {
+    "正常": {
+      "exam_types": [
+        "X光片",
+        "头颅MRI",
+        "胸部CT",
+        "腹部B超"
+      ],
+      "features": "未见明确异常影像表现；Clinical and molecular findings in a patient with hypophosphatasia. (A) X-ray examinations of the wrist and knee showed typical features of hypophosphatasia, whereas the head and chest showed no abnormal features (a and b). X-ray examinations of the wrist and knee after initiation of asfotase alfa (AA) therapy with the standard dose (2 mg/kg, three times per week = 6 mg/kg/week) showed substantial improvement of rickets (c. 59 days of age). Temporary interruption of AA therapy did not worsen skeletal features, as indicated by reduction of Rickets Severity Scale score from 4.5 to 2.0 and maintenance of Radiographic Global Impression of Change rating +2 (d). Lower doses of AA (2 mg/kg/week) maintained normalized skeletal features (e and f). X-ray examination of knee revealed slight distal metaphyseal demineralization (g); increased dose from 2 mg/kg/week to 2.4 mg/kg/week led to recovery of mineralization (h). \"Day\" represents days of age；Clinical and molecular findings in a patient with hypophosphatasia. (A) X-ray examinations of the wrist and knee showed typical features of hypophosphatasia, whereas the head and chest showed no abnormal features (a and b). X-ray examinations of the wrist and knee after initiation of asfotase alfa (AA) therapy with the standard dose (2 mg/kg, three times per week = 6 mg/kg/week) showed substantial improvement of rickets (c. 59 days of age). Temporary interruption of AA therapy did not worsen skeletal features, as indicated by reduction of Rickets Severity Scale score from 4.5 to 2.0 and maintenance of Radiographic Global Impression of Change rating +2 (d). Lower doses of AA (2 mg/kg/week) maintained normalized skeletal features (e and f). X-ray examination of knee revealed slight distal metaphyseal demineralization (g); increased dose from 2 mg/kg/week to 2.4 mg/kg/week led to recovery of mineralization (h). \"Day\" represents days of age；Clinical and molecular findings in a patient with hypophosphatasia. (A) X-ray examinations of the wrist and knee showed typical features of hypophosphatasia, whereas the head and chest showed no abnormal features (a and b). X-ray examinations of the wrist and knee after initiation of asfotase alfa (AA) therapy with the standard dose (2 mg/kg, three times per week = 6 mg/kg/week) showed substantial improvement of rickets (c. 59 days of age). Temporary interruption of AA therapy did not worsen skeletal features, as indicated by reduction of Rickets Severity Scale score from 4.5 to 2.0 and maintenance of Radiographic Global Impression of Change rating +2 (d). Lower doses of AA (2 mg/kg/week) maintained normalized skeletal features (e and f). X-ray examination of knee revealed slight distal metaphyseal demineralization (g); increased dose from 2 mg/kg/week to 2.4 mg/kg/week led to recovery of mineralization (h). \"Day\" represents days of age；未见明确异常影像表现（本地数据集共 4101 张参考图）（本地数据集共 4101 张参考图）（本地数据集共 4101 张训练图）（本地数据集共 4101 张训练图）",
+      "differential": [],
+      "treatment": "定期体检随访",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "(B) X-ray of the right knee in a half-year follow-up of the patient after discharge. No obvious abnormality is found.",
+        "Chest X-ray showing cardiomegaly and normal pulmonary parenchyma.",
+        "Chest x-ray Preoperative electrocardiogram indicated sinus arrhythmia and chest x-ray showed normal chest image.",
+        "Preoperative marking and plain radiograph. Note the presence of sacral dimple prior to surgery but no abnormality seen from x-ray.",
+        "(d) The lateral radiograph of the left knee is unremarkable."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 240
+    },
+    "肺炎": {
+      "exam_types": [
+        "X光片",
+        "胸部CT"
+      ],
+      "features": "斑片状、片状高密度影，边缘模糊；Radiologic findings in 2 patients. chest CT scan revealing a ribbon-like area of parenchymal consolidation with air bronchogram. This formation is surrounded by several areas of slightly increased density of the pulmonary parenchyma, with ground-glass appearance, with multiple centrilobular micronodules some of which had a tree-in-bud aspect. In the right superior lobe, some calcified nodular formations are described, associated with calcified lymph nodes, compatible with the primary complex. Furthermore, there are several mediastinal lymphadenopathies；Radiologic findings in 2 patients. chest CT scan revealing a ribbon-like area of parenchymal consolidation with air bronchogram. This formation is surrounded by several areas of slightly increased density of the pulmonary parenchyma, with ground-glass appearance, with multiple centrilobular micronodules some of which had a tree-in-bud aspect. In the right superior lobe, some calcified nodular formations are described, associated with calcified lymph nodes, compatible with the primary complex. Furthermore, there are several mediastinal lymphadenopathies；Radiologic findings in 2 patients. chest CT scan revealing a ribbon-like area of parenchymal consolidation with air bronchogram. This formation is surrounded by several areas of slightly increased density of the pulmonary parenchyma, with ground-glass appearance, with multiple centrilobular micronodules some of which had a tree-in-bud aspect. In the right superior lobe, some calcified nodular formations are described, associated with calcified lymph nodes, compatible with the primary complex. Furthermore, there are several mediastinal lymphadenopathies；斑片状、片状高密度影，边缘模糊（本地数据集共 2200 张参考图）（本地数据集共 2200 张参考图）（本地数据集共 2200 张训练图）（本地数据集共 2200 张训练图）",
+      "differential": [
+        "肺结核",
+        "肺部肿瘤"
+      ],
+      "treatment": "抗感染治疗，治疗后复查影像",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "The patient's chest x-ray indicated no pathology or localized consolidation.",
+        "Chest X-ray (A-P portable film), significant for bilateral lower lobe patchy infiltrates.",
+        "CXR with A-P portable film, significant for bilateral infiltrates.",
+        "CXR portable film, significant for a right lower lobe infiltrate.",
+        "Chest radiograph (A-C): Diffused, patchy opacities and consolidations, bilaterally (more in right lung). . Rounded mass in the left lung at the level of the lower pole of the hilum (A)."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 226
+    },
+    "肺结核": {
+      "exam_types": [
+        "胸部CT"
+      ],
+      "features": "多发斑片、结节，好发于上叶尖后段；Magnetic resonance spectroscopy (MRS) from different voxels within and around the brainstem lesion. Panels represent MRS spectra acquired from multiple voxels of the lesion and surrounding tissue. Panel 1: Markedly elevated choline (Cho) peak and reduced N-acetylaspartate (NAA) with a lipid-lactate peak at approximately 1.3 ppm, suggestive of necrotic inflammation. Panel 2: Similar spectral profile with elevated Cho and reduced NAA, indicating active granulomatous inflammation. Panel 3: Dominant lipid-lactate peak, severely reduced NAA, and suppressed creatine, typical of the caseating tuberculoma core. Panel 4: Spectra from adjacent parenchyma showing near-normal metabolite ratios, used as an internal control；Magnetic resonance spectroscopy (MRS) from different voxels within and around the brainstem lesion. Panels represent MRS spectra acquired from multiple voxels of the lesion and surrounding tissue. Panel 1: Markedly elevated choline (Cho) peak and reduced N-acetylaspartate (NAA) with a lipid-lactate peak at approximately 1.3 ppm, suggestive of necrotic inflammation. Panel 2: Similar spectral profile with elevated Cho and reduced NAA, indicating active granulomatous inflammation. Panel 3: Dominant lipid-lactate peak, severely reduced NAA, and suppressed creatine, typical of the caseating tuberculoma core. Panel 4: Spectra from adjacent parenchyma showing near-normal metabolite ratios, used as an internal control；Magnetic resonance spectroscopy (MRS) from different voxels within and around the brainstem lesion. Panels represent MRS spectra acquired from multiple voxels of the lesion and surrounding tissue. Panel 1: Markedly elevated choline (Cho) peak and reduced N-acetylaspartate (NAA) with a lipid-lactate peak at approximately 1.3 ppm, suggestive of necrotic inflammation. Panel 2: Similar spectral profile with elevated Cho and reduced NAA, indicating active granulomatous inflammation. Panel 3: Dominant lipid-lactate peak, severely reduced NAA, and suppressed creatine, typical of the caseating tuberculoma core. Panel 4: Spectra from adjacent parenchyma showing near-normal metabolite ratios, used as an internal control；多发斑片、结节，好发于上叶尖后段（本地数据集共 1000 张参考图）（本地数据集共 1000 张参考图）（本地数据集共 1000 张训练图）（本地数据集共 1000 张训练图）",
+      "differential": [
+        "肺炎",
+        "肺癌"
+      ],
+      "treatment": "规范抗结核治疗",
+      "diagnostic_criteria": "结合胸部CT影像所见，参考典型征象",
+      "example_descriptions": [
+        "2 months after antituberculosis therapy.",
+        "2 months after antituberculosis therapy.",
+        "2 months after antituberculosis therapy.",
+        "A 21-year-old man with Mycobacterium avium infection combined with a bronchogenic cyst. (A) Chest computed tomography (CT) revealed a multi-loculated cystic mass with bronchiolitis in the right upper lobe.",
+        "Radiological diagnosis of disseminated tuberculosis. CT scan of the thorax on day +43 after allogeneic stem cell transplantation revealed a borderline sized mediastinal lymph node with central necrosis."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 42
+    },
+    "肺部肿瘤": {
+      "exam_types": [
+        "胸部CT"
+      ],
+      "features": "类圆形结节或肿块，可有分叶、毛刺；CT angiogram of 70 year old male with metastatic renal cell carcinoma and obstruction of superior vena cava. . A. Transverse image through thorax at level of upper limit of pericardium shows occlusion of superior vena cava by metastatic adenopathy (*) and extensive network of venous collaterals (long white arrows) in mediastinum. Note early opacification of pulmonary vein (curved white arrow) in left lung through systemic-to-pulmonary venous anastomoses (not shown) across pleural thickening (short white arrow) and probable adhesions from remote left lower lobectomy. A, B. Pericardial veins (arrowheads in A) at anterior aspect of ascending aorta and pulmonary trunk are continuous with small vessels (arrows in B) along intrapericardial portions of great arteries；CT angiogram of 70 year old male with metastatic renal cell carcinoma and obstruction of superior vena cava. . A. Transverse image through thorax at level of upper limit of pericardium shows occlusion of superior vena cava by metastatic adenopathy (*) and extensive network of venous collaterals (long white arrows) in mediastinum. Note early opacification of pulmonary vein (curved white arrow) in left lung through systemic-to-pulmonary venous anastomoses (not shown) across pleural thickening (short white arrow) and probable adhesions from remote left lower lobectomy. A, B. Pericardial veins (arrowheads in A) at anterior aspect of ascending aorta and pulmonary trunk are continuous with small vessels (arrows in B) along intrapericardial portions of great arteries；CT angiogram of 70 year old male with metastatic renal cell carcinoma and obstruction of superior vena cava. . A. Transverse image through thorax at level of upper limit of pericardium shows occlusion of superior vena cava by metastatic adenopathy (*) and extensive network of venous collaterals (long white arrows) in mediastinum. Note early opacification of pulmonary vein (curved white arrow) in left lung through systemic-to-pulmonary venous anastomoses (not shown) across pleural thickening (short white arrow) and probable adhesions from remote left lower lobectomy. A, B. Pericardial veins (arrowheads in A) at anterior aspect of ascending aorta and pulmonary trunk are continuous with small vessels (arrows in B) along intrapericardial portions of great arteries；类圆形结节或肿块，可有分叶、毛刺（本地数据集共 1100 张参考图）（本地数据集共 1100 张参考图）（本地数据集共 1100 张训练图）（本地数据集共 1100 张训练图）",
+      "differential": [
+        "肺结核球",
+        "炎性假瘤"
+      ],
+      "treatment": "建议增强CT及病理活检",
+      "diagnostic_criteria": "结合胸部CT影像所见，参考典型征象",
+      "example_descriptions": [
+        "(A,B) After adjuvant therapy, a CT scan showed a persistency of the metastasis, which presented an unusual cavitating aspect.",
+        "(A,B) After adjuvant therapy, a CT scan showed a persistency of the metastasis, which presented an unusual cavitating aspect.",
+        "Thoracic computerized tomography (CT) scans for adenoid cystic carcinoma (ACC) in central airway. (A-G) Thoracic CT scans before placing the stent with 125I seeds.",
+        "Thoracic computerized tomography (CT) scans for adenoid cystic carcinoma (ACC) in central airway. (A-G) Thoracic CT scans before placing the stent with 125I seeds.",
+        "Thoracic computerized tomography (CT) scans for adenoid cystic carcinoma (ACC) in central airway. (A-G) Thoracic CT scans before placing the stent with 125I seeds."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 240
+    },
+    "间质性肺病": {
+      "exam_types": [
+        "胸部CT"
+      ],
+      "features": "网格状、蜂窝状改变；In A, an HRCT scan showing left pneumothorax and extensive bilateral areas\nof ground-glass attenuation. In B, findings of desquamative interstitial\npneumonitis on histology of an open lung biopsy sample, revealing that the\narchitecture of the lung parenchyma and small airways is intact, with mild\ninterstitial thickening. There are areas of alveolar filling with pooled\nalveolar macrophages, without granuloma formation (H&E; scale bar, 200 im). In C, detail of Figure 2B showing alveolar septa with reactive pneumocytes and\nintra-alveolar macrophage accumulation (H&E; scale bar, 20 microm)；In A, an HRCT scan showing left pneumothorax and extensive bilateral areas\nof ground-glass attenuation. In B, findings of desquamative interstitial\npneumonitis on histology of an open lung biopsy sample, revealing that the\narchitecture of the lung parenchyma and small airways is intact, with mild\ninterstitial thickening. There are areas of alveolar filling with pooled\nalveolar macrophages, without granuloma formation (H&E; scale bar, 200 im). In C, detail of Figure 2B showing alveolar septa with reactive pneumocytes and\nintra-alveolar macrophage accumulation (H&E; scale bar, 20 microm)；In A, an HRCT scan showing left pneumothorax and extensive bilateral areas\nof ground-glass attenuation. In B, findings of desquamative interstitial\npneumonitis on histology of an open lung biopsy sample, revealing that the\narchitecture of the lung parenchyma and small airways is intact, with mild\ninterstitial thickening. There are areas of alveolar filling with pooled\nalveolar macrophages, without granuloma formation (H&E; scale bar, 200 im). In C, detail of Figure 2B showing alveolar septa with reactive pneumocytes and\nintra-alveolar macrophage accumulation (H&E; scale bar, 20 microm)；网格状、蜂窝状改变（本地数据集共 1100 张参考图）（本地数据集共 1100 张参考图）（本地数据集共 1100 张训练图）（本地数据集共 1100 张训练图）",
+      "differential": [
+        "肺水肿",
+        "肺泡蛋白沉积症"
+      ],
+      "treatment": "肺功能检查，专科随访",
+      "diagnostic_criteria": "结合胸部CT影像所见，参考典型征象",
+      "example_descriptions": [
+        "Case 1: axial CT images of lung window settings at 3 months. Axial CT images show heterogeneous ground-glass opacities in both lung fields.",
+        "(A) Chest -Ct scan revealing a right upper lobe cavitary lesion surrounded by ground glass opacities, measuring about 2 x 2 cm.",
+        "The patient's CT scan of the chest during treatment. Chest CT at admission showed new patchy ground glass opacities in the right upper lung and right middle lobe (A).",
+        "Chest CT scanning of the patient. (D) Interstitial lung disease still existed but did not worsen after two cycles of envafolimab.",
+        "Chest computed tomography (CT) in the axial plane showing pneumomediastinum outlining the heart and other mediastinal structures. The lung parenchyma shows multiple bilateral peripheral and subpleural areas of ground-glass opacities."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 240
+    },
+    "脂肪肝": {
+      "exam_types": [
+        "腹部B超"
+      ],
+      "features": "肝脏回声增强、远场衰减，肝内管道结构显示不清；Liver ultrasound images in keeping with non-alcoholic fatty liver disease (NAFLD). Longitudinal. Images of the liver demonstrating a diffuse increase in echogenicity with loss of appreciation of the intrahepatic vasculature and loss of appreciation of the deeper aspects of the liver. The liver is more echogenic than the adjacent kidney (arrows). Appearances are in keeping with non-alcoholic fatty liver disease (NAFLD)；Liver ultrasound images in keeping with non-alcoholic fatty liver disease (NAFLD). Longitudinal. Images of the liver demonstrating a diffuse increase in echogenicity with loss of appreciation of the intrahepatic vasculature and loss of appreciation of the deeper aspects of the liver. The liver is more echogenic than the adjacent kidney (arrows). Appearances are in keeping with non-alcoholic fatty liver disease (NAFLD)；Liver ultrasound images in keeping with non-alcoholic fatty liver disease (NAFLD). Longitudinal. Images of the liver demonstrating a diffuse increase in echogenicity with loss of appreciation of the intrahepatic vasculature and loss of appreciation of the deeper aspects of the liver. The liver is more echogenic than the adjacent kidney (arrows). Appearances are in keeping with non-alcoholic fatty liver disease (NAFLD)；肝脏回声增强、远场衰减，肝内管道结构显示不清（本地数据集共 1000 张参考图）（本地数据集共 1000 张参考图）（本地数据集共 1000 张训练图）（本地数据集共 1000 张训练图）",
+      "differential": [
+        "肝炎",
+        "肝纤维化"
+      ],
+      "treatment": "控制饮食、减重，必要时保肝治疗",
+      "diagnostic_criteria": "结合腹部B超影像所见，参考典型征象",
+      "example_descriptions": [
+        "Liver ultrasound images in keeping with non-alcoholic fatty liver disease (NAFLD). Axial.",
+        "Liver ultrasound images in keeping with non-alcoholic fatty liver disease (NAFLD). Longitudinal. Images of the liver demonstrating a diffuse increase in echogenicity with loss of appreciation of the intrahepatic vasculature and loss of appreciation of the deeper aspects of the liver. The liver is more echogenic than the adjacent kidney (arrows). Appearances are in keeping with non-alcoholic fatty liver disease (NAFLD)."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 2
+    },
+    "胆囊炎": {
+      "exam_types": [
+        "腹部B超"
+      ],
+      "features": "胆囊壁增厚、粗糙，可伴结石强回声及声影；Preoperative findings in a 3-year-old child with gallbladder torsion who underwent laparoscopic cholecystectomy. B, Day 2 of admission: abdominal ultrasonography reveals exacerbation of gallbladder wall thickness, 12 mm in size, and lack of intramural blood flow；Preoperative findings in a 3-year-old child with gallbladder torsion who underwent laparoscopic cholecystectomy. B, Day 2 of admission: abdominal ultrasonography reveals exacerbation of gallbladder wall thickness, 12 mm in size, and lack of intramural blood flow；Preoperative findings in a 3-year-old child with gallbladder torsion who underwent laparoscopic cholecystectomy. B, Day 2 of admission: abdominal ultrasonography reveals exacerbation of gallbladder wall thickness, 12 mm in size, and lack of intramural blood flow；胆囊壁增厚、粗糙，可伴结石强回声及声影（本地数据集共 1000 张参考图）（本地数据集共 1000 张参考图）（本地数据集共 1000 张训练图）（本地数据集共 1000 张训练图）",
+      "differential": [
+        "胆总管结石",
+        "胰腺炎"
+      ],
+      "treatment": "抗感染治疗，必要时胆囊切除",
+      "diagnostic_criteria": "结合腹部B超影像所见，参考典型征象",
+      "example_descriptions": [
+        "Abdominal ultrasound reveals normal liver and gallbladder. There is no abnormal echo in the gallbladder to suggest the presences of gallstone, inflammation, and metastasis.",
+        "Axial ultrasonographic image demonstrates a gallbladder gallstone (black arrow) without signs of acute cholecystitis.",
+        "Ultrasound mass showed signs of early cholecystitis.",
+        "Ultrasound showing two echogenic masses representing gallstones.",
+        "Endoscopic ultrasound showing a 4.9 mm gallstone and acoustic shadow (arrow) in the common bile duct."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 12
+    },
+    "肾结石": {
+      "exam_types": [
+        "腹部B超"
+      ],
+      "features": "肾盂肾盏内强回声伴声影，可伴肾积水；Color ultrasonography examination. Right kidney stone (a single hyperechoic nodule of 11 mm x 8 mm with acoustic shadow, represented by a red arrow), right kidney cysts (represented by yellow arrow)；Abdominal ultrasonographic image showing the empty bladder with a 3x3 mm hyper-echoic urolith, producing a black acoustic shadow；Color ultrasonography examination. Right kidney stone (a single hyperechoic nodule of 11 mm x 8 mm with acoustic shadow, represented by a red arrow), right kidney cysts (represented by yellow arrow)；Abdominal ultrasonographic image showing the empty bladder with a 3x3 mm hyper-echoic urolith, producing a black acoustic shadow；Color ultrasonography examination. Right kidney stone (a single hyperechoic nodule of 11 mm x 8 mm with acoustic shadow, represented by a red arrow), right kidney cysts (represented by yellow arrow)；Abdominal ultrasonographic image showing the empty bladder with a 3x3 mm hyper-echoic urolith, producing a black acoustic shadow；肾盂肾盏内强回声伴声影，可伴肾积水（本地数据集共 1000 张参考图）（本地数据集共 1000 张参考图）（本地数据集共 1000 张训练图）（本地数据集共 1000 张训练图）",
+      "differential": [
+        "输尿管结石",
+        "肾肿瘤"
+      ],
+      "treatment": "多饮水，必要时碎石或手术取石",
+      "diagnostic_criteria": "结合腹部B超影像所见，参考典型征象",
+      "example_descriptions": [
+        "Ultrasonography scan demonstrating moderate hydronephrosis with no renal stone. Arrow indicate dilated pelvicalyceal system.",
+        "Abdominal ultrasonographic image showing the empty bladder with a 3x3 mm hyper-echoic urolith, producing a black acoustic shadow.",
+        "Color ultrasonography examination. Right kidney stone (a single hyperechoic nodule of 11 mm x 8 mm with acoustic shadow, represented by a red arrow), right kidney cysts (represented by yellow arrow).",
+        "Renal dysfunction details. (B) Right kidney stone found via ultrasound examination."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 4
+    },
+    "肝囊肿": {
+      "exam_types": [
+        "腹部B超"
+      ],
+      "features": "肝内无回声区，边界清晰，后方回声增强；Ultrasound and macroscopic features of the hepatic vascular hamartoma. (A,B) The hepatic cysts are anechoic and homogeneous with a septate architecture；Another view via ultrasonography of the patient's simple liver cysts two years before his latest admission；Ultrasound and macroscopic features of the hepatic vascular hamartoma. (A,B) The hepatic cysts are anechoic and homogeneous with a septate architecture；Another view via ultrasonography of the patient's simple liver cysts two years before his latest admission；Ultrasound and macroscopic features of the hepatic vascular hamartoma. (A,B) The hepatic cysts are anechoic and homogeneous with a septate architecture；Another view via ultrasonography of the patient's simple liver cysts two years before his latest admission；肝内无回声区，边界清晰，后方回声增强（本地数据集共 1018 张参考图）（本地数据集共 1018 张参考图）（本地数据集共 1018 张训练图）（本地数据集共 1018 张训练图）",
+      "differential": [
+        "肝脓肿",
+        "肝肿瘤囊变"
+      ],
+      "treatment": "小囊肿随访，较大或有症状者外科处理",
+      "diagnostic_criteria": "结合腹部B超影像所见，参考典型征象",
+      "example_descriptions": [
+        "Appearance via ultrasonography of simple liver cysts two years before the patient's latest admission.",
+        "Another view via ultrasonography of the patient's simple liver cysts two years before his latest admission.",
+        "Ultrasound and macroscopic features of the hepatic vascular hamartoma. (A,B) The hepatic cysts are anechoic and homogeneous with a septate architecture."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 3
+    },
+    "脑梗死": {
+      "exam_types": [
+        "头颅MRI"
+      ],
+      "features": "T2/FLAIR 高信号，DWI 弥散受限；Stroke sites and corresponding visual field deficits on perimetry. Top Row: day 8 T2-weighted MRI scan, axial slices (radiological convention, so images are flipped) through occipital cortex showing left acute occipital lesion and demonstrating midbrain lesion (traced or circled in white). Despite the fact that his midbrain lesion was right-sided, the patient had persistent left ptosis, with left lid artifact present on perimetry (white arrow). T2 images are shown as subacute ischemic lesions are difficult to see on T1 images. His right partial homonymous visual deficit can be seen on his perimetric visual field maps (black arrows). Note that perimetric tests were 90. visual field tests. Bottom row: repeat MRI at 6 months, axial T1-weighted slices through occipital lobes, revealed interval infarction in the right occipital pole (traced in white). Lid artifact still present from ptosis (white arrow), but perimetry revealed almost complete resolution of right homonymous deficit despite interval development of partial left inferior quadrantanopia (gray speckled arrow). LE, left eye; RE, right eye；Stroke sites and corresponding visual field deficits on perimetry. Top Row: day 8 T2-weighted MRI scan, axial slices (radiological convention, so images are flipped) through occipital cortex showing left acute occipital lesion and demonstrating midbrain lesion (traced or circled in white). Despite the fact that his midbrain lesion was right-sided, the patient had persistent left ptosis, with left lid artifact present on perimetry (white arrow). T2 images are shown as subacute ischemic lesions are difficult to see on T1 images. His right partial homonymous visual deficit can be seen on his perimetric visual field maps (black arrows). Note that perimetric tests were 90. visual field tests. Bottom row: repeat MRI at 6 months, axial T1-weighted slices through occipital lobes, revealed interval infarction in the right occipital pole (traced in white). Lid artifact still present from ptosis (white arrow), but perimetry revealed almost complete resolution of right homonymous deficit despite interval development of partial left inferior quadrantanopia (gray speckled arrow). LE, left eye; RE, right eye；Stroke sites and corresponding visual field deficits on perimetry. Top Row: day 8 T2-weighted MRI scan, axial slices (radiological convention, so images are flipped) through occipital cortex showing left acute occipital lesion and demonstrating midbrain lesion (traced or circled in white). Despite the fact that his midbrain lesion was right-sided, the patient had persistent left ptosis, with left lid artifact present on perimetry (white arrow). T2 images are shown as subacute ischemic lesions are difficult to see on T1 images. His right partial homonymous visual deficit can be seen on his perimetric visual field maps (black arrows). Note that perimetric tests were 90. visual field tests. Bottom row: repeat MRI at 6 months, axial T1-weighted slices through occipital lobes, revealed interval infarction in the right occipital pole (traced in white). Lid artifact still present from ptosis (white arrow), but perimetry revealed almost complete resolution of right homonymous deficit despite interval development of partial left inferior quadrantanopia (gray speckled arrow). LE, left eye; RE, right eye；T2/FLAIR 高信号，DWI 弥散受限，可伴脑萎缩（本地数据集共 1000 张参考图）（本地数据集共 1000 张参考图）（本地数据集共 1000 张训练图）（本地数据集共 1000 张训练图）",
+      "differential": [
+        "脑出血",
+        "脑肿瘤"
+      ],
+      "treatment": "溶栓/抗血小板，康复训练，控制危险因素",
+      "diagnostic_criteria": "结合头颅MRI影像所见，参考典型征象",
+      "example_descriptions": [
+        "MRI revealed abnormal signals in the midbrain and thalamus. (A) The axial scanning of MRI revealed bilateral thalamic infarcts (DWI, diffusion-weighted imaging).",
+        "MRI revealed abnormal signals in the midbrain and thalamus. (B) The axial scanning of MRI revealed Mesencephalic infarction (DWI, diffusion-weighted imaging).",
+        "MRI revealed abnormal signals in the midbrain and thalamus. (C) The sagittal scanning of MRI revealed Mesencephalic infarction(T2-weighted MR images).",
+        "MRI diffusion-weighted imaging showing left cerebellar ischemic stroke in the posterior inferior cerebellar artery territory.",
+        "MRI diffusion-weighted image with high cortical left ACA/MCA watershed infarction."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 240
+    },
+    "脑出血": {
+      "exam_types": [
+        "头颅MRI"
+      ],
+      "features": "T1 高信号、T2 低-高信号，伴占位效应；Neuroimaging showing the findings of the initial diagnosis of cerebral toxoplasmosis and the first and third subsequent episodes of perilesional edema and enhancement around a calcification secondary to this opportunistic disease. In the first row: initial MRI (10/2010) with the lesion located in the precentral gyrus. (1) T1-weighted image, before contrast administration and (2) post-gadolinium image showing ring enhancement with an eccentric nodule in this lesion; in (3) and (4), T2 and FLAIR images, respectively, showing associated edema in the surrounding white matter. In (5), T2* image (GRE), with no signs of calcification or hemorrhage in this lesion; In the second row: MRI of the first episode of perilesional edema associated with calcification (11/2015). T1-weighted image showing the previous lesion with a smaller size, (6) before and (7) after gadolinium; in (8) and (9), T2 and FLAIR images, respectively, showing associated edema in the surrounding white matter. In (10), T2* image (GRE), some low signal areas can be seen, which may represent early calcium deposits; In the third row: following MRI (03/2016) showing resolution of the first episode of perilesional edema associated with calcification. T1-weighted images, (11) before and (12) after gadolinium, showing significant regression of the lesion enhancement and T2 (13) and FLAIR (14) images without edema. In (15), T2* image (GRE), better definition of the pronounced low signal areas, suggesting intensification of the calcium deposits in the lesion site; In the fourth row: CT and MRI (12/2021) of the last episode of perilesional edema associated with calcification. (16) CT showing calcification in lesion site with surrounding edema and (17) MRI T1-weighted post-gadolinium image with lesion enhancement, as well as increased perilesional edema in T2 (18) and FLAIR (19) images. In (20), T2* image (GRE), increasing of the pronounced low signal areas, compatible with the calcification showed in the concomitant CT scan (16); In the fifth row: subsequent MRI (04/2022) of the third episode of perilesional edema associated with calcification. T1-weighted images, (21) before and (22) after gadolinium, showing resolution of the inflammatory activity with minimal enhancement and the disappearance of the edema in the T2 (23) and FLAIR (24) images. In (25), T2* image (GRE) showing persistence of pronounced low signal areas, compatible with calcification (16)；Neuroimaging showing the findings of the initial diagnosis of cerebral toxoplasmosis and the first and third subsequent episodes of perilesional edema and enhancement around a calcification secondary to this opportunistic disease. In the first row: initial MRI (10/2010) with the lesion located in the precentral gyrus. (1) T1-weighted image, before contrast administration and (2) post-gadolinium image showing ring enhancement with an eccentric nodule in this lesion; in (3) and (4), T2 and FLAIR images, respectively, showing associated edema in the surrounding white matter. In (5), T2* image (GRE), with no signs of calcification or hemorrhage in this lesion; In the second row: MRI of the first episode of perilesional edema associated with calcification (11/2015). T1-weighted image showing the previous lesion with a smaller size, (6) before and (7) after gadolinium; in (8) and (9), T2 and FLAIR images, respectively, showing associated edema in the surrounding white matter. In (10), T2* image (GRE), some low signal areas can be seen, which may represent early calcium deposits; In the third row: following MRI (03/2016) showing resolution of the first episode of perilesional edema associated with calcification. T1-weighted images, (11) before and (12) after gadolinium, showing significant regression of the lesion enhancement and T2 (13) and FLAIR (14) images without edema. In (15), T2* image (GRE), better definition of the pronounced low signal areas, suggesting intensification of the calcium deposits in the lesion site; In the fourth row: CT and MRI (12/2021) of the last episode of perilesional edema associated with calcification. (16) CT showing calcification in lesion site with surrounding edema and (17) MRI T1-weighted post-gadolinium image with lesion enhancement, as well as increased perilesional edema in T2 (18) and FLAIR (19) images. In (20), T2* image (GRE), increasing of the pronounced low signal areas, compatible with the calcification showed in the concomitant CT scan (16); In the fifth row: subsequent MRI (04/2022) of the third episode of perilesional edema associated with calcification. T1-weighted images, (21) before and (22) after gadolinium, showing resolution of the inflammatory activity with minimal enhancement and the disappearance of the edema in the T2 (23) and FLAIR (24) images. In (25), T2* image (GRE) showing persistence of pronounced low signal areas, compatible with calcification (16)；Neuroimaging showing the findings of the initial diagnosis of cerebral toxoplasmosis and the first and third subsequent episodes of perilesional edema and enhancement around a calcification secondary to this opportunistic disease. In the first row: initial MRI (10/2010) with the lesion located in the precentral gyrus. (1) T1-weighted image, before contrast administration and (2) post-gadolinium image showing ring enhancement with an eccentric nodule in this lesion; in (3) and (4), T2 and FLAIR images, respectively, showing associated edema in the surrounding white matter. In (5), T2* image (GRE), with no signs of calcification or hemorrhage in this lesion; In the second row: MRI of the first episode of perilesional edema associated with calcification (11/2015). T1-weighted image showing the previous lesion with a smaller size, (6) before and (7) after gadolinium; in (8) and (9), T2 and FLAIR images, respectively, showing associated edema in the surrounding white matter. In (10), T2* image (GRE), some low signal areas can be seen, which may represent early calcium deposits; In the third row: following MRI (03/2016) showing resolution of the first episode of perilesional edema associated with calcification. T1-weighted images, (11) before and (12) after gadolinium, showing significant regression of the lesion enhancement and T2 (13) and FLAIR (14) images without edema. In (15), T2* image (GRE), better definition of the pronounced low signal areas, suggesting intensification of the calcium deposits in the lesion site; In the fourth row: CT and MRI (12/2021) of the last episode of perilesional edema associated with calcification. (16) CT showing calcification in lesion site with surrounding edema and (17) MRI T1-weighted post-gadolinium image with lesion enhancement, as well as increased perilesional edema in T2 (18) and FLAIR (19) images. In (20), T2* image (GRE), increasing of the pronounced low signal areas, compatible with the calcification showed in the concomitant CT scan (16); In the fifth row: subsequent MRI (04/2022) of the third episode of perilesional edema associated with calcification. T1-weighted images, (21) before and (22) after gadolinium, showing resolution of the inflammatory activity with minimal enhancement and the disappearance of the edema in the T2 (23) and FLAIR (24) images. In (25), T2* image (GRE) showing persistence of pronounced low signal areas, compatible with calcification (16)；T1 高信号、T2 低-高信号，伴占位效应（本地数据集共 1000 张参考图）（本地数据集共 1000 张参考图）（本地数据集共 1000 张训练图）（本地数据集共 1000 张训练图）",
+      "differential": [
+        "脑梗死",
+        "脑肿瘤出血"
+      ],
+      "treatment": "控制血压，必要时外科血肿清除",
+      "diagnostic_criteria": "结合头颅MRI影像所见，参考典型征象",
+      "example_descriptions": [
+        "Findings in sequential MRI brain scans. (A) was taken upon admission in October 2018, showing multiple spots of white matter hyperintensities (in the right central semiovale, lateral ventricle, and basal ganglia) with focal hemorrhage. Patchy, limited diffuse, high signal intensity can be seen in the right central semiovale, lateral ventricle, basal ganglia, and the right side of the brain stem in diffusion-weighted imaging (DWI).",
+        "Head MRI on admission. The head MRI reveals caudate nucleus hemorrhage and PRES, with hyperintense signals on T2.",
+        "Head MRI on admission. The head MRI reveals caudate nucleus hemorrhage and PRES, with hyperintense signals on T2.",
+        "Radiographic features of the metastatic brain tumor derived from leiomyosarcoma of the thigh. Computed tomography and MRI showing the right frontal tumor with a surrounding hematoma (c-e).",
+        "Radiographic features of the metastatic brain tumor derived from leiomyosarcoma of the thigh. Computed tomography and MRI showing the right frontal tumor with a surrounding hematoma (c-e)."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 240
+    },
+    "脑肿瘤": {
+      "exam_types": [
+        "头颅MRI"
+      ],
+      "features": "占位性病变，可伴水肿、强化不均；A 52-year-old man complained of blurred vision and unsteady gait for 2 months. The physical examination results showed left hemianopsia, and both VOS and VOD were 0.1. The MRI results revealed a falcotentorial meningioma, which had an isointense signal on T1-/T2-weighted imaging and homogeneous enhancement on contrast-enhanced MRI. The magnetic resonance venography results showed that the straight sinus was occluded (A). We implanted an Ommaya reservoir at 1 week before tumor resection and maintained the drainage at 200 ml per day. The patient then underwent tumor resection using the occipital interhemispheric approach. During the operation, the majority of the tumor base was located at the falx end and the tentorium. The tumor was removed in a piecemeal fashion. Finally, the tumor and the base were totally removed (Simpson grade I resection)；A 52-year-old man complained of blurred vision and unsteady gait for 2 months. The physical examination results showed left hemianopsia, and both VOS and VOD were 0.1. The MRI results revealed a falcotentorial meningioma, which had an isointense signal on T1-/T2-weighted imaging and homogeneous enhancement on contrast-enhanced MRI. The magnetic resonance venography results showed that the straight sinus was occluded (A). We implanted an Ommaya reservoir at 1 week before tumor resection and maintained the drainage at 200 ml per day. The patient then underwent tumor resection using the occipital interhemispheric approach. During the operation, the majority of the tumor base was located at the falx end and the tentorium. The tumor was removed in a piecemeal fashion. Finally, the tumor and the base were totally removed (Simpson grade I resection)；A 52-year-old man complained of blurred vision and unsteady gait for 2 months. The physical examination results showed left hemianopsia, and both VOS and VOD were 0.1. The MRI results revealed a falcotentorial meningioma, which had an isointense signal on T1-/T2-weighted imaging and homogeneous enhancement on contrast-enhanced MRI. The magnetic resonance venography results showed that the straight sinus was occluded (A). We implanted an Ommaya reservoir at 1 week before tumor resection and maintained the drainage at 200 ml per day. The patient then underwent tumor resection using the occipital interhemispheric approach. During the operation, the majority of the tumor base was located at the falx end and the tentorium. The tumor was removed in a piecemeal fashion. Finally, the tumor and the base were totally removed (Simpson grade I resection)；占位性病变，可伴水肿、强化不均（本地数据集共 1000 张参考图）（本地数据集共 1000 张参考图）（本地数据集共 1000 张训练图）（本地数据集共 1000 张训练图）",
+      "differential": [
+        "脑脓肿",
+        "转移瘤"
+      ],
+      "treatment": "神经外科评估，手术/放疗/化疗",
+      "diagnostic_criteria": "结合头颅MRI影像所见，参考典型征象",
+      "example_descriptions": [
+        "Radiographic features of the metastatic brain tumor derived from leiomyosarcoma of the thigh. Gadolinium-enhanced T1-weighted magnetic resonance imaging (MRI) demonstrating multiple brain tumors (a and b, arrows).",
+        "Radiographic features of the metastatic brain tumor derived from leiomyosarcoma of the thigh. Gadolinium-enhanced T1-weighted magnetic resonance imaging (MRI) demonstrating multiple brain tumors (a and b, arrows).",
+        "Radiographic features of the metastatic brain tumor derived from leiomyosarcoma of the thigh. MRI indicating total resection of the tumor (f).",
+        "Preoperative . (a and b) Voluminous polylobulated expansive brain tumor with skull base compromise, orbital and nasal invasion.",
+        "Preoperative . (a and b) Voluminous polylobulated expansive brain tumor with skull base compromise, orbital and nasal invasion."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 169
+    },
+    "脑萎缩": {
+      "exam_types": [
+        "头颅MRI"
+      ],
+      "features": "脑沟增宽、脑室扩大，皮层变薄；On the left (1a, 2a, 3a), we show T2-hyperintense symmetric periventricular lesions (red-filled arrows) in both mother and daughter. In (2a), we can see T2-hyperintensities in the basal ganglia (empty arrow) of the daughter, less evident in her MRI follow-up in 2023 (3a). On the central column (1b, 2b, 3b), widespread atrophy of the cerebellar vermis is evident in both mother and daughter (1b, 2b), without evident worsening in the follow-up MRI (3b) in the daughter. T2-hyperintensities around the IV ventricle (thin black arrows) are more pronounced in the daughter than the mother, maybe due to a higher cerebellar vermis atrophy. On the right (1c, 2c, 3c), in the sagittal images, we can see prominent atrophy of the cerebellum, brainstem (with spare of pons) and cervical spinal cord. All MRI sequences are FLAIR, apart from (1c) (T1)；On the left (1a, 2a, 3a), we show T2-hyperintense symmetric periventricular lesions (red-filled arrows) in both mother and daughter. In (2a), we can see T2-hyperintensities in the basal ganglia (empty arrow) of the daughter, less evident in her MRI follow-up in 2023 (3a). On the central column (1b, 2b, 3b), widespread atrophy of the cerebellar vermis is evident in both mother and daughter (1b, 2b), without evident worsening in the follow-up MRI (3b) in the daughter. T2-hyperintensities around the IV ventricle (thin black arrows) are more pronounced in the daughter than the mother, maybe due to a higher cerebellar vermis atrophy. On the right (1c, 2c, 3c), in the sagittal images, we can see prominent atrophy of the cerebellum, brainstem (with spare of pons) and cervical spinal cord. All MRI sequences are FLAIR, apart from (1c) (T1)；On the left (1a, 2a, 3a), we show T2-hyperintense symmetric periventricular lesions (red-filled arrows) in both mother and daughter. In (2a), we can see T2-hyperintensities in the basal ganglia (empty arrow) of the daughter, less evident in her MRI follow-up in 2023 (3a). On the central column (1b, 2b, 3b), widespread atrophy of the cerebellar vermis is evident in both mother and daughter (1b, 2b), without evident worsening in the follow-up MRI (3b) in the daughter. T2-hyperintensities around the IV ventricle (thin black arrows) are more pronounced in the daughter than the mother, maybe due to a higher cerebellar vermis atrophy. On the right (1c, 2c, 3c), in the sagittal images, we can see prominent atrophy of the cerebellum, brainstem (with spare of pons) and cervical spinal cord. All MRI sequences are FLAIR, apart from (1c) (T1)；脑沟增宽、脑室扩大，皮层变薄（本地数据集共 1001 张参考图）（本地数据集共 1001 张参考图）（本地数据集共 1001 张训练图）（本地数据集共 1001 张训练图）",
+      "differential": [
+        "正常老化",
+        "痴呆"
+      ],
+      "treatment": "认知评估，对症支持治疗",
+      "diagnostic_criteria": "结合头颅MRI影像所见，参考典型征象",
+      "example_descriptions": [
+        "Findings of brain MRI in patients. (B, F) The MRI finding presented as an abnormally small neurohypophysis without encephalatrophy in patient 2.",
+        "Findings of brain MRI in patients. (D, H) No signs of brain atrophy and a normal high signal of neurohypophysis (arrowhead in H) were displayed in patient 6.",
+        "Findings of brain MRI in patients. (B, F) The MRI finding presented as an abnormally small neurohypophysis without encephalatrophy in patient 2.",
+        "Findings of brain MRI in patients. (D, H) No signs of brain atrophy and a normal high signal of neurohypophysis (arrowhead in H) were displayed in patient 6.",
+        "MRI images of the proband at evaluation. Portrayed are representative images from a T1-weighted sequence indicating severe global atrophy, slightly right > left, most pronounced in frontal, temporal, and parietal regions, and deemed consistent with behavioral variant frontotemporal dementia."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 227
+    },
+    "骨折": {
+      "exam_types": [
+        "X光片"
+      ],
+      "features": "骨皮质连续性中断，可伴移位、成角；Radiographs after the removal of the hip spicacast at 8 weeks following reduction. Standard, b. Frogleg) after the removal of the hip spicacast at 8 weeks after the reduction of the slipped capital femoral epiphysis. The fracture has healed and the affected left epiphysis has the same size and shape as the contralateral. No signs of avascular necrosis or any other pathology can be identified；Radiographs after the removal of the hip spicacast at 8 weeks following reduction. Standard, b. Frogleg) after the removal of the hip spicacast at 8 weeks after the reduction of the slipped capital femoral epiphysis. The fracture has healed and the affected left epiphysis has the same size and shape as the contralateral. No signs of avascular necrosis or any other pathology can be identified；Radiographs after the removal of the hip spicacast at 8 weeks following reduction. Standard, b. Frogleg) after the removal of the hip spicacast at 8 weeks after the reduction of the slipped capital femoral epiphysis. The fracture has healed and the affected left epiphysis has the same size and shape as the contralateral. No signs of avascular necrosis or any other pathology can be identified；骨皮质连续性中断，可伴移位、成角（本地数据集共 1000 张参考图）（本地数据集共 1000 张参考图）（本地数据集共 1000 张训练图）（本地数据集共 1000 张训练图）",
+      "differential": [
+        "骨肿瘤",
+        "应力性改变"
+      ],
+      "treatment": "复位固定，必要时手术内固定",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "Chest X-ray showing new implantable central venous catheter inserted into the left subclavian vein (arrow in upper right corner) and fracture catheter fragment embolized to the middle lobe branch of the right segmentary pulmonary artery (arrow in lower left corner).",
+        "(a and b) The plain radiographs with Hoffa fracture of lateral condyle indicated by white arrow.",
+        "(a and b) The plain radiographs with Hoffa fracture of lateral condyle indicated by white arrow.",
+        "Oblique view. Showing the coronal fracture line involving both femoral condyles.",
+        "Lateral view. Following immediate fixation of bicondylar Hoffa fracture, Tibial spine Avulsion, and Patellar tendon repair."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 240
+    },
+    "手臂骨折": {
+      "exam_types": [
+        "X光片"
+      ],
+      "features": "Postoperative X-rays in the anteroposterior (AP) and lateral views after damage control with external fixator stabilization. An acceptable reduction of the humeral bone injury and alignment of the forearm fractures was achieved, as shown in the postoperative X-ray in the AP view (Image A) and lateral view (Image B)；Postoperative X-rays in the anteroposterior (AP) and lateral views after damage control with external fixator stabilization. An acceptable reduction of the humeral bone injury and alignment of the forearm fractures was achieved, as shown in the postoperative X-ray in the AP view (Image A) and lateral view (Image B)；Postoperative X-rays in the anteroposterior (AP) and lateral views after damage control with external fixator stabilization. An acceptable reduction of the humeral bone injury and alignment of the forearm fractures was achieved, as shown in the postoperative X-ray in the AP view (Image A) and lateral view (Image B)；上肢骨皮质中断，可累及肱骨、尺桡骨或肘肩关节（本地数据集共 1002 张参考图）（本地数据集共 1002 张参考图）（本地数据集共 1002 张训练图）；Postoperative X-rays in the anteroposterior (AP) and lateral views after damage control with external fixator stabilization. An acceptable reduction of the humeral bone injury and alignment of the forearm fractures was achieved, as shown in the postoperative X-ray in the AP view (Image A) and lateral view (Image B)；Postoperative X-rays in the anteroposterior (AP) and lateral views after damage control with external fixator stabilization. An acceptable reduction of the humeral bone injury and alignment of the forearm fractures was achieved, as shown in the postoperative X-ray in the AP view (Image A) and lateral view (Image B)；Postoperative X-rays in the anteroposterior (AP) and lateral views after damage control with external fixator stabilization. An acceptable reduction of the humeral bone injury and alignment of the forearm fractures was achieved, as shown in the postoperative X-ray in the AP view (Image A) and lateral view (Image B)；上肢骨皮质中断，可累及肱骨、尺桡骨或肘肩关节（本地数据集共 1002 张参考图）（本地数据集共 1002 张参考图）（本地数据集共 1002 张训练图）（本地数据集共 1002 张训练图）",
+      "differential": [
+        "关节脱位",
+        "骨肿瘤",
+        "病理性骨折"
+      ],
+      "treatment": "制动复位，必要时石膏或手术内固定",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "Radiographs showed bilateral distal radius fractures. According to the Arbeitsgemeinschaft fur Osteosynthesefragen (AO) classification, right side is A3 and left side is A1. Right side,. P view. P view.",
+        "Radiographs showed bilateral distal radius fractures. According to the Arbeitsgemeinschaft fur Osteosynthesefragen (AO) classification, right side is A3 and left side is A1. B: Right side, lateral view.",
+        "Radiographs showed bilateral distal radius fractures. According to the Arbeitsgemeinschaft fur Osteosynthesefragen (AO) classification, right side is A3 and left side is A1. Left side.",
+        "Radiographs showed bilateral distal radius fractures. According to the Arbeitsgemeinschaft fur Osteosynthesefragen (AO) classification, right side is A3 and left side is A1. D: Left side, lateral view.",
+        "Bone demineralization; humerus deformity; radius and ulna fractures with callus formation."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 15
+    },
+    "手掌骨折": {
+      "exam_types": [
+        "X光片"
+      ],
+      "features": "Follow-up radiograph. Three years later, all previously observed periarticular calcifications disappeared. The right second PIP and third MCP joints showed minimal disease progression (thin arrows). However, we observed ankyloses of the right second DIP and the left second PIP joints (thick arrows) and joint space loss with erosions of the right third PIP joint (arrow head). Additionally, there were ankyloses of the left fourth and fifth DIP joints and severe erosions of the left fourth PIP joint, which had not been affected by calcific periarthritis in the initial radiograph. PIP: proximal interphalangeal, MCP: metacarpophalangeal, DIP: distal interphalangeal；Follow-up radiograph. Three years later, all previously observed periarticular calcifications disappeared. The right second PIP and third MCP joints showed minimal disease progression (thin arrows). However, we observed ankyloses of the right second DIP and the left second PIP joints (thick arrows) and joint space loss with erosions of the right third PIP joint (arrow head). Additionally, there were ankyloses of the left fourth and fifth DIP joints and severe erosions of the left fourth PIP joint, which had not been affected by calcific periarthritis in the initial radiograph. PIP: proximal interphalangeal, MCP: metacarpophalangeal, DIP: distal interphalangeal；Follow-up radiograph. Three years later, all previously observed periarticular calcifications disappeared. The right second PIP and third MCP joints showed minimal disease progression (thin arrows). However, we observed ankyloses of the right second DIP and the left second PIP joints (thick arrows) and joint space loss with erosions of the right third PIP joint (arrow head). Additionally, there were ankyloses of the left fourth and fifth DIP joints and severe erosions of the left fourth PIP joint, which had not been affected by calcific periarthritis in the initial radiograph. PIP: proximal interphalangeal, MCP: metacarpophalangeal, DIP: distal interphalangeal；手/腕部骨皮质中断，可累及掌骨、指骨或腕骨（本地数据集共 1001 张参考图）（本地数据集共 1001 张参考图）（本地数据集共 1001 张训练图）；Follow-up radiograph. Three years later, all previously observed periarticular calcifications disappeared. The right second PIP and third MCP joints showed minimal disease progression (thin arrows). However, we observed ankyloses of the right second DIP and the left second PIP joints (thick arrows) and joint space loss with erosions of the right third PIP joint (arrow head). Additionally, there were ankyloses of the left fourth and fifth DIP joints and severe erosions of the left fourth PIP joint, which had not been affected by calcific periarthritis in the initial radiograph. PIP: proximal interphalangeal, MCP: metacarpophalangeal, DIP: distal interphalangeal；Follow-up radiograph. Three years later, all previously observed periarticular calcifications disappeared. The right second PIP and third MCP joints showed minimal disease progression (thin arrows). However, we observed ankyloses of the right second DIP and the left second PIP joints (thick arrows) and joint space loss with erosions of the right third PIP joint (arrow head). Additionally, there were ankyloses of the left fourth and fifth DIP joints and severe erosions of the left fourth PIP joint, which had not been affected by calcific periarthritis in the initial radiograph. PIP: proximal interphalangeal, MCP: metacarpophalangeal, DIP: distal interphalangeal；Follow-up radiograph. Three years later, all previously observed periarticular calcifications disappeared. The right second PIP and third MCP joints showed minimal disease progression (thin arrows). However, we observed ankyloses of the right second DIP and the left second PIP joints (thick arrows) and joint space loss with erosions of the right third PIP joint (arrow head). Additionally, there were ankyloses of the left fourth and fifth DIP joints and severe erosions of the left fourth PIP joint, which had not been affected by calcific periarthritis in the initial radiograph. PIP: proximal interphalangeal, MCP: metacarpophalangeal, DIP: distal interphalangeal；手/腕部骨皮质中断，可累及掌骨、指骨或腕骨（本地数据集共 1001 张参考图）（本地数据集共 1001 张参考图）（本地数据集共 1001 张训练图）（本地数据集共 1001 张训练图）",
+      "differential": [
+        "关节脱位",
+        "软组织挫伤"
+      ],
+      "treatment": "手法复位固定，必要时手术内固定",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "Frontal radiograph of the right wrist (b) showing a delayed appearance of ossification centres for the carpal bones. Bone age corresponded to more than 1 year and less than 4 years. Metacarpal epiphyseal ends show a small spike-like projection extending into the growth plate (long white arrow). Irregularity of the growth plate is seen along the distal end of the radius and ulna (black arrows) and there is soft tissue hypertrophy (small white arrow).",
+        "Preoperative x-ray of the right index finger depicting soft tissue swelling at the distal interphalangeal joint.",
+        "Clinical and radiographical results before and after surgery on the proximal phalangeal bone of left thumb, middle finger, and little finger. The preoperative x-ray.",
+        "Clinical and radiographical results before and after surgery on the proximal phalangeal bone of left thumb, middle finger, and little finger. 2 days postoperatively.",
+        "Clinical and radiographical results before and after surgery on the proximal phalangeal bone of left thumb, middle finger, and little finger. 7 months postoperatively."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 64
+    },
+    "脊椎骨折": {
+      "exam_types": [
+        "X光片"
+      ],
+      "features": "Scapular Y view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Axillary view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Scapular Y view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Axillary view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Scapular Y view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Axillary view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；椎体高度减低或骨皮质中断，可呈楔形变（本地数据集共 1300 张参考图）（本地数据集共 1300 张参考图）（本地数据集共 1300 张训练图）；Scapular Y view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Axillary view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Scapular Y view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Axillary view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Scapular Y view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Axillary view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；椎体高度减低或骨皮质中断，可呈楔形变（本地数据集共 1300 张参考图）（本地数据集共 1300 张参考图）（本地数据集共 1300 张训练图）（本地数据集共 1300 张训练图）",
+      "differential": [
+        "压缩性骨折",
+        "椎体溶骨性转移瘤",
+        "脊柱结核"
+      ],
+      "treatment": "制动止痛，评估稳定性，必要时椎体成形或内固定",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "AP view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction.",
+        "Scapular Y view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction.",
+        "Axillary view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 3
+    },
+    "腿部骨折": {
+      "exam_types": [
+        "X光片"
+      ],
+      "features": "Intraoperative fluoroscopic series showing closed reduction and implant insertion in a 2-year-old cat with a comminuted proximal femur fracture. (C,D) For trans-articular external skeletal fixation of the hip, three of the five positive-profile end-threaded pins are inserted to the left pelvis, including two pins in the ileum (white arrows) and the third pin in the ischium (black arrow), while the other two pins are placed in the distal fragments of the fractured femur (white arrowheads)；Intraoperative fluoroscopic series showing closed reduction and implant insertion in a 2-year-old cat with a comminuted proximal femur fracture. (C,D) For trans-articular external skeletal fixation of the hip, three of the five positive-profile end-threaded pins are inserted to the left pelvis, including two pins in the ileum (white arrows) and the third pin in the ischium (black arrow), while the other two pins are placed in the distal fragments of the fractured femur (white arrowheads)；Intraoperative fluoroscopic series showing closed reduction and implant insertion in a 2-year-old cat with a comminuted proximal femur fracture. (C,D) For trans-articular external skeletal fixation of the hip, three of the five positive-profile end-threaded pins are inserted to the left pelvis, including two pins in the ileum (white arrows) and the third pin in the ischium (black arrow), while the other two pins are placed in the distal fragments of the fractured femur (white arrowheads)；下肢骨皮质中断，可累及股骨、胫腓骨或髋膝关节（本地数据集共 1002 张参考图）（本地数据集共 1002 张参考图）（本地数据集共 1002 张训练图）；Intraoperative fluoroscopic series showing closed reduction and implant insertion in a 2-year-old cat with a comminuted proximal femur fracture. (C,D) For trans-articular external skeletal fixation of the hip, three of the five positive-profile end-threaded pins are inserted to the left pelvis, including two pins in the ileum (white arrows) and the third pin in the ischium (black arrow), while the other two pins are placed in the distal fragments of the fractured femur (white arrowheads)；Intraoperative fluoroscopic series showing closed reduction and implant insertion in a 2-year-old cat with a comminuted proximal femur fracture. (C,D) For trans-articular external skeletal fixation of the hip, three of the five positive-profile end-threaded pins are inserted to the left pelvis, including two pins in the ileum (white arrows) and the third pin in the ischium (black arrow), while the other two pins are placed in the distal fragments of the fractured femur (white arrowheads)；Intraoperative fluoroscopic series showing closed reduction and implant insertion in a 2-year-old cat with a comminuted proximal femur fracture. (C,D) For trans-articular external skeletal fixation of the hip, three of the five positive-profile end-threaded pins are inserted to the left pelvis, including two pins in the ileum (white arrows) and the third pin in the ischium (black arrow), while the other two pins are placed in the distal fragments of the fractured femur (white arrowheads)；下肢骨皮质中断，可累及股骨、胫腓骨或髋膝关节（本地数据集共 1002 张参考图）（本地数据集共 1002 张参考图）（本地数据集共 1002 张训练图）（本地数据集共 1002 张训练图）",
+      "differential": [
+        "关节脱位",
+        "骨肿瘤"
+      ],
+      "treatment": "牵引复位或手术内固定，早期康复锻炼",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "Lateral. View of right forearm showing reduction of the deformity using a fibular bone graft and k-wire stabilization.",
+        "AP radiograph of pelvis showing right neck of femur fracture.",
+        "A 14-year-old girl with hypophosphatasia. . C. Bilateral fibular Bowdler spurs.",
+        "Lateral. Radiographic views immediately following the initial injury showing a minimally displaced fibula shaft fracture in a diabetic patient with peripheral neuropathy.",
+        "Initial lower extremity radiographs showing the distal tibial and fibular fractures."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 82
+    },
+    "脚部骨折": {
+      "exam_types": [
+        "X光片"
+      ],
+      "features": "Foot radiographs from Patients 1, 3, 4, 5, 7, and 8, and spine radiographs from Patients 1, 4, 6, and 7 (foot radiographs). Patient 1: Deformed heads of bilateral first metatarsals and proximal phalanges with hallux valgus. Fused proximal and distal phalanges of both big toes. Patient 3: Deformed heads of bilateral first metatarsals and phalanges of bilateral big toes. They are hypoplastic and short with fusion of proximal and distal phalanges of both big toes. Patient 4: Tri-phalangeal big toes on both sides with fusion of the proximal and middle phalanges. Subtle hallux valgus. Patient 5: Subtle hallux valgus. Patient 7: Dysplastic heads of bilateral first metatarsals and proximal phalanges of both big toes. Right big toe appears short. Patient 8: Bilateral heads of first metatarsals appear dysplastic with short hypoplastic bilateral big toes with single phalanx. Bilateral hallux valgus (spine radiographs) Patient 1: Ossifications of the paravertebral soft tissue demonstrated on the lateral view with a kyphotic spinal curvature. Patient 4: Extreme kyphoscoliosis of the whole spine with segments of cervical spine fusion and impending chin-on-chest deformity. Patient 6: Relative preservation of normal thoracic spinal alignment with no major heterotopic ossifications. This spinal radiograph is taken at similar age as that of Patient 1. Patient 7: Paraspinal soft tissue ossifications extending from upper back down to upper sacral level with relatively preserved vertical spinal alignment. This spinal radiograph is taken at similar age as that of Patient 4；Foot radiographs from Patients 1, 3, 4, 5, 7, and 8, and spine radiographs from Patients 1, 4, 6, and 7 (foot radiographs). Patient 1: Deformed heads of bilateral first metatarsals and proximal phalanges with hallux valgus. Fused proximal and distal phalanges of both big toes. Patient 3: Deformed heads of bilateral first metatarsals and phalanges of bilateral big toes. They are hypoplastic and short with fusion of proximal and distal phalanges of both big toes. Patient 4: Tri-phalangeal big toes on both sides with fusion of the proximal and middle phalanges. Subtle hallux valgus. Patient 5: Subtle hallux valgus. Patient 7: Dysplastic heads of bilateral first metatarsals and proximal phalanges of both big toes. Right big toe appears short. Patient 8: Bilateral heads of first metatarsals appear dysplastic with short hypoplastic bilateral big toes with single phalanx. Bilateral hallux valgus (spine radiographs) Patient 1: Ossifications of the paravertebral soft tissue demonstrated on the lateral view with a kyphotic spinal curvature. Patient 4: Extreme kyphoscoliosis of the whole spine with segments of cervical spine fusion and impending chin-on-chest deformity. Patient 6: Relative preservation of normal thoracic spinal alignment with no major heterotopic ossifications. This spinal radiograph is taken at similar age as that of Patient 1. Patient 7: Paraspinal soft tissue ossifications extending from upper back down to upper sacral level with relatively preserved vertical spinal alignment. This spinal radiograph is taken at similar age as that of Patient 4；Foot radiographs from Patients 1, 3, 4, 5, 7, and 8, and spine radiographs from Patients 1, 4, 6, and 7 (foot radiographs). Patient 1: Deformed heads of bilateral first metatarsals and proximal phalanges with hallux valgus. Fused proximal and distal phalanges of both big toes. Patient 3: Deformed heads of bilateral first metatarsals and phalanges of bilateral big toes. They are hypoplastic and short with fusion of proximal and distal phalanges of both big toes. Patient 4: Tri-phalangeal big toes on both sides with fusion of the proximal and middle phalanges. Subtle hallux valgus. Patient 5: Subtle hallux valgus. Patient 7: Dysplastic heads of bilateral first metatarsals and proximal phalanges of both big toes. Right big toe appears short. Patient 8: Bilateral heads of first metatarsals appear dysplastic with short hypoplastic bilateral big toes with single phalanx. Bilateral hallux valgus (spine radiographs) Patient 1: Ossifications of the paravertebral soft tissue demonstrated on the lateral view with a kyphotic spinal curvature. Patient 4: Extreme kyphoscoliosis of the whole spine with segments of cervical spine fusion and impending chin-on-chest deformity. Patient 6: Relative preservation of normal thoracic spinal alignment with no major heterotopic ossifications. This spinal radiograph is taken at similar age as that of Patient 1. Patient 7: Paraspinal soft tissue ossifications extending from upper back down to upper sacral level with relatively preserved vertical spinal alignment. This spinal radiograph is taken at similar age as that of Patient 4；踝足部骨皮质中断，可累及踝、跟骨、跖骨等（本地数据集共 1001 张参考图）（本地数据集共 1001 张参考图）（本地数据集共 1001 张训练图）；Foot radiographs from Patients 1, 3, 4, 5, 7, and 8, and spine radiographs from Patients 1, 4, 6, and 7 (foot radiographs). Patient 1: Deformed heads of bilateral first metatarsals and proximal phalanges with hallux valgus. Fused proximal and distal phalanges of both big toes. Patient 3: Deformed heads of bilateral first metatarsals and phalanges of bilateral big toes. They are hypoplastic and short with fusion of proximal and distal phalanges of both big toes. Patient 4: Tri-phalangeal big toes on both sides with fusion of the proximal and middle phalanges. Subtle hallux valgus. Patient 5: Subtle hallux valgus. Patient 7: Dysplastic heads of bilateral first metatarsals and proximal phalanges of both big toes. Right big toe appears short. Patient 8: Bilateral heads of first metatarsals appear dysplastic with short hypoplastic bilateral big toes with single phalanx. Bilateral hallux valgus (spine radiographs) Patient 1: Ossifications of the paravertebral soft tissue demonstrated on the lateral view with a kyphotic spinal curvature. Patient 4: Extreme kyphoscoliosis of the whole spine with segments of cervical spine fusion and impending chin-on-chest deformity. Patient 6: Relative preservation of normal thoracic spinal alignment with no major heterotopic ossifications. This spinal radiograph is taken at similar age as that of Patient 1. Patient 7: Paraspinal soft tissue ossifications extending from upper back down to upper sacral level with relatively preserved vertical spinal alignment. This spinal radiograph is taken at similar age as that of Patient 4；Foot radiographs from Patients 1, 3, 4, 5, 7, and 8, and spine radiographs from Patients 1, 4, 6, and 7 (foot radiographs). Patient 1: Deformed heads of bilateral first metatarsals and proximal phalanges with hallux valgus. Fused proximal and distal phalanges of both big toes. Patient 3: Deformed heads of bilateral first metatarsals and phalanges of bilateral big toes. They are hypoplastic and short with fusion of proximal and distal phalanges of both big toes. Patient 4: Tri-phalangeal big toes on both sides with fusion of the proximal and middle phalanges. Subtle hallux valgus. Patient 5: Subtle hallux valgus. Patient 7: Dysplastic heads of bilateral first metatarsals and proximal phalanges of both big toes. Right big toe appears short. Patient 8: Bilateral heads of first metatarsals appear dysplastic with short hypoplastic bilateral big toes with single phalanx. Bilateral hallux valgus (spine radiographs) Patient 1: Ossifications of the paravertebral soft tissue demonstrated on the lateral view with a kyphotic spinal curvature. Patient 4: Extreme kyphoscoliosis of the whole spine with segments of cervical spine fusion and impending chin-on-chest deformity. Patient 6: Relative preservation of normal thoracic spinal alignment with no major heterotopic ossifications. This spinal radiograph is taken at similar age as that of Patient 1. Patient 7: Paraspinal soft tissue ossifications extending from upper back down to upper sacral level with relatively preserved vertical spinal alignment. This spinal radiograph is taken at similar age as that of Patient 4；Foot radiographs from Patients 1, 3, 4, 5, 7, and 8, and spine radiographs from Patients 1, 4, 6, and 7 (foot radiographs). Patient 1: Deformed heads of bilateral first metatarsals and proximal phalanges with hallux valgus. Fused proximal and distal phalanges of both big toes. Patient 3: Deformed heads of bilateral first metatarsals and phalanges of bilateral big toes. They are hypoplastic and short with fusion of proximal and distal phalanges of both big toes. Patient 4: Tri-phalangeal big toes on both sides with fusion of the proximal and middle phalanges. Subtle hallux valgus. Patient 5: Subtle hallux valgus. Patient 7: Dysplastic heads of bilateral first metatarsals and proximal phalanges of both big toes. Right big toe appears short. Patient 8: Bilateral heads of first metatarsals appear dysplastic with short hypoplastic bilateral big toes with single phalanx. Bilateral hallux valgus (spine radiographs) Patient 1: Ossifications of the paravertebral soft tissue demonstrated on the lateral view with a kyphotic spinal curvature. Patient 4: Extreme kyphoscoliosis of the whole spine with segments of cervical spine fusion and impending chin-on-chest deformity. Patient 6: Relative preservation of normal thoracic spinal alignment with no major heterotopic ossifications. This spinal radiograph is taken at similar age as that of Patient 1. Patient 7: Paraspinal soft tissue ossifications extending from upper back down to upper sacral level with relatively preserved vertical spinal alignment. This spinal radiograph is taken at similar age as that of Patient 4；踝足部骨皮质中断，可累及踝、跟骨、跖骨等（本地数据集共 1001 张参考图）（本地数据集共 1001 张参考图）（本地数据集共 1001 张训练图）（本地数据集共 1001 张训练图）",
+      "differential": [
+        "关节脱位",
+        "韧带损伤"
+      ],
+      "treatment": "制动固定，必要时手术复位内固定",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "Foot radiographs from Patients 1, 3, 4, 5, 7, and 8, and spine radiographs from Patients 1, 4, 6, and 7 (foot radiographs). Patient 1: Deformed heads of bilateral first metatarsals and proximal phalanges with hallux valgus. Fused proximal and distal phalanges of both big toes. Patient 3: Deformed heads of bilateral first metatarsals and phalanges of bilateral big toes. They are hypoplastic and short with fusion of proximal and distal phalanges of both big toes. Patient 4: Tri-phalangeal big toes on both sides with fusion of the proximal and middle phalanges. Subtle hallux valgus. Patient 5: Subtle hallux valgus. Patient 7: Dysplastic heads of bilateral first metatarsals and proximal phalanges of both big toes. Right big toe appears short. Patient 8: Bilateral heads of first metatarsals appear dysplastic with short hypoplastic bilateral big toes with single phalanx. Bilateral hallux valgus (spine radiographs) Patient 1: Ossifications of the paravertebral soft tissue demonstrated on the lateral view with a kyphotic spinal curvature. Patient 4: Extreme kyphoscoliosis of the whole spine with segments of cervical spine fusion and impending chin-on-chest deformity. Patient 6: Relative preservation of normal thoracic spinal alignment with no major heterotopic ossifications. This spinal radiograph is taken at similar age as that of Patient 1. Patient 7: Paraspinal soft tissue ossifications extending from upper back down to upper sacral level with relatively preserved vertical spinal alignment. This spinal radiograph is taken at similar age as that of Patient 4.",
+        "One and half years after the initial trauma, early evidence of DJD has appeared in the Lisfranc joints, especially the cuboid-fifth metatarsal joint.",
+        "X-ray showing the bony tunnel through the tarsal bones.",
+        "Chronic osteomyelitis. A 48-year-old man with painless swelling of left foot. Frontal radiograph shows moth eaten area of destruction involving tarsal (white arrow) and metatarsals (black arrow) with patchy erosions and mild soft tissue swelling (yellow arrow).",
+        "Radiograph of the patient reveals a normal left hip joint with an accessory left underdeveloped limb. The accessory limb has rudimentary femur falsely attaching to normal acetabulam of left hip joint. Both rudimentary femur and the tibia form a false knee joint. Distal most end of the accessory limb shows a single false digit with a single curved false metatarsal."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 41
+    },
+    "关节脱位": {
+      "exam_types": [
+        "X光片"
+      ],
+      "features": "Diagrammatic representation of the soft tissue release performed to correct congenital dislocation of the patella. (A) Step 1 - Vertical limb of the medial incision (solid red line) made along the medial edge of the patellar tendon to the tibial tubercle; Step 2 - Horizontal limb of the medial incision (dashed red line) taken along the inferior margin of the vastus medialis; Step 3 - Blunt dissection of the vastus medialis from the medial intermuscular septum (dotted red line) approximately 10 cm proximal to the adductor tubercle; Step 4 - Lateral release of the patellar retinaculum (dashed blue line) performed from inside the knee joint staying lateral to the vastus lateralis; Step 5 - Release of the vastus lateralis (solid blue line) from the lateral intermuscular septum and anterior femur by submuscular dissection. Schematic diagram of the extensor mechanism realignment；Diagrammatic representation of the soft tissue release performed to correct congenital dislocation of the patella. (A) Step 1 - Vertical limb of the medial incision (solid red line) made along the medial edge of the patellar tendon to the tibial tubercle; Step 2 - Horizontal limb of the medial incision (dashed red line) taken along the inferior margin of the vastus medialis; Step 3 - Blunt dissection of the vastus medialis from the medial intermuscular septum (dotted red line) approximately 10 cm proximal to the adductor tubercle; Step 4 - Lateral release of the patellar retinaculum (dashed blue line) performed from inside the knee joint staying lateral to the vastus lateralis; Step 5 - Release of the vastus lateralis (solid blue line) from the lateral intermuscular septum and anterior femur by submuscular dissection. Schematic diagram of the extensor mechanism realignment；Diagrammatic representation of the soft tissue release performed to correct congenital dislocation of the patella. (A) Step 1 - Vertical limb of the medial incision (solid red line) made along the medial edge of the patellar tendon to the tibial tubercle; Step 2 - Horizontal limb of the medial incision (dashed red line) taken along the inferior margin of the vastus medialis; Step 3 - Blunt dissection of the vastus medialis from the medial intermuscular septum (dotted red line) approximately 10 cm proximal to the adductor tubercle; Step 4 - Lateral release of the patellar retinaculum (dashed blue line) performed from inside the knee joint staying lateral to the vastus lateralis; Step 5 - Release of the vastus lateralis (solid blue line) from the lateral intermuscular septum and anterior femur by submuscular dissection. Schematic diagram of the extensor mechanism realignment；关节面对位失常，骨端分离或半脱位（本地数据集共 1001 张参考图）（本地数据集共 1001 张参考图）（本地数据集共 1001 张训练图）；Diagrammatic representation of the soft tissue release performed to correct congenital dislocation of the patella. (A) Step 1 - Vertical limb of the medial incision (solid red line) made along the medial edge of the patellar tendon to the tibial tubercle; Step 2 - Horizontal limb of the medial incision (dashed red line) taken along the inferior margin of the vastus medialis; Step 3 - Blunt dissection of the vastus medialis from the medial intermuscular septum (dotted red line) approximately 10 cm proximal to the adductor tubercle; Step 4 - Lateral release of the patellar retinaculum (dashed blue line) performed from inside the knee joint staying lateral to the vastus lateralis; Step 5 - Release of the vastus lateralis (solid blue line) from the lateral intermuscular septum and anterior femur by submuscular dissection. Schematic diagram of the extensor mechanism realignment；Diagrammatic representation of the soft tissue release performed to correct congenital dislocation of the patella. (A) Step 1 - Vertical limb of the medial incision (solid red line) made along the medial edge of the patellar tendon to the tibial tubercle; Step 2 - Horizontal limb of the medial incision (dashed red line) taken along the inferior margin of the vastus medialis; Step 3 - Blunt dissection of the vastus medialis from the medial intermuscular septum (dotted red line) approximately 10 cm proximal to the adductor tubercle; Step 4 - Lateral release of the patellar retinaculum (dashed blue line) performed from inside the knee joint staying lateral to the vastus lateralis; Step 5 - Release of the vastus lateralis (solid blue line) from the lateral intermuscular septum and anterior femur by submuscular dissection. Schematic diagram of the extensor mechanism realignment；Diagrammatic representation of the soft tissue release performed to correct congenital dislocation of the patella. (A) Step 1 - Vertical limb of the medial incision (solid red line) made along the medial edge of the patellar tendon to the tibial tubercle; Step 2 - Horizontal limb of the medial incision (dashed red line) taken along the inferior margin of the vastus medialis; Step 3 - Blunt dissection of the vastus medialis from the medial intermuscular septum (dotted red line) approximately 10 cm proximal to the adductor tubercle; Step 4 - Lateral release of the patellar retinaculum (dashed blue line) performed from inside the knee joint staying lateral to the vastus lateralis; Step 5 - Release of the vastus lateralis (solid blue line) from the lateral intermuscular septum and anterior femur by submuscular dissection. Schematic diagram of the extensor mechanism realignment；关节面对位失常，骨端分离或半脱位（本地数据集共 1001 张参考图）（本地数据集共 1001 张参考图）（本地数据集共 1001 张训练图）（本地数据集共 1001 张训练图）",
+      "differential": [
+        "骨折合并脱位",
+        "韧带撕裂"
+      ],
+      "treatment": "尽早复位制动，评估韧带损伤，必要时手术",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "Computed tomography 3D reconstruction. Of right forearm showing grossly shortened radius, deformed radius and ulna with radio ulnar dislocation.",
+        "Phenotype of patient 2. (B) X-ray skeletal survey: right mid-shaft humeral and right proximal femoral dislocated non-communicated fractures.",
+        "Bone Rx -ray anomalies at 3 years of age:. Pelvis, and ,lower limbs: bilateral subluxation of the femoral heads, more pronounced on the left with wide acetabular angles, flared appearance of the distal metaphysis of both femurs.",
+        "Shoulders and upper limbs: dislocation of the humeral ossification center, convex shape of the radius bilaterally. The red arrows point at the anomalies described.",
+        "Shoulders and upper limbs: dislocation of the humeral ossification center, convex shape of the radius bilaterally. The red arrows point at the anomalies described."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 161
+    },
+    "压缩性骨折": {
+      "exam_types": [
+        "X光片"
+      ],
+      "features": "Patient 2. (A-D) The skeletal health of a girl with GC-treated juvenile dermatomyositis who received 2 courses of daily, supraphysiological GC therapy for the treatment of her rheumatic condition; the second course was associated with vertebral fractures and an ongoing need for GC treatment, prompting IV bisphosphonate therapy. (B) The patient's vertebral fracture trajectory, including vertebral body reshaping plus densification of the vertebral endplates on pamidronate and ongoing vertebral body reshaping post-GC and postpamidronate discontinuation. The thoracic spine is shown at the top (where available) and lumbar spine at the bottom. Her vertebral fracture evolution on these spine x-rays was as follows: normal L1 vertebral body at 7 years of age (thoracic and lumbar SDI = 0). At 9 years of age, she developed an incident (new) Genant Grade 2 vertebral fracture at L1 (SDI = 2); at 11 and 12 years, she demonstrated L1 partial reshaping (SDI = 1) followed by complete vertebral body re-shaping at 15 years of age (SDI = 0)；Patient 2. (A-D) The skeletal health of a girl with GC-treated juvenile dermatomyositis who received 2 courses of daily, supraphysiological GC therapy for the treatment of her rheumatic condition; the second course was associated with vertebral fractures and an ongoing need for GC treatment, prompting IV bisphosphonate therapy. (B) The patient's vertebral fracture trajectory, including vertebral body reshaping plus densification of the vertebral endplates on pamidronate and ongoing vertebral body reshaping post-GC and postpamidronate discontinuation. The thoracic spine is shown at the top (where available) and lumbar spine at the bottom. Her vertebral fracture evolution on these spine x-rays was as follows: normal L1 vertebral body at 7 years of age (thoracic and lumbar SDI = 0). At 9 years of age, she developed an incident (new) Genant Grade 2 vertebral fracture at L1 (SDI = 2); at 11 and 12 years, she demonstrated L1 partial reshaping (SDI = 1) followed by complete vertebral body re-shaping at 15 years of age (SDI = 0)；Patient 2. (A-D) The skeletal health of a girl with GC-treated juvenile dermatomyositis who received 2 courses of daily, supraphysiological GC therapy for the treatment of her rheumatic condition; the second course was associated with vertebral fractures and an ongoing need for GC treatment, prompting IV bisphosphonate therapy. (B) The patient's vertebral fracture trajectory, including vertebral body reshaping plus densification of the vertebral endplates on pamidronate and ongoing vertebral body reshaping post-GC and postpamidronate discontinuation. The thoracic spine is shown at the top (where available) and lumbar spine at the bottom. Her vertebral fracture evolution on these spine x-rays was as follows: normal L1 vertebral body at 7 years of age (thoracic and lumbar SDI = 0). At 9 years of age, she developed an incident (new) Genant Grade 2 vertebral fracture at L1 (SDI = 2); at 11 and 12 years, she demonstrated L1 partial reshaping (SDI = 1) followed by complete vertebral body re-shaping at 15 years of age (SDI = 0)；椎体高度减低呈楔形变，骨质密度减低，椎间隙多保留（本地数据集共 1014 张参考图）（本地数据集共 1014 张参考图）（本地数据集共 1014 张训练图）；Patient 2. (A-D) The skeletal health of a girl with GC-treated juvenile dermatomyositis who received 2 courses of daily, supraphysiological GC therapy for the treatment of her rheumatic condition; the second course was associated with vertebral fractures and an ongoing need for GC treatment, prompting IV bisphosphonate therapy. (B) The patient's vertebral fracture trajectory, including vertebral body reshaping plus densification of the vertebral endplates on pamidronate and ongoing vertebral body reshaping post-GC and postpamidronate discontinuation. The thoracic spine is shown at the top (where available) and lumbar spine at the bottom. Her vertebral fracture evolution on these spine x-rays was as follows: normal L1 vertebral body at 7 years of age (thoracic and lumbar SDI = 0). At 9 years of age, she developed an incident (new) Genant Grade 2 vertebral fracture at L1 (SDI = 2); at 11 and 12 years, she demonstrated L1 partial reshaping (SDI = 1) followed by complete vertebral body re-shaping at 15 years of age (SDI = 0)；Patient 2. (A-D) The skeletal health of a girl with GC-treated juvenile dermatomyositis who received 2 courses of daily, supraphysiological GC therapy for the treatment of her rheumatic condition; the second course was associated with vertebral fractures and an ongoing need for GC treatment, prompting IV bisphosphonate therapy. (B) The patient's vertebral fracture trajectory, including vertebral body reshaping plus densification of the vertebral endplates on pamidronate and ongoing vertebral body reshaping post-GC and postpamidronate discontinuation. The thoracic spine is shown at the top (where available) and lumbar spine at the bottom. Her vertebral fracture evolution on these spine x-rays was as follows: normal L1 vertebral body at 7 years of age (thoracic and lumbar SDI = 0). At 9 years of age, she developed an incident (new) Genant Grade 2 vertebral fracture at L1 (SDI = 2); at 11 and 12 years, she demonstrated L1 partial reshaping (SDI = 1) followed by complete vertebral body re-shaping at 15 years of age (SDI = 0)；Patient 2. (A-D) The skeletal health of a girl with GC-treated juvenile dermatomyositis who received 2 courses of daily, supraphysiological GC therapy for the treatment of her rheumatic condition; the second course was associated with vertebral fractures and an ongoing need for GC treatment, prompting IV bisphosphonate therapy. (B) The patient's vertebral fracture trajectory, including vertebral body reshaping plus densification of the vertebral endplates on pamidronate and ongoing vertebral body reshaping post-GC and postpamidronate discontinuation. The thoracic spine is shown at the top (where available) and lumbar spine at the bottom. Her vertebral fracture evolution on these spine x-rays was as follows: normal L1 vertebral body at 7 years of age (thoracic and lumbar SDI = 0). At 9 years of age, she developed an incident (new) Genant Grade 2 vertebral fracture at L1 (SDI = 2); at 11 and 12 years, she demonstrated L1 partial reshaping (SDI = 1) followed by complete vertebral body re-shaping at 15 years of age (SDI = 0)；椎体高度减低呈楔形变，骨质密度减低，椎间隙多保留（本地数据集共 1014 张参考图）（本地数据集共 1014 张参考图）（本地数据集共 1014 张训练图）（本地数据集共 1014 张训练图）",
+      "differential": [
+        "椎体溶骨性转移瘤",
+        "脊柱结核"
+      ],
+      "treatment": "制动止痛，抗骨质疏松治疗，必要时椎体成形术",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "Plain radiograph of thoraco-lumbar kyphosis with visible severe kyphosis (approximately 90 ) with a bamboo spine appearance and gross fusion of all the vertebrae.",
+        "A 8-year-old boy presented with cervical kyphosis and inability to walk. After skull traction, radiograph (b) shows some degree of kyphotic correction.",
+        "X-ray of the spine in lateral projection after dorsal spondylodesis showing the progressive thoracolumbar kyphosis and looming cutting-out of the pedicle screw in L1.",
+        "Lateral. Radiographs that were conducted 2 years after the surgery show the corrected coronal curve (86. To 34. With a correction rate of 60%) and the corrected kyphosis (67. To 50.",
+        "No instability was documented on flexion-extension studies, (c) Significant kyphosis at the higher thoracic spine."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 29
+    },
+    "椎体溶骨性转移瘤": {
+      "exam_types": [
+        "X光片"
+      ],
+      "features": "Multicentric epithelioid angiosarcoma of bone involving lower extremities in a 61-year-old male. . A. Plain radiograph of both femurs and lower extremity CT of the left thigh. Anteroposterior view shows multiple ill-defined osteolytic lesions in both centric and eccentric ways. Pathologic fracture is combined at the right femur (arrow). Note the cortical destruction with minimal periosteal reaction (arrowheads). Craniocaudally sequential axial CT images (bone and soft tissue windows) show cortical bone destruction and extraosseous soft tissue extension (arrowheads)；Multicentric epithelioid angiosarcoma of bone involving lower extremities in a 61-year-old male. . A. Plain radiograph of both femurs and lower extremity CT of the left thigh. Anteroposterior view shows multiple ill-defined osteolytic lesions in both centric and eccentric ways. Pathologic fracture is combined at the right femur (arrow). Note the cortical destruction with minimal periosteal reaction (arrowheads). Craniocaudally sequential axial CT images (bone and soft tissue windows) show cortical bone destruction and extraosseous soft tissue extension (arrowheads)；Multicentric epithelioid angiosarcoma of bone involving lower extremities in a 61-year-old male. . A. Plain radiograph of both femurs and lower extremity CT of the left thigh. Anteroposterior view shows multiple ill-defined osteolytic lesions in both centric and eccentric ways. Pathologic fracture is combined at the right femur (arrow). Note the cortical destruction with minimal periosteal reaction (arrowheads). Craniocaudally sequential axial CT images (bone and soft tissue windows) show cortical bone destruction and extraosseous soft tissue extension (arrowheads)；椎体骨质破坏伴楔形变，溶骨性病变，椎间隙常无明显狭窄（本地数据集共 1205 张参考图）（本地数据集共 1205 张参考图）（本地数据集共 1205 张训练图）；Multicentric epithelioid angiosarcoma of bone involving lower extremities in a 61-year-old male. . A. Plain radiograph of both femurs and lower extremity CT of the left thigh. Anteroposterior view shows multiple ill-defined osteolytic lesions in both centric and eccentric ways. Pathologic fracture is combined at the right femur (arrow). Note the cortical destruction with minimal periosteal reaction (arrowheads). Craniocaudally sequential axial CT images (bone and soft tissue windows) show cortical bone destruction and extraosseous soft tissue extension (arrowheads)；Multicentric epithelioid angiosarcoma of bone involving lower extremities in a 61-year-old male. . A. Plain radiograph of both femurs and lower extremity CT of the left thigh. Anteroposterior view shows multiple ill-defined osteolytic lesions in both centric and eccentric ways. Pathologic fracture is combined at the right femur (arrow). Note the cortical destruction with minimal periosteal reaction (arrowheads). Craniocaudally sequential axial CT images (bone and soft tissue windows) show cortical bone destruction and extraosseous soft tissue extension (arrowheads)；Multicentric epithelioid angiosarcoma of bone involving lower extremities in a 61-year-old male. . A. Plain radiograph of both femurs and lower extremity CT of the left thigh. Anteroposterior view shows multiple ill-defined osteolytic lesions in both centric and eccentric ways. Pathologic fracture is combined at the right femur (arrow). Note the cortical destruction with minimal periosteal reaction (arrowheads). Craniocaudally sequential axial CT images (bone and soft tissue windows) show cortical bone destruction and extraosseous soft tissue extension (arrowheads)；椎体骨质破坏伴楔形变，溶骨性病变，椎间隙常无明显狭窄（本地数据集共 1205 张参考图）（本地数据集共 1205 张参考图）（本地数据集共 1205 张训练图）（本地数据集共 1205 张训练图）",
+      "differential": [
+        "压缩性骨折",
+        "脊柱结核",
+        "多发性骨髓瘤"
+      ],
+      "treatment": "肿瘤专科评估，原发病治疗，必要时放疗/手术及椎体强化",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "Plain radiograph of the left clavicle showing an abnormal, enlarged osteolytic lesion with a moth-eaten, lamellated appearance, and focally disrupted aggressive periosteal reaction throughout the distal half of the clavicle, with a swollen overlying soft tissue.",
+        "(a) Left hip joint radiograph. Lytic lesion was visualized in the left acetabulum, and the continuity of the local cortical bone was interrupted.",
+        "Imaging findings of fibroblastic osteosarcoma in distal ulna of 37-year-old woman. . A. PA view of right wrist reveals well-marginated osteolytic lesion of slightly expansile nature with suspicious focal cortical disruptions (arrows) in distal ulna metaphysis and epiphysis.",
+        "Disseminated BCG infection in a 16-month-old girl with severe combined immunodeficiency. . A. Plain radiograph of both lower extremities reveals multiple, round, osteolytic lesions in the distal femora, tibiae, and fibulas. Both tibiae show extensive periosteal thickening along the entire diaphyses. Osteolytic lesions extend into the thickened periosteum (arrows).",
+        "A lateral radiograph of the sternum showed an ill-defined osteolytic lesion in the sternum. Periosteal reactions around the lesion were also observed."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 74
+    },
+    "肺气肿": {
+      "exam_types": [
+        "X光片"
+      ],
+      "features": "肺野透亮度增高，肋间隙变宽，膈肌低平；Plain chest radiograph indicates lucent upper lobes in both lungs suggesting emphysema. Evidence of lucent upper lobes in both lungs suggests emphysema. In addition, diffuse pleural thickenings with pleural calcifications present in the right middle and lower thorax. Linear atelectasis or fibrotic scars also present in the left lower lobe. Although the patient stated no history of asbestos exposure, asbestos exposure might have occurred while installing boilers；Plain chest radiograph indicates lucent upper lobes in both lungs suggesting emphysema. Evidence of lucent upper lobes in both lungs suggests emphysema. In addition, diffuse pleural thickenings with pleural calcifications present in the right middle and lower thorax. Linear atelectasis or fibrotic scars also present in the left lower lobe. Although the patient stated no history of asbestos exposure, asbestos exposure might have occurred while installing boilers；Plain chest radiograph indicates lucent upper lobes in both lungs suggesting emphysema. Evidence of lucent upper lobes in both lungs suggests emphysema. In addition, diffuse pleural thickenings with pleural calcifications present in the right middle and lower thorax. Linear atelectasis or fibrotic scars also present in the left lower lobe. Although the patient stated no history of asbestos exposure, asbestos exposure might have occurred while installing boilers；肺野透亮度增高，肋间隙变宽，膈肌低平（本地数据集共 1100 张参考图）（本地数据集共 1100 张参考图）（本地数据集共 1100 张训练图）（本地数据集共 1100 张训练图）",
+      "differential": [
+        "慢性支气管炎",
+        "哮喘"
+      ],
+      "treatment": "戒烟，支气管扩张剂，呼吸康复",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "Bedside chest radiography performed immediately after admission. Bilateral pneumothorax (large arrows), pneumomediastinum (thin arrows) and extensive subcutaneous emphysema are visible.",
+        "(a) Portable roentogram shortly after right tube thoracostomy following repeated unsuccessful attempts at needle thoracostomy demonstrates rapid development of extensive subcutaneous emphysema in conjunction with positive pressure ventilation and persistent chest tube air leak.",
+        "Portable roentogram demonstrates resolution of subcutaneous emphysema approximately 48 hours following application of topical negative pressure wound therapy dressing (white arrow).",
+        "8/2011 Visualized lungs demonstrate mild centrilobular emphysema.",
+        "11/2011 Mild centrilobular emphysema. Elevated left hemi diaphragm."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 61
+    },
+    "胸腔积液": {
+      "exam_types": [
+        "X光片"
+      ],
+      "features": "肋膈角变钝或消失，弧形液平面；After 1 month An ill-defined unstructured interstitial lung pattern (blue arrows) and thin interlobar fissures (white arrows) consistent with mild pleural effusion are present at presentation. Mild cardiomegaly and subjectively enlarged pulmonary vessels are also noted (blue stars). After 1 month, the pulmonary pattern and interlobar fissures have resolved, and the cardiac silhouette and pulmonary vessels have decreased in size. On (A,C), a large amount of fat is visible around the apex of the cardiac silhouette (white stars)；After 1 month An ill-defined unstructured interstitial lung pattern (blue arrows) and thin interlobar fissures (white arrows) consistent with mild pleural effusion are present at presentation. Mild cardiomegaly and subjectively enlarged pulmonary vessels are also noted (blue stars). After 1 month, the pulmonary pattern and interlobar fissures have resolved, and the cardiac silhouette and pulmonary vessels have decreased in size. On (A,C), a large amount of fat is visible around the apex of the cardiac silhouette (white stars)；After 1 month An ill-defined unstructured interstitial lung pattern (blue arrows) and thin interlobar fissures (white arrows) consistent with mild pleural effusion are present at presentation. Mild cardiomegaly and subjectively enlarged pulmonary vessels are also noted (blue stars). After 1 month, the pulmonary pattern and interlobar fissures have resolved, and the cardiac silhouette and pulmonary vessels have decreased in size. On (A,C), a large amount of fat is visible around the apex of the cardiac silhouette (white stars)；肋膈角变钝或消失，弧形液平面（本地数据集共 1100 张参考图）（本地数据集共 1100 张参考图）（本地数据集共 1100 张训练图）（本地数据集共 1100 张训练图）",
+      "differential": [
+        "胸膜增厚",
+        "肺炎"
+      ],
+      "treatment": "查明病因，必要时胸腔穿刺引流",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "CT-Thorax showing multiple cavitary nodules with left sided pleural effusion.",
+        "Chest Radiograph (PA view) showing bilateral cavitary nodules with left sided effusion.",
+        "Chest X-ray showed possible right small pleural effusion.",
+        "CXR showed large right sided pleural effusion.",
+        "(a) Chest X-ray suggestive of pericardial effusion in case 1."
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ],
+      "caption_count": 213
+    }
+  }
+}

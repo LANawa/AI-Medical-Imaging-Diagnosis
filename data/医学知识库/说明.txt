@@ -1,0 +1,18 @@
+医学知识库目录
+================
+
+【下载产物】
+  downloaded_knowledge.json   从 MultiCaRe + 本地数据集汇总的病种知识
+  by_exam/{检查类型}/{病种}.json   按检查类型拆分的知识条目
+  user_corrections.json       医生纠正后自动追加的知识（迭代学习）
+
+【学习产物】
+  knowledge_learned.json      学习合并后的完整知识库
+
+【使用流程】
+  1. data\下载医学资源.bat
+  2. data\学习医学知识.bat
+  3. 明天 train.bat 训练图像模型后，start.bat 启动服务即可配合分析
+
+【分析时作用】
+  ResNet 图像分类 → 临床推理 → 本知识库补充影像特征/诊断标准/治疗原则

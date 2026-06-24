@@ -1,0 +1,24 @@
+{
+  "exam_types": [
+    "胸部CT"
+  ],
+  "features": "多发斑片、结节，好发于上叶尖后段；Magnetic resonance spectroscopy (MRS) from different voxels within and around the brainstem lesion. Panels represent MRS spectra acquired from multiple voxels of the lesion and surrounding tissue. Panel 1: Markedly elevated choline (Cho) peak and reduced N-acetylaspartate (NAA) with a lipid-lactate peak at approximately 1.3 ppm, suggestive of necrotic inflammation. Panel 2: Similar spectral profile with elevated Cho and reduced NAA, indicating active granulomatous inflammation. Panel 3: Dominant lipid-lactate peak, severely reduced NAA, and suppressed creatine, typical of the caseating tuberculoma core. Panel 4: Spectra from adjacent parenchyma showing near-normal metabolite ratios, used as an internal control；Magnetic resonance spectroscopy (MRS) from different voxels within and around the brainstem lesion. Panels represent MRS spectra acquired from multiple voxels of the lesion and surrounding tissue. Panel 1: Markedly elevated choline (Cho) peak and reduced N-acetylaspartate (NAA) with a lipid-lactate peak at approximately 1.3 ppm, suggestive of necrotic inflammation. Panel 2: Similar spectral profile with elevated Cho and reduced NAA, indicating active granulomatous inflammation. Panel 3: Dominant lipid-lactate peak, severely reduced NAA, and suppressed creatine, typical of the caseating tuberculoma core. Panel 4: Spectra from adjacent parenchyma showing near-normal metabolite ratios, used as an internal control；Magnetic resonance spectroscopy (MRS) from different voxels within and around the brainstem lesion. Panels represent MRS spectra acquired from multiple voxels of the lesion and surrounding tissue. Panel 1: Markedly elevated choline (Cho) peak and reduced N-acetylaspartate (NAA) with a lipid-lactate peak at approximately 1.3 ppm, suggestive of necrotic inflammation. Panel 2: Similar spectral profile with elevated Cho and reduced NAA, indicating active granulomatous inflammation. Panel 3: Dominant lipid-lactate peak, severely reduced NAA, and suppressed creatine, typical of the caseating tuberculoma core. Panel 4: Spectra from adjacent parenchyma showing near-normal metabolite ratios, used as an internal control；多发斑片、结节，好发于上叶尖后段（本地数据集共 1000 张参考图）（本地数据集共 1000 张参考图）（本地数据集共 1000 张训练图）（本地数据集共 1000 张训练图）",
+  "differential": [
+    "肺炎",
+    "肺癌"
+  ],
+  "treatment": "规范抗结核治疗",
+  "diagnostic_criteria": "结合胸部CT影像所见，参考典型征象",
+  "example_descriptions": [
+    "2 months after antituberculosis therapy.",
+    "2 months after antituberculosis therapy.",
+    "2 months after antituberculosis therapy.",
+    "A 21-year-old man with Mycobacterium avium infection combined with a bronchogenic cyst. (A) Chest computed tomography (CT) revealed a multi-loculated cystic mass with bronchiolitis in the right upper lobe.",
+    "Radiological diagnosis of disseminated tuberculosis. CT scan of the thorax on day +43 after allogeneic stem cell transplantation revealed a borderline sized mediastinal lymph node with central necrosis."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 42
+}

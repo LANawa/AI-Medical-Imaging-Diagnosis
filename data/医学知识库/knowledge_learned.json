@@ -1,0 +1,454 @@
+{
+  "updated_at": "2026-06-15 08:55:51",
+  "disease_count": 24,
+  "diseases": {
+    "关节脱位": {
+      "features": "关节面对位失常，骨端分离或半脱位",
+      "differential": [
+        "骨折合并脱位",
+        "韧带撕裂"
+      ],
+      "treatment": "尽早复位制动，评估韧带损伤，必要时手术",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "关节面对位失常，骨端分离或半脱位。右侧 前臂 显示 桡骨, deformed 桡骨 and 尺骨 with radio 尺骨r 脱位（Computed tomography 3D reconstruction. Of right forearm showing grossly shortened radius, deformed radius and ulna with radio ulnar dislocation.）",
+        "关节面对位失常，骨端分离或半脱位。患者 2. (右侧 mid-shaft 肱骨 and 右侧 骨折s（Phenotype of patient 2. (B) X-ray skeletal survey: right mid-shaft humeral and right proximal femoral dislocated non-communicated fractures.）",
+        "关节面对位失常，骨端分离或半脱位。骨 年 侧位 左侧 干骺端 of both 股骨s（Bone Rx -ray anomalies at 3 years of age:. Pelvis, and ,lower limbs: bilateral subluxation of the femoral heads, more pronounced on the left with wide acetabular angles, flared appearance of the distal metaphysis of both femurs.）",
+        "关节面对位失常，骨端分离或半脱位。脱位 of the 肱骨 桡骨 bi侧位肋骨ed（Shoulders and upper limbs: dislocation of the humeral ossification center, convex shape of the radius bilaterally. The red arrows point at the anomalies described.）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "压缩性骨折": {
+      "features": "椎体高度减低呈楔形变，骨质密度减低，椎间隙多保留",
+      "differential": [
+        "椎体溶骨性转移瘤",
+        "脊柱结核"
+      ],
+      "treatment": "制动止痛，抗骨质疏松治疗，必要时椎体成形术",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "X光片检查可见与压缩性骨折相符的表现：椎体高度减低呈楔形变，骨质密度减低，椎间隙多保留（Plain radiograph of thoraco-lumbar kyphosis with visible severe kyphosis (approximately 90 ) with a bamboo spine appearance and gross fusion of all the vertebrae.）",
+        "X光片检查可见与压缩性骨折相符的表现：椎体高度减低呈楔形变，骨质密度减低，椎间隙多保留（A 8-year-old boy presented with cervical kyphosis and inability to walk. After skull traction, radiograph (b) shows some degree of kyphotic correction.）",
+        "X光片检查可见与压缩性骨折相符的表现：椎体高度减低呈楔形变，骨质密度减低，椎间隙多保留（X-ray of the spine in lateral projection after dorsal spondylodesis showing the progressive thoracolumbar kyphosis and looming cutting-out of the pedicle screw in L1.）",
+        "X光片检查可见与压缩性骨折相符的表现：椎体高度减低呈楔形变，骨质密度减低，椎间隙多保留（Lateral. Radiographs that were conducted 2 years after the surgery show the corrected coronal curve (86. To 34. With a correction rate of 60%) and the corrected kyphosis (67. To 50.）",
+        "X光片检查可见与压缩性骨折相符的表现：椎体高度减低呈楔形变，骨质密度减低，椎间隙多保留（No instability was documented on flexion-extension studies, (c) Significant kyphosis at the higher thoracic spine.）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "手掌骨折": {
+      "features": "手/腕部骨皮质中断，可累及掌骨、指骨或腕骨",
+      "differential": [
+        "关节脱位",
+        "软组织挫伤"
+      ],
+      "treatment": "手法复位固定，必要时手术内固定",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "手掌内部明显骨折"
+      ],
+      "sources": [
+        "医生纠正"
+      ]
+    },
+    "手臂骨折": {
+      "features": "上肢骨皮质中断，可累及肱骨、尺桡骨或肘肩关节",
+      "differential": [
+        "关节脱位",
+        "骨肿瘤",
+        "病理性骨折"
+      ],
+      "treatment": "制动复位，必要时石膏或手术内固定",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "上肢骨皮质中断，可累及肱骨、尺桡骨或肘肩关节。侧位 distal 桡骨 骨折右侧 左侧 side is A1. 右侧 side,. P 视图. P 视图（Radiographs showed bilateral distal radius fractures. According to the Arbeitsgemeinschaft fur Osteosynthesefragen (AO) classification, right side is A3 and left side is A1. Right side,. P view. P view.）",
+        "上肢骨皮质中断，可累及肱骨、尺桡骨或肘肩关节。侧位 distal 桡骨 骨折右侧 左侧 右侧 side, 侧位（Radiographs showed bilateral distal radius fractures. According to the Arbeitsgemeinschaft fur Osteosynthesefragen (AO) classification, right side is A3 and left side is A1. B: Right side, lateral view.）",
+        "上肢骨皮质中断，可累及肱骨、尺桡骨或肘肩关节。侧位 distal 桡骨 骨折右侧 左侧 side is A1. 左侧 side（Radiographs showed bilateral distal radius fractures. According to the Arbeitsgemeinschaft fur Osteosynthesefragen (AO) classification, right side is A3 and left side is A1. Left side.）",
+        "上肢骨皮质中断，可累及肱骨、尺桡骨或肘肩关节。侧位 distal 桡骨 骨折右侧 左侧 左侧 side, 侧位（Radiographs showed bilateral distal radius fractures. According to the Arbeitsgemeinschaft fur Osteosynthesefragen (AO) classification, right side is A3 and left side is A1. D: Left side, lateral view.）",
+        "上肢骨皮质中断，可累及肱骨、尺桡骨或肘肩关节。骨 肱骨 deformity; 桡骨 and 尺骨 骨折（Bone demineralization）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "椎体溶骨性转移瘤": {
+      "features": "椎体骨质破坏伴楔形变，溶骨性病变，椎间隙常无明显狭窄",
+      "differential": [
+        "压缩性骨折",
+        "脊柱结核",
+        "多发性骨髓瘤"
+      ],
+      "treatment": "肿瘤专科评估，原发病治疗，必要时放疗/手术及椎体强化",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "椎体骨质破坏伴楔形变，溶骨性病变，椎间隙常无明显狭窄。X 线片 of the 左侧 锁骨 显示 an ab正常, enlarged 溶骨性病变 骨膜反应 锁骨, 软组织（Plain radiograph of the left clavicle showing an abnormal, enlarged osteolytic lesion with a moth-eaten, lamellated appearance, and focally disrupted aggressive periosteal reaction throughout the distal half of the clavicle, with a swollen overlying soft tissue.）",
+        "椎体骨质破坏伴楔形变，溶骨性病变，椎间隙常无明显狭窄。(a) 左侧 髋 关节 病变 左侧 髋臼, 皮质 骨（(a) Left hip joint radiograph. Lytic lesion was visualized in the left acetabulum, and the continuity of the local cortical bone was interrupted.）",
+        "椎体骨质破坏伴楔形变，溶骨性病变，椎间隙常无明显狭窄。Imaging 所见尺骨 of 37-岁 视图 of 右侧 腕 显示 溶骨性病变 皮质 尺骨 干骺端 and 骨骺（Imaging findings of fibroblastic osteosarcoma in distal ulna of 37-year-old woman. . A. PA view of right wrist reveals well-marginated osteolytic lesion of slightly expansile nature with suspicious focal cortical disruptions (arrows) in distal ulna metaphysis and epiphysis.）",
+        "椎体骨质破坏伴楔形变，溶骨性病变，椎间隙常无明显狭窄。月-old 女童 线片 显示 溶骨性病变胫骨e, and 腓骨s. Both 胫骨溶骨性病变（Disseminated BCG infection in a 16-month-old girl with severe combined immunodeficiency. . A. Plain radiograph of both lower extremities reveals multiple, round, osteolytic lesions in the distal femora, tibiae, and fibulas. Both tibiae show extensive periosteal thickening along t）",
+        "椎体骨质破坏伴楔形变，溶骨性病变，椎间隙常无明显狭窄。A 侧位 胸骨 showed an 边界不清 溶骨性病变 in the 胸骨. 骨膜反应病变（A lateral radiograph of the sternum showed an ill-defined osteolytic lesion in the sternum. Periosteal reactions around the lesion were also observed.）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "正常": {
+      "features": "未见明确异常影像表现",
+      "treatment": "定期体检随访",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "未见明确异常影像表现。(右侧 膝 随访 of the 患者 正常（(B) X-ray of the right knee in a half-year follow-up of the patient after discharge. No obvious abnormality is found.）",
+        "未见明确异常影像表现。Chest X-ray 显示 心脏增大 and 正常（Chest X-ray showing cardiomegaly and normal pulmonary parenchyma.）",
+        "X光片检查可见与正常相符的表现：未见明确异常影像表现（Chest x-ray Preoperative electrocardiogram indicated sinus arrhythmia and chest x-ray showed normal chest image.）",
+        "未见明确异常影像表现。术前 线片. 未见异常（Preoperative marking and plain radiograph. Note the presence of sacral dimple prior to surgery but no abnormality seen from x-ray.）",
+        "X光片检查可见与正常相符的表现：未见明确异常影像表现（(d) The lateral radiograph of the left knee is unremarkable.）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "肝囊肿": {
+      "features": "肝内无回声区，边界清晰，后方回声增强",
+      "differential": [
+        "肝脓肿",
+        "肝肿瘤囊变"
+      ],
+      "treatment": "小囊肿随访，较大或有症状者外科处理",
+      "diagnostic_criteria": "结合腹部B超影像所见，参考典型征象",
+      "example_descriptions": [
+        "肝内无回声区，边界清晰，后方回声增强。超声检查 of 单纯 肝囊肿s two 年 before the 患者's latest 入院（Appearance via ultrasonography of simple liver cysts two years before the patient's latest admission.）",
+        "肝内无回声区，边界清晰，后方回声增强。Another 视图 via 超声检查 of the 患者's 单纯 肝囊肿s two 年 入院（Another view via ultrasonography of the patient's simple liver cysts two years before his latest admission.）",
+        "腹部B超检查可见与肝囊肿相符的表现：肝内无回声区，边界清晰，后方回声增强（Ultrasound and macroscopic features of the hepatic vascular hamartoma. (A,B) The hepatic cysts are anechoic and homogeneous with a septate architecture.）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "肺气肿": {
+      "features": "肺野透亮度增高，肋间隙变宽，膈肌低平",
+      "differential": [
+        "慢性支气管炎",
+        "哮喘"
+      ],
+      "treatment": "戒烟，支气管扩张剂，呼吸康复",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "X光片检查可见与肺气肿相符的表现：肺野透亮度增高，肋间隙变宽，膈肌低平（Bedside chest radiography performed immediately after admission. Bilateral pneumothorax (large arrows), pneumomediastinum (thin arrows) and extensive subcutaneous emphysema are visible.）",
+        "X光片检查可见与肺气肿相符的表现：肺野透亮度增高，肋间隙变宽，膈肌低平（(a) Portable roentogram shortly after right tube thoracostomy following repeated unsuccessful attempts at needle thoracostomy demonstrates rapid development of extensive subcutaneous emphysema in conjunction with positive pressure ventilation and persistent chest tube air leak.）",
+        "X光片检查可见与肺气肿相符的表现：肺野透亮度增高，肋间隙变宽，膈肌低平（Portable roentogram demonstrates resolution of subcutaneous emphysema approximately 48 hours following application of topical negative pressure wound therapy dressing (white arrow).）",
+        "X光片检查可见与肺气肿相符的表现：肺野透亮度增高，肋间隙变宽，膈肌低平（8/2011 Visualized lungs demonstrate mild centrilobular emphysema.）",
+        "X光片检查可见与肺气肿相符的表现：肺野透亮度增高，肋间隙变宽，膈肌低平（11/2011 Mild centrilobular emphysema. Elevated left hemi diaphragm.）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "肺炎": {
+      "features": "斑片状、片状高密度影，边缘模糊",
+      "differential": [
+        "肺结核",
+        "肺部肿瘤"
+      ],
+      "treatment": "抗感染治疗，治疗后复查影像",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "X光片检查可见与肺炎相符的表现：斑片状、片状高密度影，边缘模糊（The patient's chest x-ray indicated no pathology or localized consolidation.）",
+        "X光片检查可见与肺炎相符的表现：斑片状、片状高密度影，边缘模糊（Chest X-ray (A-P portable film), significant for bilateral lower lobe patchy infiltrates.）",
+        "X光片检查可见与肺炎相符的表现：斑片状、片状高密度影，边缘模糊（CXR with A-P portable film, significant for bilateral infiltrates.）",
+        "X光片检查可见与肺炎相符的表现：斑片状、片状高密度影，边缘模糊（CXR portable film, significant for a right lower lobe infiltrate.）",
+        "斑片状、片状高密度影，边缘模糊。实变影s, bi侧位ly (more in 右侧 肺). . Rounded 肿块 in the 左侧 肺（Chest radiograph (A-C): Diffused, patchy opacities and consolidations, bilaterally (more in right lung). . Rounded mass in the left lung at the level of the lower pole of the hilum (A).）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "肺结核": {
+      "features": "多发斑片、结节，好发于上叶尖后段",
+      "differential": [
+        "肺炎",
+        "肺癌"
+      ],
+      "treatment": "规范抗结核治疗",
+      "diagnostic_criteria": "结合胸部CT影像所见，参考典型征象",
+      "example_descriptions": [
+        "胸部CT检查可见与肺结核相符的表现：多发斑片、结节，好发于上叶尖后段（2 months after antituberculosis therapy.）",
+        "胸部CT检查可见与肺结核相符的表现：多发斑片、结节，好发于上叶尖后段（A 21-year-old man with Mycobacterium avium infection combined with a bronchogenic cyst. (A) Chest computed tomography (CT) revealed a multi-loculated cystic mass with bronchiolitis in the right upper lobe.）",
+        "胸部CT检查可见与肺结核相符的表现：多发斑片、结节，好发于上叶尖后段（Radiological diagnosis of disseminated tuberculosis. CT scan of the thorax on day +43 after allogeneic stem cell transplantation revealed a borderline sized mediastinal lymph node with central necrosis.）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "肺部肿瘤": {
+      "features": "类圆形结节或肿块，可有分叶、毛刺",
+      "differential": [
+        "肺结核球",
+        "炎性假瘤"
+      ],
+      "treatment": "建议增强CT及病理活检",
+      "diagnostic_criteria": "结合胸部CT影像所见，参考典型征象",
+      "example_descriptions": [
+        "胸部CT检查可见与肺部肿瘤相符的表现：类圆形结节或肿块，可有分叶、毛刺（(A,B) After adjuvant therapy, a CT scan showed a persistency of the metastasis, which presented an unusual cavitating aspect.）",
+        "胸部CT检查可见与肺部肿瘤相符的表现：类圆形结节或肿块，可有分叶、毛刺（Thoracic computerized tomography (CT) scans for adenoid cystic carcinoma (ACC) in central airway. (A-G) Thoracic CT scans before placing the stent with 125I seeds.）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "肾结石": {
+      "features": "肾盂肾盏内强回声伴声影，可伴肾积水",
+      "differential": [
+        "输尿管结石",
+        "肾肿瘤"
+      ],
+      "treatment": "多饮水，必要时碎石或手术取石",
+      "diagnostic_criteria": "结合腹部B超影像所见，参考典型征象",
+      "example_descriptions": [
+        "肾盂肾盏内强回声伴声影，可伴肾积水。超声检查 肾积水 with no 肾脏（Ultrasonography scan demonstrating moderate hydronephrosis with no renal stone. Arrow indicate dilated pelvicalyceal system.）",
+        "肾盂肾盏内强回声伴声影，可伴肾积水。图像 显示 the 空虚 膀胱 声影（Abdominal ultrasonographic image showing the empty bladder with a 3x3 mm hyper-echoic urolith, producing a black acoustic shadow.）",
+        "肾盂肾盏内强回声伴声影，可伴肾积水。Color 超声检查 右侧 肾结石 (a single 高回声 结节 声影, 右侧 肾（Color ultrasonography examination. Right kidney stone (a single hyperechoic nodule of 11 mm x 8 mm with acoustic shadow, represented by a red arrow), right kidney cysts (represented by yellow arrow).）",
+        "肾盂肾盏内强回声伴声影，可伴肾积水。肾脏 右侧 肾结石 found via 超声 examination（Renal dysfunction details. (B) Right kidney stone found via ultrasound examination.）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "胆囊炎": {
+      "features": "胆囊壁增厚、粗糙，可伴结石强回声及声影",
+      "differential": [
+        "胆总管结石",
+        "胰腺炎"
+      ],
+      "treatment": "抗感染治疗，必要时胆囊切除",
+      "diagnostic_criteria": "结合腹部B超影像所见，参考典型征象",
+      "example_descriptions": [
+        "胆囊壁增厚、粗糙，可伴结石强回声及声影。Abdominal 超声 显示 正常 肝 and gall膀胱. There is 未见异常 膀胱（Abdominal ultrasound reveals normal liver and gallbladder. There is no abnormal echo in the gallbladder to suggest the presences of gallstone, inflammation, and metastasis.）",
+        "胆囊壁增厚、粗糙，可伴结石强回声及声影。轴位 图像 可见 a gall膀胱 胆囊炎（Axial ultrasonographic image demonstrates a gallbladder gallstone (black arrow) without signs of acute cholecystitis.）",
+        "腹部B超检查可见与胆囊炎相符的表现：胆囊壁增厚、粗糙，可伴结石强回声及声影（Ultrasound mass showed signs of early cholecystitis.）",
+        "腹部B超检查可见与胆囊炎相符的表现：胆囊壁增厚、粗糙，可伴结石强回声及声影（Ultrasound showing two echogenic masses representing gallstones.）",
+        "腹部B超检查可见与胆囊炎相符的表现：胆囊壁增厚、粗糙，可伴结石强回声及声影（Endoscopic ultrasound showing a 4.9 mm gallstone and acoustic shadow (arrow) in the common bile duct.）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "胸腔积液": {
+      "features": "肋膈角变钝或消失，弧形液平面",
+      "differential": [
+        "胸膜增厚",
+        "肺炎"
+      ],
+      "treatment": "查明病因，必要时胸腔穿刺引流",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "肺部明显积液"
+      ],
+      "sources": [
+        "医生纠正"
+      ]
+    },
+    "脂肪肝": {
+      "features": "肝脏回声增强、远场衰减，肝内管道结构显示不清",
+      "differential": [
+        "肝炎",
+        "肝纤维化"
+      ],
+      "treatment": "控制饮食、减重，必要时保肝治疗",
+      "diagnostic_criteria": "结合腹部B超影像所见，参考典型征象",
+      "example_descriptions": [
+        "肝脏回声增强、远场衰减，肝内管道结构显示不清。肝 超声 图像肝 轴位（Liver ultrasound images in keeping with non-alcoholic fatty liver disease (NAFLD). Axial.）",
+        "肝脏回声增强、远场衰减，肝内管道结构显示不清。肝 超声 图像肝 纵切面. 图像s of the 肝 肝. The 肝 肾 (肝（Liver ultrasound images in keeping with non-alcoholic fatty liver disease (NAFLD). Longitudinal. Images of the liver demonstrating a diffuse increase in echogenicity with loss of appreciation of the intrahepatic vasculature and loss of appreciation of the deeper aspects of the li）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "脊椎骨折": {
+      "features": "椎体高度减低或骨皮质中断，可呈楔形变",
+      "differential": [
+        "压缩性骨折",
+        "椎体溶骨性转移瘤",
+        "脊柱结核"
+      ],
+      "treatment": "制动止痛，评估稳定性，必要时椎体成形或内固定",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "椎体高度减低或骨皮质中断，可呈楔形变。AP 视图 of the 左侧 脊柱 脊柱 骨折 关节 reduction（AP view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction.）",
+        "椎体高度减低或骨皮质中断，可呈楔形变。Scapular Y 视图 of the 左侧 脊柱 脊柱 骨折 关节 reduction（Scapular Y view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction.）",
+        "椎体高度减低或骨皮质中断，可呈楔形变。Axillary 视图 of the 左侧 脊柱 脊柱 骨折 关节 reduction（Axillary view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction.）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "脑出血": {
+      "features": "T1 高信号、T2 低-高信号，伴占位效应",
+      "differential": [
+        "脑梗死",
+        "脑肿瘤出血"
+      ],
+      "treatment": "控制血压，必要时外科血肿清除",
+      "diagnostic_criteria": "结合头颅MRI影像所见，参考典型征象",
+      "example_descriptions": [
+        "T1 高信号、T2 低-高信号，伴占位效应。所见脑 入院 显示 右侧 侧位 右侧 侧位 右侧 side of the 脑 stem in 弥散加权（Findings in sequential MRI brain scans. (A) was taken upon admission in October 2018, showing multiple spots of white matter hyperintensities (in the right central semiovale, lateral ventricle, and basal ganglia) with focal hemorrhage. Patchy, limited diffuse, high signal intensi）",
+        "头颅MRI检查可见与脑出血相符的表现：T1 高信号、T2 低-高信号，伴占位效应（Head MRI on admission. The head MRI reveals caudate nucleus hemorrhage and PRES, with hyperintense signals on T2.）",
+        "T1 高信号、T2 低-高信号，伴占位效应。转移性 脑 肿瘤 显示 the 右侧 frontal 肿瘤（Radiographic features of the metastatic brain tumor derived from leiomyosarcoma of the thigh. Computed tomography and MRI showing the right frontal tumor with a surrounding hematoma (c-e).）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "脑梗死": {
+      "features": "T2/FLAIR 高信号，DWI 弥散受限，可伴脑萎缩",
+      "differential": [
+        "脑出血",
+        "脑肿瘤"
+      ],
+      "treatment": "溶栓/抗血小板，康复训练，控制危险因素",
+      "diagnostic_criteria": "结合头颅MRI影像所见，参考典型征象",
+      "example_descriptions": [
+        "T2/FLAIR 高信号，DWI 弥散受限，可伴脑萎缩。MRI 显示 ab正常 脑 轴位 显示 bi侧位 弥散加权 imaging)（MRI revealed abnormal signals in the midbrain and thalamus. (A) The axial scanning of MRI revealed bilateral thalamic infarcts (DWI, diffusion-weighted imaging).）",
+        "T2/FLAIR 高信号，DWI 弥散受限，可伴脑萎缩。MRI 显示 ab正常 脑 轴位 显示 弥散加权 imaging)（MRI revealed abnormal signals in the midbrain and thalamus. (B) The axial scanning of MRI revealed Mesencephalic infarction (DWI, diffusion-weighted imaging).）",
+        "T2/FLAIR 高信号，DWI 弥散受限，可伴脑萎缩。MRI 显示 ab正常 脑 矢状位 显示 加权 MR 图像s)（MRI revealed abnormal signals in the midbrain and thalamus. (C) The sagittal scanning of MRI revealed Mesencephalic infarction(T2-weighted MR images).）",
+        "T2/FLAIR 高信号，DWI 弥散受限，可伴脑萎缩。MRI 弥散加权 imaging 显示 左侧 动脉 territory（MRI diffusion-weighted imaging showing left cerebellar ischemic stroke in the posterior inferior cerebellar artery territory.）",
+        "T2/FLAIR 高信号，DWI 弥散受限，可伴脑萎缩。MRI 弥散加权 图像 with high 皮质 左侧（MRI diffusion-weighted image with high cortical left ACA/MCA watershed infarction.）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "脑肿瘤": {
+      "features": "占位性病变，可伴水肿、强化不均",
+      "differential": [
+        "脑脓肿",
+        "转移瘤"
+      ],
+      "treatment": "神经外科评估，手术/放疗/化疗",
+      "diagnostic_criteria": "结合头颅MRI影像所见，参考典型征象",
+      "example_descriptions": [
+        "占位性病变，可伴水肿、强化不均。转移性 脑 肿瘤 增强 T1 加权 磁共振成像 (脑 肿瘤（Radiographic features of the metastatic brain tumor derived from leiomyosarcoma of the thigh. Gadolinium-enhanced T1-weighted magnetic resonance imaging (MRI) demonstrating multiple brain tumors (a and b, arrows).）",
+        "占位性病变，可伴水肿、强化不均。转移性 脑 肿瘤 肿瘤 (f)（Radiographic features of the metastatic brain tumor derived from leiomyosarcoma of the thigh. MRI indicating total resection of the tumor (f).）",
+        "头颅MRI检查可见与脑肿瘤相符的表现：占位性病变，可伴水肿、强化不均（Preoperative . (a and b) Voluminous polylobulated expansive brain tumor with skull base compromise, orbital and nasal invasion.）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "脑萎缩": {
+      "features": "脑沟增宽、脑室扩大，皮层变薄",
+      "differential": [
+        "正常老化",
+        "痴呆"
+      ],
+      "treatment": "认知评估，对症支持治疗",
+      "diagnostic_criteria": "结合头颅MRI影像所见，参考典型征象",
+      "example_descriptions": [
+        "脑沟增宽、脑室扩大，皮层变薄。所见s of 头颅磁共振 in 患者所见 正常萎缩 in 患者 2（Findings of brain MRI in patients. (B, F) The MRI finding presented as an abnormally small neurohypophysis without encephalatrophy in patient 2.）",
+        "脑沟增宽、脑室扩大，皮层变薄。所见s of 头颅磁共振 in 患者脑萎缩 and a 正常 患者 6（Findings of brain MRI in patients. (D, H) No signs of brain atrophy and a normal high signal of neurohypophysis (arrowhead in H) were displayed in patient 6.）",
+        "脑沟增宽、脑室扩大，皮层变薄。MRI 图像图像s from a T1 加权 萎缩, slightly 右侧 > 左侧（MRI images of the proband at evaluation. Portrayed are representative images from a T1-weighted sequence indicating severe global atrophy, slightly right > left, most pronounced in frontal, temporal, and parietal regions, and deemed consistent with behavioral variant frontotempor）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "脚部骨折": {
+      "features": "踝足部骨皮质中断，可累及踝、跟骨、跖骨等",
+      "differential": [
+        "关节脱位",
+        "韧带损伤"
+      ],
+      "treatment": "制动固定，必要时手术复位内固定",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "踝足部骨皮质中断，可累及踝、跟骨、跖骨等。患者脊柱 患者患者 1: 侧位 患者 3: 侧位 侧位 患者 4: 患者 5: 患者 7: 侧位 右侧 患者 8: Bi侧位 侧位 侧位 脊柱 患者 1: 椎体 软组织 侧位 患者 4: 脊柱 脊柱 患者 6: 正常 患者 1. 患者 7: Paraspinal 软组织 患者 4（Foot radiographs from Patients 1, 3, 4, 5, 7, and 8, and spine radiographs from Patients 1, 4, 6, and 7 (foot radiographs). Patient 1: Deformed heads of bilateral first metatarsals and proximal phalanges with hallux valgus. Fused proximal and distal phalanges of both big toes. Pa）",
+        "X光片检查可见与脚部骨折相符的表现：踝足部骨皮质中断，可累及踝、跟骨、跖骨等（One and half years after the initial trauma, early evidence of DJD has appeared in the Lisfranc joints, especially the cuboid-fifth metatarsal joint.）",
+        "X光片检查可见与脚部骨折相符的表现：踝足部骨皮质中断，可累及踝、跟骨、跖骨等（X-ray showing the bony tunnel through the tarsal bones.）",
+        "踝足部骨皮质中断，可累及踝、跟骨、跖骨等。岁 左侧 显示 骨质侵蚀s and mild 软组织（Chronic osteomyelitis. A 48-year-old man with painless swelling of left foot. Frontal radiograph shows moth eaten area of destruction involving tarsal (white arrow) and metatarsals (black arrow) with patchy erosions and mild soft tissue swelling (yellow arrow).）",
+        "踝足部骨皮质中断，可累及踝、跟骨、跖骨等。患者 显示 a 正常 左侧 髋 关节 左侧 股骨 正常 左侧 髋 关节. 股骨 and the 胫骨 膝 关节. 显示（Radiograph of the patient reveals a normal left hip joint with an accessory left underdeveloped limb. The accessory limb has rudimentary femur falsely attaching to normal acetabulam of left hip joint. Both rudimentary femur and the tibia form a false knee joint. Distal most end o）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "腿部骨折": {
+      "features": "下肢骨皮质中断，可累及股骨、胫腓骨或髋膝关节",
+      "differential": [
+        "关节脱位",
+        "骨肿瘤"
+      ],
+      "treatment": "牵引复位或手术内固定，早期康复锻炼",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "下肢骨皮质中断，可累及股骨、胫腓骨或髋膝关节。侧位. 视图 of 右侧 前臂 显示 腓骨r 骨（Lateral. View of right forearm showing reduction of the deformity using a fibular bone graft and k-wire stabilization.）",
+        "下肢骨皮质中断，可累及股骨、胫腓骨或髋膝关节。显示 右侧 neck of 股骨 骨折（AP radiograph of pelvis showing right neck of femur fracture.）",
+        "X光片检查可见与腿部骨折相符的表现：下肢骨皮质中断，可累及股骨、胫腓骨或髋膝关节（A 14-year-old girl with hypophosphatasia. . C. Bilateral fibular Bowdler spurs.）",
+        "下肢骨皮质中断，可累及股骨、胫腓骨或髋膝关节。侧位. 视图初次 injury 显示 腓骨 shaft 骨折 患者（Lateral. Radiographic views immediately following the initial injury showing a minimally displaced fibula shaft fracture in a diabetic patient with peripheral neuropathy.）",
+        "下肢骨皮质中断，可累及股骨、胫腓骨或髋膝关节。初次 显示 the distal 胫骨l and 腓骨r 骨折s（Initial lower extremity radiographs showing the distal tibial and fibular fractures.）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "间质性肺病": {
+      "features": "网格状、蜂窝状改变",
+      "differential": [
+        "肺水肿",
+        "肺泡蛋白沉积症"
+      ],
+      "treatment": "肺功能检查，专科随访",
+      "diagnostic_criteria": "结合胸部CT影像所见，参考典型征象",
+      "example_descriptions": [
+        "网格状、蜂窝状改变。Case 1: 轴位 CT 图像s of 肺 月s. 轴位 CT 图像s show 不均匀 肺 fields（Case 1: axial CT images of lung window settings at 3 months. Axial CT images show heterogeneous ground-glass opacities in both lung fields.）",
+        "胸部CT检查可见与间质性肺病相符的表现：网格状、蜂窝状改变（(A) Chest -Ct scan revealing a right upper lobe cavitary lesion surrounded by ground glass opacities, measuring about 2 x 2 cm.）",
+        "网格状、蜂窝状改变。The 患者's CT 扫描 胸部 CT at 入院 右侧 upper 肺 and 右侧（The patient's CT scan of the chest during treatment. Chest CT at admission showed new patchy ground glass opacities in the right upper lung and right middle lobe (A).）",
+        "网格状、蜂窝状改变。胸部 CT 扫描ning of the 患者. (D) 间质性 肺（Chest CT scanning of the patient. (D) Interstitial lung disease still existed but did not worsen after two cycles of envafolimab.）",
+        "网格状、蜂窝状改变。轴位 plane 显示 肺 parenchyma 显示 multiple bi侧位（Chest computed tomography (CT) in the axial plane showing pneumomediastinum outlining the heart and other mediastinal structures. The lung parenchyma shows multiple bilateral peripheral and subpleural areas of ground-glass opacities.）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    },
+    "骨折": {
+      "features": "骨皮质连续性中断，可伴移位、成角",
+      "differential": [
+        "骨肿瘤",
+        "应力性改变"
+      ],
+      "treatment": "复位固定，必要时手术内固定",
+      "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+      "example_descriptions": [
+        "骨皮质连续性中断，可伴移位、成角。Chest X-ray 显示 左侧 subclavian 静脉 (右侧 corner) and 骨折 右侧 动脉 (左侧 corner)（Chest X-ray showing new implantable central venous catheter inserted into the left subclavian vein (arrow in upper right corner) and fracture catheter fragment embolized to the middle lobe branch of the right segmentary pulmonary artery (arrow in lower left corner).）",
+        "X光片检查可见与骨折相符的表现：骨皮质连续性中断，可伴移位、成角（(a and b) The plain radiographs with Hoffa fracture of lateral condyle indicated by white arrow.）",
+        "骨皮质连续性中断，可伴移位、成角。Oblique 视图. 显示 the 冠状位 骨折（Oblique view. Showing the coronal fracture line involving both femoral condyles.）",
+        "骨皮质连续性中断，可伴移位、成角。侧位. 固定术 骨折, 胫骨l 脊柱 撕脱, and 髌骨 tendon 修复术（Lateral view. Following immediate fixation of bicondylar Hoffa fracture, Tibial spine Avulsion, and Patellar tendon repair.）"
+      ],
+      "sources": [
+        "MultiCaRe",
+        "本地数据集"
+      ]
+    }
+  }
+}

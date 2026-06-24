@@ -1,0 +1,21 @@
+{
+  "exam_types": [
+    "腹部B超"
+  ],
+  "features": "肝脏回声增强、远场衰减，肝内管道结构显示不清；Liver ultrasound images in keeping with non-alcoholic fatty liver disease (NAFLD). Longitudinal. Images of the liver demonstrating a diffuse increase in echogenicity with loss of appreciation of the intrahepatic vasculature and loss of appreciation of the deeper aspects of the liver. The liver is more echogenic than the adjacent kidney (arrows). Appearances are in keeping with non-alcoholic fatty liver disease (NAFLD)；Liver ultrasound images in keeping with non-alcoholic fatty liver disease (NAFLD). Longitudinal. Images of the liver demonstrating a diffuse increase in echogenicity with loss of appreciation of the intrahepatic vasculature and loss of appreciation of the deeper aspects of the liver. The liver is more echogenic than the adjacent kidney (arrows). Appearances are in keeping with non-alcoholic fatty liver disease (NAFLD)；Liver ultrasound images in keeping with non-alcoholic fatty liver disease (NAFLD). Longitudinal. Images of the liver demonstrating a diffuse increase in echogenicity with loss of appreciation of the intrahepatic vasculature and loss of appreciation of the deeper aspects of the liver. The liver is more echogenic than the adjacent kidney (arrows). Appearances are in keeping with non-alcoholic fatty liver disease (NAFLD)；肝脏回声增强、远场衰减，肝内管道结构显示不清（本地数据集共 1000 张参考图）（本地数据集共 1000 张参考图）（本地数据集共 1000 张训练图）（本地数据集共 1000 张训练图）",
+  "differential": [
+    "肝炎",
+    "肝纤维化"
+  ],
+  "treatment": "控制饮食、减重，必要时保肝治疗",
+  "diagnostic_criteria": "结合腹部B超影像所见，参考典型征象",
+  "example_descriptions": [
+    "Liver ultrasound images in keeping with non-alcoholic fatty liver disease (NAFLD). Axial.",
+    "Liver ultrasound images in keeping with non-alcoholic fatty liver disease (NAFLD). Longitudinal. Images of the liver demonstrating a diffuse increase in echogenicity with loss of appreciation of the intrahepatic vasculature and loss of appreciation of the deeper aspects of the liver. The liver is more echogenic than the adjacent kidney (arrows). Appearances are in keeping with non-alcoholic fatty liver disease (NAFLD)."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 2
+}

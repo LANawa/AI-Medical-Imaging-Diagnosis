@@ -1,0 +1,21 @@
+{
+  "diseases": {
+    "手掌骨折": {
+      "sources": [
+        "医生纠正"
+      ],
+      "example_descriptions": [
+        "手掌内部明显骨折"
+      ]
+    },
+    "胸腔积液": {
+      "sources": [
+        "医生纠正"
+      ],
+      "example_descriptions": [
+        "肺部明显积液"
+      ]
+    }
+  },
+  "updated_at": "2026-06-15 08:55:51"
+}

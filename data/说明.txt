@@ -1,0 +1,94 @@
+医学影像数据目录说明
+
+====================
+
+
+
+【训练图片 — 唯一训练数据源】
+
+  data\数据集\
+
+    胸部CT\、腹部B超\、头颅MRI\、X光片\  （仅放可训练图片）
+
+  ※ 不要在此目录下放归档/下载缓存（已迁出）
+
+
+
+【辅助目录（中文，不参与训练）】
+
+  data\归档备份\      平衡数据集时裁掉的超额图片（约 70MB，可删）
+
+  data\下载暂存\raw\  外部数据集下载缓存（约 4GB，训练完成后可删）
+
+
+
+【文档类元数据 — 知识/案例下载源】
+
+  data\文档数据集\
+
+    multicare_captions\captions_and_labels.csv
+
+
+
+【医学知识库 & 典型案例库 — AI 分析配合】
+
+  data\医学知识库\     下载 + 学习后的病种知识
+
+  data\典型案例库\     外部案例 + 本地训练图参考案例
+
+
+
+【训练索引】
+
+  data\image_train_index.json   由 train.bat / build_dataset_index 生成
+
+
+
+【数据关联检查】
+
+  venv\Scripts\python.exe scripts\verify_data_links.py
+
+  venv\Scripts\python.exe scripts\verify_data_links.py --sync
+
+
+
+【样本平衡 balance_dataset.py】
+
+  每类约 1000~1300 张；超额裁剪归档至 data\归档备份\
+
+
+
+【训练 train.bat】
+
+  1. 平衡数据集
+
+  2. 生成训练索引
+
+  3. ResNet 50 轮 + TextCNN
+
+  train.bat index / train.bat skip-fill
+
+
+
+【知识库与案例库 — 已就绪，无需再跑 bat】
+
+  医学知识库/、典型案例库/ 已下载并学习完成
+
+  医生审核纠正不一致时，系统自动迭代（无需手动操作）
+
+  若以后新增大量图片需重新同步，可用命令行：
+
+    venv\Scripts\python.exe scripts\verify_data_links.py --sync
+
+
+
+【数据流】
+
+  已学(索引内图片) + 未学(新增图片) --扫描--> 典型案例库参考
+
+  MultiCaRe标注 --下载--> 知识库 + 案例库 --学习--> AI分析
+
+  ResNet模型(训练图) + 知识库 + 案例库 --> 联合分析
+
+  医生纠正 --> 自动迭代知识/案例/TextCNN样本
+

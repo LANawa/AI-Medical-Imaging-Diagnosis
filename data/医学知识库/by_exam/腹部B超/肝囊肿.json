@@ -1,0 +1,22 @@
+{
+  "exam_types": [
+    "腹部B超"
+  ],
+  "features": "肝内无回声区，边界清晰，后方回声增强；Ultrasound and macroscopic features of the hepatic vascular hamartoma. (A,B) The hepatic cysts are anechoic and homogeneous with a septate architecture；Another view via ultrasonography of the patient's simple liver cysts two years before his latest admission；Ultrasound and macroscopic features of the hepatic vascular hamartoma. (A,B) The hepatic cysts are anechoic and homogeneous with a septate architecture；Another view via ultrasonography of the patient's simple liver cysts two years before his latest admission；Ultrasound and macroscopic features of the hepatic vascular hamartoma. (A,B) The hepatic cysts are anechoic and homogeneous with a septate architecture；Another view via ultrasonography of the patient's simple liver cysts two years before his latest admission；肝内无回声区，边界清晰，后方回声增强（本地数据集共 1018 张参考图）（本地数据集共 1018 张参考图）（本地数据集共 1018 张训练图）（本地数据集共 1018 张训练图）",
+  "differential": [
+    "肝脓肿",
+    "肝肿瘤囊变"
+  ],
+  "treatment": "小囊肿随访，较大或有症状者外科处理",
+  "diagnostic_criteria": "结合腹部B超影像所见，参考典型征象",
+  "example_descriptions": [
+    "Appearance via ultrasonography of simple liver cysts two years before the patient's latest admission.",
+    "Another view via ultrasonography of the patient's simple liver cysts two years before his latest admission.",
+    "Ultrasound and macroscopic features of the hepatic vascular hamartoma. (A,B) The hepatic cysts are anechoic and homogeneous with a septate architecture."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 3
+}

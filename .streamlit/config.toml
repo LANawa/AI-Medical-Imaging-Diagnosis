@@ -1,0 +1,12 @@
+[server]
+port = 8501
+headless = true
+address = "127.0.0.1"
+
+[browser]
+gatherUsageStats = false
+serverAddress = "127.0.0.1"
+serverPort = 8501
+
+[runner]
+fastReruns = true

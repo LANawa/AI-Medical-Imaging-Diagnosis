@@ -1,0 +1,23 @@
+{
+  "exam_types": [
+    "腹部B超"
+  ],
+  "features": "肾盂肾盏内强回声伴声影，可伴肾积水；Color ultrasonography examination. Right kidney stone (a single hyperechoic nodule of 11 mm x 8 mm with acoustic shadow, represented by a red arrow), right kidney cysts (represented by yellow arrow)；Abdominal ultrasonographic image showing the empty bladder with a 3x3 mm hyper-echoic urolith, producing a black acoustic shadow；Color ultrasonography examination. Right kidney stone (a single hyperechoic nodule of 11 mm x 8 mm with acoustic shadow, represented by a red arrow), right kidney cysts (represented by yellow arrow)；Abdominal ultrasonographic image showing the empty bladder with a 3x3 mm hyper-echoic urolith, producing a black acoustic shadow；Color ultrasonography examination. Right kidney stone (a single hyperechoic nodule of 11 mm x 8 mm with acoustic shadow, represented by a red arrow), right kidney cysts (represented by yellow arrow)；Abdominal ultrasonographic image showing the empty bladder with a 3x3 mm hyper-echoic urolith, producing a black acoustic shadow；肾盂肾盏内强回声伴声影，可伴肾积水（本地数据集共 1000 张参考图）（本地数据集共 1000 张参考图）（本地数据集共 1000 张训练图）（本地数据集共 1000 张训练图）",
+  "differential": [
+    "输尿管结石",
+    "肾肿瘤"
+  ],
+  "treatment": "多饮水，必要时碎石或手术取石",
+  "diagnostic_criteria": "结合腹部B超影像所见，参考典型征象",
+  "example_descriptions": [
+    "Ultrasonography scan demonstrating moderate hydronephrosis with no renal stone. Arrow indicate dilated pelvicalyceal system.",
+    "Abdominal ultrasonographic image showing the empty bladder with a 3x3 mm hyper-echoic urolith, producing a black acoustic shadow.",
+    "Color ultrasonography examination. Right kidney stone (a single hyperechoic nodule of 11 mm x 8 mm with acoustic shadow, represented by a red arrow), right kidney cysts (represented by yellow arrow).",
+    "Renal dysfunction details. (B) Right kidney stone found via ultrasound examination."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 4
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "time": "2026-06-10T14:49:03",
+    "task": "medmnist",
+    "ok": false,
+    "detail": "File is not a zip file"
+  },
+  {
+    "time": "2026-06-10T14:51:55",
+    "task": "chest_xray_pneumonia",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "time": "2026-06-10T15:02:10",
+    "task": "arudaev/chest-xray-14_local",
+    "ok": false,
+    "detail": "An error occurred while generating the dataset"
+  },
+  {
+    "time": "2026-06-10T15:02:13",
+    "task": "arudaev/chest-xray-14",
+    "ok": false,
+    "detail": "An error occurred while generating the dataset"
+  },
+  {
+    "time": "2026-06-10T15:02:20",
+    "task": "alkzar90/NIH-Chest-X-ray-dataset_local",
+    "ok": false,
+    "detail": "Dataset scripts are no longer supported, but found NIH-Chest-X-ray-dataset.py"
+  },
+  {
+    "time": "2026-06-10T15:02:21",
+    "task": "alkzar90/NIH-Chest-X-ray-dataset",
+    "ok": false,
+    "detail": "Dataset scripts are no longer supported, but found NIH-Chest-X-ray-dataset.py"
+  },
+  {
+    "time": "2026-06-10T15:02:37",
+    "task": "arudaev/chest-xray-14_stream",
+    "ok": false,
+    "detail": "Couldn't cast\nimage: struct<bytes: binary, path: string>\n  child 0, bytes: binary\n  child 1, path: s"
+  },
+  {
+    "time": "2026-06-10T15:02:38",
+    "task": "alkzar90/NIH-Chest-X-ray-dataset_stream",
+    "ok": false,
+    "detail": "Dataset scripts are no longer supported, but found NIH-Chest-X-ray-dataset.py"
+  },
+  {
+    "time": "2026-06-10T15:02:38",
+    "task": "nih_cxr14",
+    "ok": false,
+    "detail": "0 张"
+  },
+  {
+    "time": "2026-06-10T15:04:10",
+    "task": "mura_opendatalab",
+    "ok": false,
+    "detail": "module 'openxlab' has no attribute 'dataset'"
+  },
+  {
+    "time": "2026-06-10T15:04:11",
+    "task": "eliaskhl/are-mura",
+    "ok": false,
+    "detail": "401 Client Error. (Request ID: Root=1-6a290c6c-3f7413785117957d37c33d0b;2f8c5a88-1377-44c7-88e8-c2f53a487632)\n\nRepositor"
+  },
+  {
+    "time": "2026-06-10T15:04:12",
+    "task": "kmader/rsna-pneumonia-detection",
+    "ok": false,
+    "detail": "401 Client Error. (Request ID: Root=1-6a290c6d-468b69c6693616844e7adef6;e6595923-76d5-4723-90e6-f32c496e8d4d)\n\nRepositor"
+  },
+  {
+    "time": "2026-06-10T15:04:16",
+    "task": "rsna_pneumonia",
+    "ok": true,
+    "detail": "General-Medical-AI/Project-Imaging-X"
+  },
+  {
+    "time": "2026-06-10T15:04:17",
+    "task": "paultimothymooney/chest-xray-pneumonia",
+    "ok": false,
+    "detail": "401 Client Error. (Request ID: Root=1-6a290c72-6f9d3fed1c0596ad17f53810;b500e324-2ac2-404c-8ec1-a5489f14e995)\n\nRepositor"
+  },
+  {
+    "time": "2026-06-10T15:04:18",
+    "task": "keremberke/covid19-image-dataset",
+    "ok": false,
+    "detail": "401 Client Error. (Request ID: Root=1-6a290c73-34c41a926fec26ae3a65804a;ddd85aee-7377-4a97-bda6-1141999df1ec)\n\nRepositor"
+  },
+  {
+    "time": "2026-06-10T15:04:19",
+    "task": "nicpotter/covid19-xray-dataset",
+    "ok": false,
+    "detail": "401 Client Error. (Request ID: Root=1-6a290c73-6d646f8560fca15c47b03b13;0876a3ca-631b-449d-aff4-5d31a1e66889)\n\nRepositor"
+  },
+  {
+    "time": "2026-06-10T15:04:19",
+    "task": "kaggle",
+    "ok": false,
+    "detail": "未配置 kaggle.json，跳过 VinBigData/RSNA"
+  },
+  {
+    "time": "2026-06-10T15:05:21",
+    "task": "nih_cxr14",
+    "ok": false,
+    "detail": "0 张"
+  },
+  {
+    "time": "2026-06-10T15:06:03",
+    "task": "nih_cxr14",
+    "ok": true,
+    "detail": "26 张"
+  },
+  {
+    "time": "2026-06-10T15:06:56",
+    "task": "medmnist",
+    "ok": false,
+    "detail": ""
+  },
+  {
+    "time": "2026-06-10T15:09:44",
+    "task": "chest_xray_pneumonia",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "time": "2026-06-10T15:10:37",
+    "task": "nih_cxr14",
+    "ok": true,
+    "detail": "8342 张"
+  },
+  {
+    "time": "2026-06-10T15:10:44",
+    "task": "mura_opendatalab",
+    "ok": false,
+    "detail": "module 'openxlab' has no attribute 'dataset'"
+  },
+  {
+    "time": "2026-06-10T15:10:45",
+    "task": "eliaskhl/are-mura",
+    "ok": false,
+    "detail": "401 Client Error. (Request ID: Root=1-6a290df5-403001747912dd6115c42182;335a67ca-ee8f-454b-bd7a-8f11cf743ee5)\n\nRepositor"
+  },
+  {
+    "time": "2026-06-10T15:10:45",
+    "task": "kmader/rsna-pneumonia-detection",
+    "ok": false,
+    "detail": "401 Client Error. (Request ID: Root=1-6a290df6-049d7e45275861b4709d4bf5;7d1cdf4c-a7ef-4c3d-b6a5-57a217d33dca)\n\nRepositor"
+  },
+  {
+    "time": "2026-06-10T15:10:51",
+    "task": "rsna_pneumonia",
+    "ok": true,
+    "detail": "General-Medical-AI/Project-Imaging-X"
+  },
+  {
+    "time": "2026-06-10T15:10:51",
+    "task": "paultimothymooney/chest-xray-pneumonia",
+    "ok": false,
+    "detail": "401 Client Error. (Request ID: Root=1-6a290dfc-75c83bf54a247c7228db2020;d71f6f18-c4a3-46ff-ac90-5ddfda8eccad)\n\nRepositor"
+  },
+  {
+    "time": "2026-06-10T15:10:51",
+    "task": "keremberke/covid19-image-dataset",
+    "ok": false,
+    "detail": "401 Client Error. (Request ID: Root=1-6a290dfc-264f4cd17ca5f5995e6e1add;3f4c3c9c-3f86-463d-bc6b-8b2d3600e59e)\n\nRepositor"
+  },
+  {
+    "time": "2026-06-10T15:10:52",
+    "task": "nicpotter/covid19-xray-dataset",
+    "ok": false,
+    "detail": "401 Client Error. (Request ID: Root=1-6a290dfc-3b584ef7284034162ca5eb4e;dcff8b0d-1266-4e48-8233-cdfa877f143f)\n\nRepositor"
+  },
+  {
+    "time": "2026-06-10T15:10:52",
+    "task": "kaggle",
+    "ok": false,
+    "detail": "未配置 kaggle.json，跳过 VinBigData/RSNA"
+  },
+  {
+    "time": "2026-06-12T16:28:53",
+    "task": "nih_cxr14",
+    "ok": true,
+    "detail": "2704 张"
+  },
+  {
+    "time": "2026-06-12T16:29:06",
+    "task": "mura_opendatalab",
+    "ok": false,
+    "detail": "module 'openxlab' has no attribute 'dataset'"
+  },
+  {
+    "time": "2026-06-12T16:29:07",
+    "task": "eliaskhl/are-mura",
+    "ok": false,
+    "detail": "401 Client Error. (Request ID: Root=1-6a2bc352-0374dcd15617988d6fe97ad0;5833a785-0d9a-4c0f-8734-fa5c919ee8b7)\n\nRepositor"
+  },
+  {
+    "time": "2026-06-12T16:45:53",
+    "task": "nih_cxr14",
+    "ok": true,
+    "detail": "5536 张"
+  },
+  {
+    "time": "2026-06-12T16:45:57",
+    "task": "mura_opendatalab",
+    "ok": false,
+    "detail": "module 'openxlab' has no attribute 'dataset'"
+  },
+  {
+    "time": "2026-06-12T16:45:59",
+    "task": "eliaskhl/are-mura",
+    "ok": false,
+    "detail": "401 Client Error. (Request ID: Root=1-6a2bc746-01699d7e70aa5e8e04cd53dc;62b91e39-e306-45b8-a7e2-9d5f560ada3a)\n\nRepositor"
+  }
+]

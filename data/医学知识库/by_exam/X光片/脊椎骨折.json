@@ -1,0 +1,23 @@
+{
+  "exam_types": [
+    "X光片"
+  ],
+  "features": "Scapular Y view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Axillary view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Scapular Y view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Axillary view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Scapular Y view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Axillary view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；椎体高度减低或骨皮质中断，可呈楔形变（本地数据集共 1300 张参考图）（本地数据集共 1300 张参考图）（本地数据集共 1300 张训练图）；Scapular Y view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Axillary view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Scapular Y view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Axillary view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Scapular Y view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；Axillary view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction；椎体高度减低或骨皮质中断，可呈楔形变（本地数据集共 1300 张参考图）（本地数据集共 1300 张参考图）（本地数据集共 1300 张训练图）（本地数据集共 1300 张训练图）",
+  "differential": [
+    "压缩性骨折",
+    "椎体溶骨性转移瘤",
+    "脊柱结核"
+  ],
+  "treatment": "制动止痛，评估稳定性，必要时椎体成形或内固定",
+  "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+  "example_descriptions": [
+    "AP view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction.",
+    "Scapular Y view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction.",
+    "Axillary view of the left shoulder at 9 weeks post-operative demonstrating hardware on the scapular spine with near-complete union of his scapular spine fracture and maintenance of AC joint reduction."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 3
+}

@@ -1,0 +1,24 @@
+{
+  "exam_types": [
+    "头颅MRI"
+  ],
+  "features": "占位性病变，可伴水肿、强化不均；A 52-year-old man complained of blurred vision and unsteady gait for 2 months. The physical examination results showed left hemianopsia, and both VOS and VOD were 0.1. The MRI results revealed a falcotentorial meningioma, which had an isointense signal on T1-/T2-weighted imaging and homogeneous enhancement on contrast-enhanced MRI. The magnetic resonance venography results showed that the straight sinus was occluded (A). We implanted an Ommaya reservoir at 1 week before tumor resection and maintained the drainage at 200 ml per day. The patient then underwent tumor resection using the occipital interhemispheric approach. During the operation, the majority of the tumor base was located at the falx end and the tentorium. The tumor was removed in a piecemeal fashion. Finally, the tumor and the base were totally removed (Simpson grade I resection)；A 52-year-old man complained of blurred vision and unsteady gait for 2 months. The physical examination results showed left hemianopsia, and both VOS and VOD were 0.1. The MRI results revealed a falcotentorial meningioma, which had an isointense signal on T1-/T2-weighted imaging and homogeneous enhancement on contrast-enhanced MRI. The magnetic resonance venography results showed that the straight sinus was occluded (A). We implanted an Ommaya reservoir at 1 week before tumor resection and maintained the drainage at 200 ml per day. The patient then underwent tumor resection using the occipital interhemispheric approach. During the operation, the majority of the tumor base was located at the falx end and the tentorium. The tumor was removed in a piecemeal fashion. Finally, the tumor and the base were totally removed (Simpson grade I resection)；A 52-year-old man complained of blurred vision and unsteady gait for 2 months. The physical examination results showed left hemianopsia, and both VOS and VOD were 0.1. The MRI results revealed a falcotentorial meningioma, which had an isointense signal on T1-/T2-weighted imaging and homogeneous enhancement on contrast-enhanced MRI. The magnetic resonance venography results showed that the straight sinus was occluded (A). We implanted an Ommaya reservoir at 1 week before tumor resection and maintained the drainage at 200 ml per day. The patient then underwent tumor resection using the occipital interhemispheric approach. During the operation, the majority of the tumor base was located at the falx end and the tentorium. The tumor was removed in a piecemeal fashion. Finally, the tumor and the base were totally removed (Simpson grade I resection)；占位性病变，可伴水肿、强化不均（本地数据集共 1000 张参考图）（本地数据集共 1000 张参考图）（本地数据集共 1000 张训练图）（本地数据集共 1000 张训练图）",
+  "differential": [
+    "脑脓肿",
+    "转移瘤"
+  ],
+  "treatment": "神经外科评估，手术/放疗/化疗",
+  "diagnostic_criteria": "结合头颅MRI影像所见，参考典型征象",
+  "example_descriptions": [
+    "Radiographic features of the metastatic brain tumor derived from leiomyosarcoma of the thigh. Gadolinium-enhanced T1-weighted magnetic resonance imaging (MRI) demonstrating multiple brain tumors (a and b, arrows).",
+    "Radiographic features of the metastatic brain tumor derived from leiomyosarcoma of the thigh. Gadolinium-enhanced T1-weighted magnetic resonance imaging (MRI) demonstrating multiple brain tumors (a and b, arrows).",
+    "Radiographic features of the metastatic brain tumor derived from leiomyosarcoma of the thigh. MRI indicating total resection of the tumor (f).",
+    "Preoperative . (a and b) Voluminous polylobulated expansive brain tumor with skull base compromise, orbital and nasal invasion.",
+    "Preoperative . (a and b) Voluminous polylobulated expansive brain tumor with skull base compromise, orbital and nasal invasion."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 169
+}

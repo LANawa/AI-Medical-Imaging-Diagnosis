@@ -1,0 +1,2 @@
+{"source": "医生纠正", "exam_type": "X光片", "exam_body_part": "四肢", "description": "手掌内部明显骨折", "diagnosis": "手掌骨折", "keywords": ["手掌骨折", "X光片", "医生纠正", "脚部骨折"], "external_key": "feedback_33", "lesion_info": {"ai_wrong": "脚部骨折", "doctor_right": "手掌骨折"}}
+{"source": "医生纠正", "exam_type": "X光片", "exam_body_part": "胸部", "description": "肺部明显积液", "diagnosis": "胸腔积液", "keywords": ["胸腔积液", "X光片", "医生纠正", "正常"], "external_key": "feedback_35", "lesion_info": {"ai_wrong": "正常", "doctor_right": "胸腔积液"}}

@@ -1,0 +1,24 @@
+{
+  "exam_types": [
+    "胸部CT"
+  ],
+  "features": "网格状、蜂窝状改变；In A, an HRCT scan showing left pneumothorax and extensive bilateral areas\nof ground-glass attenuation. In B, findings of desquamative interstitial\npneumonitis on histology of an open lung biopsy sample, revealing that the\narchitecture of the lung parenchyma and small airways is intact, with mild\ninterstitial thickening. There are areas of alveolar filling with pooled\nalveolar macrophages, without granuloma formation (H&E; scale bar, 200 im). In C, detail of Figure 2B showing alveolar septa with reactive pneumocytes and\nintra-alveolar macrophage accumulation (H&E; scale bar, 20 microm)；In A, an HRCT scan showing left pneumothorax and extensive bilateral areas\nof ground-glass attenuation. In B, findings of desquamative interstitial\npneumonitis on histology of an open lung biopsy sample, revealing that the\narchitecture of the lung parenchyma and small airways is intact, with mild\ninterstitial thickening. There are areas of alveolar filling with pooled\nalveolar macrophages, without granuloma formation (H&E; scale bar, 200 im). In C, detail of Figure 2B showing alveolar septa with reactive pneumocytes and\nintra-alveolar macrophage accumulation (H&E; scale bar, 20 microm)；In A, an HRCT scan showing left pneumothorax and extensive bilateral areas\nof ground-glass attenuation. In B, findings of desquamative interstitial\npneumonitis on histology of an open lung biopsy sample, revealing that the\narchitecture of the lung parenchyma and small airways is intact, with mild\ninterstitial thickening. There are areas of alveolar filling with pooled\nalveolar macrophages, without granuloma formation (H&E; scale bar, 200 im). In C, detail of Figure 2B showing alveolar septa with reactive pneumocytes and\nintra-alveolar macrophage accumulation (H&E; scale bar, 20 microm)；网格状、蜂窝状改变（本地数据集共 1100 张参考图）（本地数据集共 1100 张参考图）（本地数据集共 1100 张训练图）（本地数据集共 1100 张训练图）",
+  "differential": [
+    "肺水肿",
+    "肺泡蛋白沉积症"
+  ],
+  "treatment": "肺功能检查，专科随访",
+  "diagnostic_criteria": "结合胸部CT影像所见，参考典型征象",
+  "example_descriptions": [
+    "Case 1: axial CT images of lung window settings at 3 months. Axial CT images show heterogeneous ground-glass opacities in both lung fields.",
+    "(A) Chest -Ct scan revealing a right upper lobe cavitary lesion surrounded by ground glass opacities, measuring about 2 x 2 cm.",
+    "The patient's CT scan of the chest during treatment. Chest CT at admission showed new patchy ground glass opacities in the right upper lung and right middle lobe (A).",
+    "Chest CT scanning of the patient. (D) Interstitial lung disease still existed but did not worsen after two cycles of envafolimab.",
+    "Chest computed tomography (CT) in the axial plane showing pneumomediastinum outlining the heart and other mediastinal structures. The lung parenchyma shows multiple bilateral peripheral and subpleural areas of ground-glass opacities."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 240
+}

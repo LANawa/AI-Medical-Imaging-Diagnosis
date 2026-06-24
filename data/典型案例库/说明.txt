@@ -1,0 +1,19 @@
+典型案例库目录
+================
+
+【下载产物】
+  downloaded_cases.jsonl      MultiCaRe 等外部典型病例（描述+诊断）
+  dataset_reference_cases.json  本地 data\数据集 每类采样参考案例（含新增图片）
+
+【学习产物】
+  learn_meta.json             导入数据库的统计信息
+  user_cases.jsonl            医生纠正后自动追加的案例
+
+【使用流程】
+  1. data\下载医学资源.bat
+  2. data\学习典型案例.bat
+  3. 在系统「典型案例库」页面可检索；AI 分析自动匹配相似案例
+
+【迭代】
+  医生审核纠正不一致时自动写入 user_cases.jsonl
+  也可手动运行 data\迭代学习.bat 批量处理历史反馈

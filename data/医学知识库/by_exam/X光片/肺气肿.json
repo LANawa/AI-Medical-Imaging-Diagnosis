@@ -1,0 +1,24 @@
+{
+  "exam_types": [
+    "X光片"
+  ],
+  "features": "肺野透亮度增高，肋间隙变宽，膈肌低平；Plain chest radiograph indicates lucent upper lobes in both lungs suggesting emphysema. Evidence of lucent upper lobes in both lungs suggests emphysema. In addition, diffuse pleural thickenings with pleural calcifications present in the right middle and lower thorax. Linear atelectasis or fibrotic scars also present in the left lower lobe. Although the patient stated no history of asbestos exposure, asbestos exposure might have occurred while installing boilers；Plain chest radiograph indicates lucent upper lobes in both lungs suggesting emphysema. Evidence of lucent upper lobes in both lungs suggests emphysema. In addition, diffuse pleural thickenings with pleural calcifications present in the right middle and lower thorax. Linear atelectasis or fibrotic scars also present in the left lower lobe. Although the patient stated no history of asbestos exposure, asbestos exposure might have occurred while installing boilers；Plain chest radiograph indicates lucent upper lobes in both lungs suggesting emphysema. Evidence of lucent upper lobes in both lungs suggests emphysema. In addition, diffuse pleural thickenings with pleural calcifications present in the right middle and lower thorax. Linear atelectasis or fibrotic scars also present in the left lower lobe. Although the patient stated no history of asbestos exposure, asbestos exposure might have occurred while installing boilers；肺野透亮度增高，肋间隙变宽，膈肌低平（本地数据集共 1100 张参考图）（本地数据集共 1100 张参考图）（本地数据集共 1100 张训练图）（本地数据集共 1100 张训练图）",
+  "differential": [
+    "慢性支气管炎",
+    "哮喘"
+  ],
+  "treatment": "戒烟，支气管扩张剂，呼吸康复",
+  "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+  "example_descriptions": [
+    "Bedside chest radiography performed immediately after admission. Bilateral pneumothorax (large arrows), pneumomediastinum (thin arrows) and extensive subcutaneous emphysema are visible.",
+    "(a) Portable roentogram shortly after right tube thoracostomy following repeated unsuccessful attempts at needle thoracostomy demonstrates rapid development of extensive subcutaneous emphysema in conjunction with positive pressure ventilation and persistent chest tube air leak.",
+    "Portable roentogram demonstrates resolution of subcutaneous emphysema approximately 48 hours following application of topical negative pressure wound therapy dressing (white arrow).",
+    "8/2011 Visualized lungs demonstrate mild centrilobular emphysema.",
+    "11/2011 Mild centrilobular emphysema. Elevated left hemi diaphragm."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 61
+}

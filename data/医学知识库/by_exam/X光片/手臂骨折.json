@@ -1,0 +1,25 @@
+{
+  "exam_types": [
+    "X光片"
+  ],
+  "features": "Postoperative X-rays in the anteroposterior (AP) and lateral views after damage control with external fixator stabilization. An acceptable reduction of the humeral bone injury and alignment of the forearm fractures was achieved, as shown in the postoperative X-ray in the AP view (Image A) and lateral view (Image B)；Postoperative X-rays in the anteroposterior (AP) and lateral views after damage control with external fixator stabilization. An acceptable reduction of the humeral bone injury and alignment of the forearm fractures was achieved, as shown in the postoperative X-ray in the AP view (Image A) and lateral view (Image B)；Postoperative X-rays in the anteroposterior (AP) and lateral views after damage control with external fixator stabilization. An acceptable reduction of the humeral bone injury and alignment of the forearm fractures was achieved, as shown in the postoperative X-ray in the AP view (Image A) and lateral view (Image B)；上肢骨皮质中断，可累及肱骨、尺桡骨或肘肩关节（本地数据集共 1002 张参考图）（本地数据集共 1002 张参考图）（本地数据集共 1002 张训练图）；Postoperative X-rays in the anteroposterior (AP) and lateral views after damage control with external fixator stabilization. An acceptable reduction of the humeral bone injury and alignment of the forearm fractures was achieved, as shown in the postoperative X-ray in the AP view (Image A) and lateral view (Image B)；Postoperative X-rays in the anteroposterior (AP) and lateral views after damage control with external fixator stabilization. An acceptable reduction of the humeral bone injury and alignment of the forearm fractures was achieved, as shown in the postoperative X-ray in the AP view (Image A) and lateral view (Image B)；Postoperative X-rays in the anteroposterior (AP) and lateral views after damage control with external fixator stabilization. An acceptable reduction of the humeral bone injury and alignment of the forearm fractures was achieved, as shown in the postoperative X-ray in the AP view (Image A) and lateral view (Image B)；上肢骨皮质中断，可累及肱骨、尺桡骨或肘肩关节（本地数据集共 1002 张参考图）（本地数据集共 1002 张参考图）（本地数据集共 1002 张训练图）（本地数据集共 1002 张训练图）",
+  "differential": [
+    "关节脱位",
+    "骨肿瘤",
+    "病理性骨折"
+  ],
+  "treatment": "制动复位，必要时石膏或手术内固定",
+  "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+  "example_descriptions": [
+    "Radiographs showed bilateral distal radius fractures. According to the Arbeitsgemeinschaft fur Osteosynthesefragen (AO) classification, right side is A3 and left side is A1. Right side,. P view. P view.",
+    "Radiographs showed bilateral distal radius fractures. According to the Arbeitsgemeinschaft fur Osteosynthesefragen (AO) classification, right side is A3 and left side is A1. B: Right side, lateral view.",
+    "Radiographs showed bilateral distal radius fractures. According to the Arbeitsgemeinschaft fur Osteosynthesefragen (AO) classification, right side is A3 and left side is A1. Left side.",
+    "Radiographs showed bilateral distal radius fractures. According to the Arbeitsgemeinschaft fur Osteosynthesefragen (AO) classification, right side is A3 and left side is A1. D: Left side, lateral view.",
+    "Bone demineralization; humerus deformity; radius and ulna fractures with callus formation."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 15
+}

@@ -1,0 +1,24 @@
+{
+  "exam_types": [
+    "X光片",
+    "头颅MRI",
+    "胸部CT",
+    "腹部B超"
+  ],
+  "features": "未见明确异常影像表现；Clinical and molecular findings in a patient with hypophosphatasia. (A) X-ray examinations of the wrist and knee showed typical features of hypophosphatasia, whereas the head and chest showed no abnormal features (a and b). X-ray examinations of the wrist and knee after initiation of asfotase alfa (AA) therapy with the standard dose (2 mg/kg, three times per week = 6 mg/kg/week) showed substantial improvement of rickets (c. 59 days of age). Temporary interruption of AA therapy did not worsen skeletal features, as indicated by reduction of Rickets Severity Scale score from 4.5 to 2.0 and maintenance of Radiographic Global Impression of Change rating +2 (d). Lower doses of AA (2 mg/kg/week) maintained normalized skeletal features (e and f). X-ray examination of knee revealed slight distal metaphyseal demineralization (g); increased dose from 2 mg/kg/week to 2.4 mg/kg/week led to recovery of mineralization (h). \"Day\" represents days of age；Clinical and molecular findings in a patient with hypophosphatasia. (A) X-ray examinations of the wrist and knee showed typical features of hypophosphatasia, whereas the head and chest showed no abnormal features (a and b). X-ray examinations of the wrist and knee after initiation of asfotase alfa (AA) therapy with the standard dose (2 mg/kg, three times per week = 6 mg/kg/week) showed substantial improvement of rickets (c. 59 days of age). Temporary interruption of AA therapy did not worsen skeletal features, as indicated by reduction of Rickets Severity Scale score from 4.5 to 2.0 and maintenance of Radiographic Global Impression of Change rating +2 (d). Lower doses of AA (2 mg/kg/week) maintained normalized skeletal features (e and f). X-ray examination of knee revealed slight distal metaphyseal demineralization (g); increased dose from 2 mg/kg/week to 2.4 mg/kg/week led to recovery of mineralization (h). \"Day\" represents days of age；Clinical and molecular findings in a patient with hypophosphatasia. (A) X-ray examinations of the wrist and knee showed typical features of hypophosphatasia, whereas the head and chest showed no abnormal features (a and b). X-ray examinations of the wrist and knee after initiation of asfotase alfa (AA) therapy with the standard dose (2 mg/kg, three times per week = 6 mg/kg/week) showed substantial improvement of rickets (c. 59 days of age). Temporary interruption of AA therapy did not worsen skeletal features, as indicated by reduction of Rickets Severity Scale score from 4.5 to 2.0 and maintenance of Radiographic Global Impression of Change rating +2 (d). Lower doses of AA (2 mg/kg/week) maintained normalized skeletal features (e and f). X-ray examination of knee revealed slight distal metaphyseal demineralization (g); increased dose from 2 mg/kg/week to 2.4 mg/kg/week led to recovery of mineralization (h). \"Day\" represents days of age；未见明确异常影像表现（本地数据集共 4101 张参考图）（本地数据集共 4101 张参考图）（本地数据集共 4101 张训练图）（本地数据集共 4101 张训练图）",
+  "differential": [],
+  "treatment": "定期体检随访",
+  "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+  "example_descriptions": [
+    "(B) X-ray of the right knee in a half-year follow-up of the patient after discharge. No obvious abnormality is found.",
+    "Chest X-ray showing cardiomegaly and normal pulmonary parenchyma.",
+    "Chest x-ray Preoperative electrocardiogram indicated sinus arrhythmia and chest x-ray showed normal chest image.",
+    "Preoperative marking and plain radiograph. Note the presence of sacral dimple prior to surgery but no abnormality seen from x-ray.",
+    "(d) The lateral radiograph of the left knee is unremarkable."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 240
+}

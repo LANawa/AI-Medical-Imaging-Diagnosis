@@ -1,0 +1,24 @@
+{
+  "exam_types": [
+    "头颅MRI"
+  ],
+  "features": "T2/FLAIR 高信号，DWI 弥散受限；Stroke sites and corresponding visual field deficits on perimetry. Top Row: day 8 T2-weighted MRI scan, axial slices (radiological convention, so images are flipped) through occipital cortex showing left acute occipital lesion and demonstrating midbrain lesion (traced or circled in white). Despite the fact that his midbrain lesion was right-sided, the patient had persistent left ptosis, with left lid artifact present on perimetry (white arrow). T2 images are shown as subacute ischemic lesions are difficult to see on T1 images. His right partial homonymous visual deficit can be seen on his perimetric visual field maps (black arrows). Note that perimetric tests were 90. visual field tests. Bottom row: repeat MRI at 6 months, axial T1-weighted slices through occipital lobes, revealed interval infarction in the right occipital pole (traced in white). Lid artifact still present from ptosis (white arrow), but perimetry revealed almost complete resolution of right homonymous deficit despite interval development of partial left inferior quadrantanopia (gray speckled arrow). LE, left eye; RE, right eye；Stroke sites and corresponding visual field deficits on perimetry. Top Row: day 8 T2-weighted MRI scan, axial slices (radiological convention, so images are flipped) through occipital cortex showing left acute occipital lesion and demonstrating midbrain lesion (traced or circled in white). Despite the fact that his midbrain lesion was right-sided, the patient had persistent left ptosis, with left lid artifact present on perimetry (white arrow). T2 images are shown as subacute ischemic lesions are difficult to see on T1 images. His right partial homonymous visual deficit can be seen on his perimetric visual field maps (black arrows). Note that perimetric tests were 90. visual field tests. Bottom row: repeat MRI at 6 months, axial T1-weighted slices through occipital lobes, revealed interval infarction in the right occipital pole (traced in white). Lid artifact still present from ptosis (white arrow), but perimetry revealed almost complete resolution of right homonymous deficit despite interval development of partial left inferior quadrantanopia (gray speckled arrow). LE, left eye; RE, right eye；Stroke sites and corresponding visual field deficits on perimetry. Top Row: day 8 T2-weighted MRI scan, axial slices (radiological convention, so images are flipped) through occipital cortex showing left acute occipital lesion and demonstrating midbrain lesion (traced or circled in white). Despite the fact that his midbrain lesion was right-sided, the patient had persistent left ptosis, with left lid artifact present on perimetry (white arrow). T2 images are shown as subacute ischemic lesions are difficult to see on T1 images. His right partial homonymous visual deficit can be seen on his perimetric visual field maps (black arrows). Note that perimetric tests were 90. visual field tests. Bottom row: repeat MRI at 6 months, axial T1-weighted slices through occipital lobes, revealed interval infarction in the right occipital pole (traced in white). Lid artifact still present from ptosis (white arrow), but perimetry revealed almost complete resolution of right homonymous deficit despite interval development of partial left inferior quadrantanopia (gray speckled arrow). LE, left eye; RE, right eye；T2/FLAIR 高信号，DWI 弥散受限，可伴脑萎缩（本地数据集共 1000 张参考图）（本地数据集共 1000 张参考图）（本地数据集共 1000 张训练图）（本地数据集共 1000 张训练图）",
+  "differential": [
+    "脑出血",
+    "脑肿瘤"
+  ],
+  "treatment": "溶栓/抗血小板，康复训练，控制危险因素",
+  "diagnostic_criteria": "结合头颅MRI影像所见，参考典型征象",
+  "example_descriptions": [
+    "MRI revealed abnormal signals in the midbrain and thalamus. (A) The axial scanning of MRI revealed bilateral thalamic infarcts (DWI, diffusion-weighted imaging).",
+    "MRI revealed abnormal signals in the midbrain and thalamus. (B) The axial scanning of MRI revealed Mesencephalic infarction (DWI, diffusion-weighted imaging).",
+    "MRI revealed abnormal signals in the midbrain and thalamus. (C) The sagittal scanning of MRI revealed Mesencephalic infarction(T2-weighted MR images).",
+    "MRI diffusion-weighted imaging showing left cerebellar ischemic stroke in the posterior inferior cerebellar artery territory.",
+    "MRI diffusion-weighted image with high cortical left ACA/MCA watershed infarction."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 240
+}

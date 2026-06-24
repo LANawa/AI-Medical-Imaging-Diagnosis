@@ -1,0 +1,12 @@
+{"record_id": 31, "exam_type": "X光片", "ai_prediction": "胸腔积液", "doctor_verified": "胸腔积液", "agreed": true, "description": "胸腔明显积液", "doctor_notes": "暂无", "updated_at": "2026-06-15 08:06:17"}
+{"record_id": 32, "exam_type": "X光片", "ai_prediction": "手掌骨折", "doctor_verified": "手掌骨折", "agreed": true, "description": "手臂明显骨折", "doctor_notes": "暂无", "updated_at": "2026-06-15 08:45:59"}
+{"record_id": 33, "exam_type": "X光片", "ai_prediction": "脚部骨折", "doctor_verified": "手掌骨折", "agreed": false, "description": "手掌内部明显骨折", "doctor_notes": "暂无", "updated_at": "2026-06-15 08:51:10"}
+{"record_id": 34, "exam_type": "头颅MRI", "ai_prediction": "脑出血", "doctor_verified": "脑出血", "agreed": true, "description": "", "doctor_notes": "暂无", "updated_at": "2026-06-15 08:52:16"}
+{"record_id": 35, "exam_type": "X光片", "ai_prediction": "正常", "doctor_verified": "胸腔积液", "agreed": false, "description": "肺部明显积液", "doctor_notes": "暂无", "updated_at": "2026-06-15 08:55:51"}
+{"record_id": 36, "exam_type": "X光片", "ai_prediction": "胸腔积液", "doctor_verified": "胸腔积液", "agreed": true, "description": "肺部明显积液", "doctor_notes": "暂无", "updated_at": "2026-06-15 08:57:01"}
+{"record_id": 37, "exam_type": "头颅MRI", "ai_prediction": "脑出血", "doctor_verified": "脑出血", "agreed": true, "description": "脑出血", "doctor_notes": "暂无", "updated_at": "2026-06-15 08:57:50"}
+{"record_id": 38, "exam_type": "腹部B超", "ai_prediction": "肾结石", "doctor_verified": "肾结石", "agreed": true, "description": "明显有肾结石", "doctor_notes": "暂无", "updated_at": "2026-06-15 09:05:16"}
+{"record_id": 39, "exam_type": "X光片", "ai_prediction": "肺炎", "doctor_verified": "肺炎", "agreed": true, "description": "左肺明显下方有阴影，炎症", "doctor_notes": "暂无", "updated_at": "2026-06-15 10:48:00"}
+{"record_id": 40, "exam_type": "X光片", "ai_prediction": "肺炎", "doctor_verified": "肺炎", "agreed": true, "description": "左肺下方明显阴影，炎症反应", "doctor_notes": "暂无", "updated_at": "2026-06-15 11:34:06"}
+{"record_id": 41, "exam_type": "头颅MRI", "ai_prediction": "脑出血", "doctor_verified": "脑出血", "agreed": true, "description": "脑实质可见阴影，有出血反应", "doctor_notes": "暂无", "updated_at": "2026-06-15 11:37:03"}
+{"record_id": 42, "exam_type": "X光片", "ai_prediction": "胸腔积液", "doctor_verified": "胸腔积液", "agreed": true, "description": "胸腔下方明显阴影，患有肺部积液", "doctor_notes": "暂无", "updated_at": "2026-06-16 08:42:06"}

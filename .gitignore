@@ -1,0 +1,38 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+
+# Runtime / local cache (re-download via scripts)
+data/下载暂存/
+data/归档备份/
+
+# Database & uploads (demo DB recreated on first run)
+*.db
+database/uploads/*
+!database/uploads/.gitkeep
+
+# Generated reports
+reports/*.pdf
+
+# Streamlit local credentials
+.streamlit/credentials.toml
+
+# Vector store cache
+.chroma/
+
+# Training backups
+models/*_backup.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini

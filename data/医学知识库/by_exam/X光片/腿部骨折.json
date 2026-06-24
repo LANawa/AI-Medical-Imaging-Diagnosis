@@ -1,0 +1,24 @@
+{
+  "exam_types": [
+    "X光片"
+  ],
+  "features": "Intraoperative fluoroscopic series showing closed reduction and implant insertion in a 2-year-old cat with a comminuted proximal femur fracture. (C,D) For trans-articular external skeletal fixation of the hip, three of the five positive-profile end-threaded pins are inserted to the left pelvis, including two pins in the ileum (white arrows) and the third pin in the ischium (black arrow), while the other two pins are placed in the distal fragments of the fractured femur (white arrowheads)；Intraoperative fluoroscopic series showing closed reduction and implant insertion in a 2-year-old cat with a comminuted proximal femur fracture. (C,D) For trans-articular external skeletal fixation of the hip, three of the five positive-profile end-threaded pins are inserted to the left pelvis, including two pins in the ileum (white arrows) and the third pin in the ischium (black arrow), while the other two pins are placed in the distal fragments of the fractured femur (white arrowheads)；Intraoperative fluoroscopic series showing closed reduction and implant insertion in a 2-year-old cat with a comminuted proximal femur fracture. (C,D) For trans-articular external skeletal fixation of the hip, three of the five positive-profile end-threaded pins are inserted to the left pelvis, including two pins in the ileum (white arrows) and the third pin in the ischium (black arrow), while the other two pins are placed in the distal fragments of the fractured femur (white arrowheads)；下肢骨皮质中断，可累及股骨、胫腓骨或髋膝关节（本地数据集共 1002 张参考图）（本地数据集共 1002 张参考图）（本地数据集共 1002 张训练图）；Intraoperative fluoroscopic series showing closed reduction and implant insertion in a 2-year-old cat with a comminuted proximal femur fracture. (C,D) For trans-articular external skeletal fixation of the hip, three of the five positive-profile end-threaded pins are inserted to the left pelvis, including two pins in the ileum (white arrows) and the third pin in the ischium (black arrow), while the other two pins are placed in the distal fragments of the fractured femur (white arrowheads)；Intraoperative fluoroscopic series showing closed reduction and implant insertion in a 2-year-old cat with a comminuted proximal femur fracture. (C,D) For trans-articular external skeletal fixation of the hip, three of the five positive-profile end-threaded pins are inserted to the left pelvis, including two pins in the ileum (white arrows) and the third pin in the ischium (black arrow), while the other two pins are placed in the distal fragments of the fractured femur (white arrowheads)；Intraoperative fluoroscopic series showing closed reduction and implant insertion in a 2-year-old cat with a comminuted proximal femur fracture. (C,D) For trans-articular external skeletal fixation of the hip, three of the five positive-profile end-threaded pins are inserted to the left pelvis, including two pins in the ileum (white arrows) and the third pin in the ischium (black arrow), while the other two pins are placed in the distal fragments of the fractured femur (white arrowheads)；下肢骨皮质中断，可累及股骨、胫腓骨或髋膝关节（本地数据集共 1002 张参考图）（本地数据集共 1002 张参考图）（本地数据集共 1002 张训练图）（本地数据集共 1002 张训练图）",
+  "differential": [
+    "关节脱位",
+    "骨肿瘤"
+  ],
+  "treatment": "牵引复位或手术内固定，早期康复锻炼",
+  "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+  "example_descriptions": [
+    "Lateral. View of right forearm showing reduction of the deformity using a fibular bone graft and k-wire stabilization.",
+    "AP radiograph of pelvis showing right neck of femur fracture.",
+    "A 14-year-old girl with hypophosphatasia. . C. Bilateral fibular Bowdler spurs.",
+    "Lateral. Radiographic views immediately following the initial injury showing a minimally displaced fibula shaft fracture in a diabetic patient with peripheral neuropathy.",
+    "Initial lower extremity radiographs showing the distal tibial and fibular fractures."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 82
+}

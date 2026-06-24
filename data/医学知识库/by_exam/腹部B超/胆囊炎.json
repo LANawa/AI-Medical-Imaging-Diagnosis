@@ -1,0 +1,24 @@
+{
+  "exam_types": [
+    "腹部B超"
+  ],
+  "features": "胆囊壁增厚、粗糙，可伴结石强回声及声影；Preoperative findings in a 3-year-old child with gallbladder torsion who underwent laparoscopic cholecystectomy. B, Day 2 of admission: abdominal ultrasonography reveals exacerbation of gallbladder wall thickness, 12 mm in size, and lack of intramural blood flow；Preoperative findings in a 3-year-old child with gallbladder torsion who underwent laparoscopic cholecystectomy. B, Day 2 of admission: abdominal ultrasonography reveals exacerbation of gallbladder wall thickness, 12 mm in size, and lack of intramural blood flow；Preoperative findings in a 3-year-old child with gallbladder torsion who underwent laparoscopic cholecystectomy. B, Day 2 of admission: abdominal ultrasonography reveals exacerbation of gallbladder wall thickness, 12 mm in size, and lack of intramural blood flow；胆囊壁增厚、粗糙，可伴结石强回声及声影（本地数据集共 1000 张参考图）（本地数据集共 1000 张参考图）（本地数据集共 1000 张训练图）（本地数据集共 1000 张训练图）",
+  "differential": [
+    "胆总管结石",
+    "胰腺炎"
+  ],
+  "treatment": "抗感染治疗，必要时胆囊切除",
+  "diagnostic_criteria": "结合腹部B超影像所见，参考典型征象",
+  "example_descriptions": [
+    "Abdominal ultrasound reveals normal liver and gallbladder. There is no abnormal echo in the gallbladder to suggest the presences of gallstone, inflammation, and metastasis.",
+    "Axial ultrasonographic image demonstrates a gallbladder gallstone (black arrow) without signs of acute cholecystitis.",
+    "Ultrasound mass showed signs of early cholecystitis.",
+    "Ultrasound showing two echogenic masses representing gallstones.",
+    "Endoscopic ultrasound showing a 4.9 mm gallstone and acoustic shadow (arrow) in the common bile duct."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 12
+}

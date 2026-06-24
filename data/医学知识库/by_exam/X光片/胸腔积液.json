@@ -1,0 +1,24 @@
+{
+  "exam_types": [
+    "X光片"
+  ],
+  "features": "肋膈角变钝或消失，弧形液平面；After 1 month An ill-defined unstructured interstitial lung pattern (blue arrows) and thin interlobar fissures (white arrows) consistent with mild pleural effusion are present at presentation. Mild cardiomegaly and subjectively enlarged pulmonary vessels are also noted (blue stars). After 1 month, the pulmonary pattern and interlobar fissures have resolved, and the cardiac silhouette and pulmonary vessels have decreased in size. On (A,C), a large amount of fat is visible around the apex of the cardiac silhouette (white stars)；After 1 month An ill-defined unstructured interstitial lung pattern (blue arrows) and thin interlobar fissures (white arrows) consistent with mild pleural effusion are present at presentation. Mild cardiomegaly and subjectively enlarged pulmonary vessels are also noted (blue stars). After 1 month, the pulmonary pattern and interlobar fissures have resolved, and the cardiac silhouette and pulmonary vessels have decreased in size. On (A,C), a large amount of fat is visible around the apex of the cardiac silhouette (white stars)；After 1 month An ill-defined unstructured interstitial lung pattern (blue arrows) and thin interlobar fissures (white arrows) consistent with mild pleural effusion are present at presentation. Mild cardiomegaly and subjectively enlarged pulmonary vessels are also noted (blue stars). After 1 month, the pulmonary pattern and interlobar fissures have resolved, and the cardiac silhouette and pulmonary vessels have decreased in size. On (A,C), a large amount of fat is visible around the apex of the cardiac silhouette (white stars)；肋膈角变钝或消失，弧形液平面（本地数据集共 1100 张参考图）（本地数据集共 1100 张参考图）（本地数据集共 1100 张训练图）（本地数据集共 1100 张训练图）",
+  "differential": [
+    "胸膜增厚",
+    "肺炎"
+  ],
+  "treatment": "查明病因，必要时胸腔穿刺引流",
+  "diagnostic_criteria": "结合X光片影像所见，参考典型征象",
+  "example_descriptions": [
+    "CT-Thorax showing multiple cavitary nodules with left sided pleural effusion.",
+    "Chest Radiograph (PA view) showing bilateral cavitary nodules with left sided effusion.",
+    "Chest X-ray showed possible right small pleural effusion.",
+    "CXR showed large right sided pleural effusion.",
+    "(a) Chest X-ray suggestive of pericardial effusion in case 1."
+  ],
+  "sources": [
+    "MultiCaRe",
+    "本地数据集"
+  ],
+  "caption_count": 213
+}

@@ -1,0 +1,187 @@
+{
+  "classes": [
+    {
+      "id": 0,
+      "exam_type": "胸部CT",
+      "label": "正常",
+      "name": "胸部CT_正常"
+    },
+    {
+      "id": 1,
+      "exam_type": "胸部CT",
+      "label": "肺炎",
+      "name": "胸部CT_肺炎"
+    },
+    {
+      "id": 2,
+      "exam_type": "胸部CT",
+      "label": "肺结核",
+      "name": "胸部CT_肺结核"
+    },
+    {
+      "id": 3,
+      "exam_type": "胸部CT",
+      "label": "肺部肿瘤",
+      "name": "胸部CT_肺部肿瘤"
+    },
+    {
+      "id": 4,
+      "exam_type": "胸部CT",
+      "label": "间质性肺病",
+      "name": "胸部CT_间质性肺病"
+    },
+    {
+      "id": 5,
+      "exam_type": "腹部B超",
+      "label": "正常",
+      "name": "腹部B超_正常"
+    },
+    {
+      "id": 6,
+      "exam_type": "腹部B超",
+      "label": "脂肪肝",
+      "name": "腹部B超_脂肪肝"
+    },
+    {
+      "id": 7,
+      "exam_type": "腹部B超",
+      "label": "胆囊炎",
+      "name": "腹部B超_胆囊炎"
+    },
+    {
+      "id": 8,
+      "exam_type": "腹部B超",
+      "label": "肾结石",
+      "name": "腹部B超_肾结石"
+    },
+    {
+      "id": 9,
+      "exam_type": "腹部B超",
+      "label": "肝囊肿",
+      "name": "腹部B超_肝囊肿"
+    },
+    {
+      "id": 10,
+      "exam_type": "头颅MRI",
+      "label": "正常",
+      "name": "头颅MRI_正常"
+    },
+    {
+      "id": 11,
+      "exam_type": "头颅MRI",
+      "label": "脑梗死",
+      "name": "头颅MRI_脑梗死"
+    },
+    {
+      "id": 12,
+      "exam_type": "头颅MRI",
+      "label": "脑出血",
+      "name": "头颅MRI_脑出血"
+    },
+    {
+      "id": 13,
+      "exam_type": "头颅MRI",
+      "label": "脑肿瘤",
+      "name": "头颅MRI_脑肿瘤"
+    },
+    {
+      "id": 14,
+      "exam_type": "头颅MRI",
+      "label": "脑萎缩",
+      "name": "头颅MRI_脑萎缩"
+    },
+    {
+      "id": 15,
+      "exam_type": "X光片",
+      "label": "正常",
+      "name": "X光片_正常"
+    },
+    {
+      "id": 16,
+      "exam_type": "X光片",
+      "label": "肺炎",
+      "name": "X光片_肺炎"
+    },
+    {
+      "id": 17,
+      "exam_type": "X光片",
+      "label": "骨折",
+      "name": "X光片_骨折"
+    },
+    {
+      "id": 18,
+      "exam_type": "X光片",
+      "label": "手臂骨折",
+      "name": "X光片_手臂骨折"
+    },
+    {
+      "id": 19,
+      "exam_type": "X光片",
+      "label": "手掌骨折",
+      "name": "X光片_手掌骨折"
+    },
+    {
+      "id": 20,
+      "exam_type": "X光片",
+      "label": "脊椎骨折",
+      "name": "X光片_脊椎骨折"
+    },
+    {
+      "id": 21,
+      "exam_type": "X光片",
+      "label": "腿部骨折",
+      "name": "X光片_腿部骨折"
+    },
+    {
+      "id": 22,
+      "exam_type": "X光片",
+      "label": "脚部骨折",
+      "name": "X光片_脚部骨折"
+    },
+    {
+      "id": 23,
+      "exam_type": "X光片",
+      "label": "关节脱位",
+      "name": "X光片_关节脱位"
+    },
+    {
+      "id": 24,
+      "exam_type": "X光片",
+      "label": "压缩性骨折",
+      "name": "X光片_压缩性骨折"
+    },
+    {
+      "id": 25,
+      "exam_type": "X光片",
+      "label": "椎体溶骨性转移瘤",
+      "name": "X光片_椎体溶骨性转移瘤"
+    },
+    {
+      "id": 26,
+      "exam_type": "X光片",
+      "label": "肺气肿",
+      "name": "X光片_肺气肿"
+    },
+    {
+      "id": 27,
+      "exam_type": "X光片",
+      "label": "胸腔积液",
+      "name": "X光片_胸腔积液"
+    }
+  ],
+  "num_classes": 28,
+  "best_val_acc": 0.4365875912408759,
+  "image_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "train_set": "全量训练",
+  "index": "data/image_train_index.json"
+}
